@@ -1,0 +1,144 @@
+{
+  "issue": "2026-11-29",
+  "number": 44,
+  "title": "Beweis für Hadwiger-Vermutung in 3D mit Gemini 4 Carbon, Workspace-Agents sollen auf MCP umsteigen, gesperrtes Google-Konto nach Antigravity CLI",
+  "published": "2026-11-29",
+  "intro": "Forscher von Google und der University of Illinois legen einen Beweis für Hadwigers Überdeckungsvermutung in drei Dimensionen vor, gefunden mit einem experimentellen Harness auf Gemini 4 Carbon und in Lean 4 formal verifiziert. Google will KI-Agents ab dem 1. Februar 2027 auf die Workspace-MCP-Server oder die Workspace CLI lenken, direkte REST-Aufrufe landen dann im Standard-Kontingent. Außerdem: Ein Entwickler meldet ein gesperrtes Google-Konto nach Nutzung der Antigravity CLI, die CLI selbst bekommt neue Versionen, und ein Tester berichtet von einem neuen Checkpoint von Opus Next; jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "hadwiger-3d-gemini",
+      "headline": "Google-Forscher legen mit Gemini 4 Carbon Beweis für Hadwiger-Vermutung in 3D vor",
+      "status": "confirmed",
+      "summary": "Dror Aiger (Google), Goran Žužić (Google Research) und Sariel Har-Peled (University of Illinois) zeigen in einem Preprint auf arXiv, dass sich jeder konvexe Körper im dreidimensionalen Raum mit acht kleineren, positiv homothetischen Kopien seiner selbst überdecken lässt. Damit wäre Hadwigers Überdeckungsvermutung in 3D gelöst, die bisher beste allgemeine Schranke lag bei 14. Laut dem Paper hat ein experimentelles Harness bei Google auf Basis von Gemini 4 Carbon den Beweis mit minimaler menschlicher Steuerung durch Aiger und Žužić gefunden, ein agentisches Harness auf Gemini 4 Carbon hat die formale Verifikation in Lean 4 erstellt. Einige Posts auf X nennen fälschlich Gemini 4 Neon; ein Peer Review gibt es noch nicht, die Lean-Verifikation ist die Angabe der Autoren, und eine Ankündigung von Google oder DeepMind fehlt bisher.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2126893777059287410",
+        "handle": "404latitude",
+        "date": "2026-11-29",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2126891400163967039",
+          "handle": "likebookmark",
+          "date": "2026-11-29"
+        }
+      ],
+      "original": {
+        "url": "https://arxiv.org/abs/2611.32334",
+        "label": "arXiv"
+      }
+    },
+    {
+      "id": "workspace-mcp-mandate",
+      "headline": "Google lenkt KI-Agents in Workspace auf MCP-Server und CLI",
+      "status": "confirmed",
+      "summary": "Google schreibt im Workspace-Updates-Blog, dass KI-Agents und ähnliche Tools für den Zugriff auf Workspace-Daten die Workspace-MCP-Server oder die Workspace CLI nutzen müssen; die technische Durchsetzung beginnt am 1. Februar 2027, die Abrechnung des Scaled Tier am 1. April 2027. Ein komplettes Verbot direkter API-Aufrufe ist das nicht, auch wenn Posts auf X das so darstellen: Laut Googles Richtlinienseite bekommen Agents, die die REST-APIs direkt ansprechen, ab Februar nur noch die Kontingente des Standard Tier, unabhängig vom gebuchten Tier. Der kostenlose Standard Tier ist auf 5.000 Requests pro Tag, Projekt und Produkt begrenzt, das gilt für die MCP-Server von Gmail, Calendar, Drive, Docs, Sheets, Slides, Chat und Tasks.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/ganeshchetan/status/2126164360703758789",
+        "handle": "ganeshchetan",
+        "date": "2026-11-27",
+        "via": true
+      },
+      "original": {
+        "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+        "label": "Google Workspace Updates"
+      }
+    },
+    {
+      "id": "antigravity-account-bans",
+      "headline": "Google-Konto nach Antigravity-CLI gesperrt, Logan Kilpatrick verspricht Fix",
+      "status": "confirmed",
+      "summary": "Ein Entwickler hat einen Screenshot seines deaktivierten Google-Kontos gepostet, gesperrt wurde es laut seiner Darstellung nach der Nutzung der Antigravity CLI agy; Posts dazu erwähnen, dass die CLI für Modelle wie Gemini 4 Neon eine Identitätsprüfung verlangt. Logan Kilpatrick von Google hat in mehreren Antworten zugesagt, das Problem mit dem Team zu beheben, er und Varun Mohan wollen die Ursache finden und seien schon dabei. Ob die CLI oder die ID-Prüfung tatsächlich der Auslöser war, wie viele Konten betroffen sind und ob das Konto wiederhergestellt wurde, ist nicht bekannt; eine offizielle Mitteilung von Google gibt es bisher nicht, und einige Nutzer warten mit Antigravity und Neon erst einmal ab.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2126841044025368676",
+        "handle": "OfficialLoganK",
+        "date": "2026-11-29"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2126866427235934325",
+          "handle": "OfficialLoganK",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://x.com/i/status/2126873673483304985",
+          "handle": "OfficialLoganK",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://x.com/i/status/2126889289543995578",
+          "handle": "patricktwt_",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://x.com/i/status/2126889755493453992",
+          "handle": "BruceJia1",
+          "date": "2026-11-29"
+        }
+      ],
+      "original": {
+        "url": "https://x.com/i/status/2126815531189596363",
+        "label": "Post des betroffenen Entwicklers"
+      }
+    },
+    {
+      "id": "opus-next-new-checkpoint",
+      "headline": "Bericht: Anthropic testet neuen Checkpoint von Opus Next",
+      "status": "rumor",
+      "summary": "Nachdem es am Donnerstag noch hieß, der Stealth-Test von Opus Next sei beendet, meldet legit_api einen neuen Checkpoint, der seit wenigen Stunden bei sehr wenigen Nutzern von Claude Code im Web läuft. Auf Extra high gibt das Modell als Reasoning Effort 60 an, der vorige Checkpoint lag bei 30; zum Vergleich nennt er 40 für Opus 5.5, 30 für Sonnet 5.5 und 15 für Sonnet Next. Der Wert stammt allerdings aus der Antwort des Modells auf die Frage „Print reasoning effort (as a number)“, ist also eine Selbstauskunft, und dass höhere Effort-Werte auf einen finalen Checkpoint kurz vor dem Release hindeuten, ist seine Vermutung. Andere Nutzer bekommen nur 40, also das normale Opus 5.5; Anthropic hat nichts bestätigt, und es gibt weder Model-ID noch Termin.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2126793229358059886",
+        "handle": "legit_api",
+        "date": "2026-11-28"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2126794221097013252",
+          "handle": "legit_api",
+          "date": "2026-11-28"
+        },
+        {
+          "url": "https://x.com/i/status/2126798358085775786",
+          "handle": "legit_api",
+          "date": "2026-11-28"
+        },
+        {
+          "url": "https://x.com/i/status/2126812197468971294",
+          "handle": "legit_api",
+          "date": "2026-11-28"
+        },
+        {
+          "url": "https://x.com/i/status/2126886321050501242",
+          "handle": "AndrewCurran_",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://x.com/i/status/2126795728093692399",
+          "handle": "kimmonismus",
+          "date": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "antigravity-cli-1-5-releases",
+      "headline": "Antigravity CLI bringt Gemini 4 Neon und eigene Modelle für Planner und Executor",
+      "status": "confirmed",
+      "summary": "Laut Changelog auf GitHub hat Google die Antigravity CLI in den Versionen 1.5.13 bis 1.5.18 erweitert: 1.5.13 bringt Gemini 4 Neon mit den Stufen Low, Medium, High und XHigh, 1.5.14 erlaubt für den Orchestrator getrennte Modelle und Effort-Stufen für Planner und Executor und ergänzt einen Live-Overview im /swarm board. Später kommen Default-Effort High, Skills aus ~/.agents/skills und Countdowns in /usage dazu, 1.5.18 behebt nur Bugs. Die Zahlen von StatsWire mit 34 Verbesserungen und 65 Fixes lassen sich im Changelog nicht nachvollziehen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2126560844251042173",
+        "handle": "StatsWire",
+        "date": "2026-11-28",
+        "via": true
+      },
+      "original": {
+        "url": "https://raw.githubusercontent.com/google-antigravity/antigravity-cli/main/CHANGELOG.md",
+        "label": "Changelog auf GitHub"
+      }
+    }
+  ]
+}
