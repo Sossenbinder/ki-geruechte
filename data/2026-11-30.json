@@ -1,0 +1,171 @@
+{
+  "issue": "2026-11-30",
+  "number": 45,
+  "title": "Google nennt Ursache der Kontosperre, DeepMind-Chef zu rekursiver Selbstverbesserung, Andrew Curran: Kryptoanalyse-Durchbruch angeblich von Anthropic",
+  "published": "2026-11-30",
+  "intro": "Google führt die Sperre eines Google-Kontos nach Antigravity-Nutzung auf automatische Sicherheitssignale zurück, das Konto ist wieder freigeschaltet. DeepMind-Chef Koray Kavukcuoglu führt Geminis Sprung und das höhere Release-Tempo laut der Financial Times auf Fortschritte bei rekursiver Selbstverbesserung zurück. Außerdem: Andrew Curran schreibt einen angeblichen Kryptoanalyse-Durchbruch Anthropic zu und verweist auf eine neue Review-Gruppe von Kryptografen, bestätigt ist davon nichts, Anthropic schaltet Claude Sonnet 4.5 in der API ab, und die Antigravity CLI bekommt Version 1.5.19; jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "google-account-lockdown-cause",
+      "headline": "Google: Kontosperre kam von Sicherheitssystemen, nicht von Antigravity",
+      "status": "confirmed",
+      "summary": "Update zur gestrigen Meldung: Die Sperre des Google-Kontos nach Nutzung der Antigravity CLI ging auf automatische Signale der Kontosicherheit zurück, nicht auf die Antigravity-Nutzung, heißt es in einem Statement von Google-Seite; das Konto ist wieder freigeschaltet, und Google will sich den ganzen Bereich ansehen. Der Autor des Posts ist nicht eindeutig erkennbar; Logan Kilpatrick antwortet darunter mit „@sundarpichai +1“, das Statement kommt also vermutlich von Sundar Pichai. Kilpatrick schreibt außerdem, man verliere sein Google-Konto nicht durch die Nutzung von Neon, die meisten sollen künftig selbst entsperren und Einspruch einlegen können; Theo nennt die Lage trotzdem „horrible“ und fordert eine dauerhafte Lösung. Wie viele Konten betroffen waren und ob weitere gemeldete Sperren dieselbe Ursache haben, ist offen; T3 Code musste derweil nach eigener Aussage auf Bitte von Google die Anzeige der Antigravity-Nutzungslimits entfernen, weil sie nicht den Nutzungsbedingungen entspreche.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2127253535335350396",
+        "handle": "OfficialLoganK",
+        "date": "2026-11-30",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2127254777033896369",
+          "handle": "OfficialLoganK",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://x.com/i/status/2127249082037219758",
+          "handle": "OfficialLoganK",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://x.com/i/status/2127233755140243928",
+          "handle": "OfficialLoganK",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://x.com/i/status/2127222026578563134",
+          "handle": "NewsFromGoogle",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://x.com/i/status/2127166757223928261",
+          "handle": "theo",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://x.com/i/status/2127173266494353422",
+          "handle": "theo",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://x.com/i/status/2127243524823498877",
+          "handle": "StatsWire",
+          "date": "2026-11-30"
+        }
+      ],
+      "original": {
+        "url": "https://x.com/i/status/2127253022636130380",
+        "label": "Statement von Google-Seite, vermutlich Sundar Pichai"
+      }
+    },
+    {
+      "id": "deepmind-rsi-ft-interview",
+      "headline": "DeepMind-Chef führt Geminis Tempo auf rekursive Selbstverbesserung zurück",
+      "status": "confirmed",
+      "summary": "Koray Kavukcuoglu, seit August Nachfolger von Demis Hassabis an der Spitze von DeepMind, hat der Financial Times gesagt, dass Geminis jüngster Leistungssprung und das schnellere Release-Tempo von Google auf Fortschritte bei rekursiver Selbstverbesserung zurückgehen. Laut Posts auf X, die das Interview zitieren, ist es für ihn „priority zero“, an der Spitze zu sein, und Google werde die menschliche Aufsicht nie ganz aufgeben. Die Zitate stammen nur aus diesen Posts, Wortlaut und Kontext im FT-Artikel sowie die Definition von rekursiver Selbstverbesserung im Interview sind daher offen; ein neues Modell oder einen Termin gibt es nicht. Die Schlussfolgerung von kimmonismus, alle großen Labs hätten RSI intern fast oder schon erreicht, ist seine Interpretation und kein Beleg.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2126950032339578938",
+        "handle": "AndrewCurran_",
+        "date": "2026-11-29",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2127011813195718704",
+          "handle": "kimmonismus",
+          "date": "2026-11-29"
+        }
+      ],
+      "original": {
+        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+        "label": "Financial Times"
+      }
+    },
+    {
+      "id": "ai-lab-crypto-cirg",
+      "headline": "Bericht: Andrew Curran sieht Anthropic hinter Kryptoanalyse-Durchbruch",
+      "status": "rumor",
+      "summary": "Update zum Kryptoanalyse-Gerücht vom 28.11.: Andrew Curran behauptet jetzt, Anthropic habe einen großen Durchbruch in der theoretischen Kryptoanalyse erzielt und auf einem Workshop am MIT vorgestellt, und erwartet eine Ankündigung zunächst „as early as Monday“, später schreibt er nur noch „Tuesday“. Neu ist eine Website der Cryptography Incident Review Group (CIRG), laut eigener Beschreibung Kryptografen, die kryptoanalytische Fortschritte prüfen wollen; unter den 21 Mitgliedern sind Dan Boneh, Matthew Green, Nadia Heninger und Vinod Vaikuntanathan, angekündigt ist bisher nur ein „Forthcoming statement“, und der Workshop fand laut Workshop-Seite am 16. und 17. November statt. Vaikuntanathan, Gastgeber des Workshops, schreibt, die Spekulationen über KI-Labs, die Kryptografie brechen, seien teils aufgeblasen, teils schlicht falsch, und Anthropic-Ingenieur Steve Weis betont, die CIRG sei eine unabhängige Gruppe und keine Anthropic-Gruppe. Bestätigt ist nichts: Es gibt keine Mitteilung eines Labs, kein Paper und keinen Termin, die Zuordnung zu Anthropic ist Currans Schluss, und für einen Bruch von RSA oder anderer eingesetzter Verschlüsselung gibt es keinen Beleg; seine Zuspitzung „all encryption shall be cracked“ bezeichnet Curran selbst als eigene Vermutung über die Zukunft, nicht über die Gegenwart.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2127127873802911864",
+        "handle": "AndrewCurran_",
+        "date": "2026-11-29"
+      },
+      "more_sources": [
+        {
+          "url": "https://twitter.com/Vinod_MIT/status/2127039884200468856",
+          "handle": "Vinod_MIT",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://x.com/i/status/2127132553996046630",
+          "handle": "AndrewCurran_",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://x.com/i/status/2127232052638749153",
+          "handle": "AndrewCurran_",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://x.com/i/status/2127027296020140141",
+          "handle": "kimmonismus",
+          "date": "2026-11-29"
+        }
+      ],
+      "original": {
+        "url": "https://cirg.org/",
+        "label": "CIRG-Website"
+      }
+    },
+    {
+      "id": "claude-sonnet-4-5-api-retirement",
+      "headline": "Anthropic schaltet Claude Sonnet 4.5 in der API ab",
+      "status": "confirmed",
+      "summary": "Laut der Deprecation-Seite in Anthropics API-Doku wird claude-sonnet-4-5-20250929 heute, am 30. November 2026, auf der Claude API abgeschaltet, das gilt auch für die ID claude-sonnet-4-5 ohne Datum; angekündigt hatte Anthropic das am 30. September. Als Ersatz nennt die Doku claude-sonnet-5-5. Wer umsteigt, muss laut Migration Guide temperature, top_p und top_k entfernen, seit API-Version 2026-10-21 liefern sie einen 400-Fehler; dass alte Aufrufe ab jetzt mit 404 scheitern, schreiben nur Posts auf X, und ob auch Bedrock oder Vertex betroffen sind, ist offen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2127245981486047617",
+        "handle": "jatingargiitk",
+        "date": "2026-11-30",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2127225641623752917",
+          "handle": "findbestsol",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide",
+          "handle": "Anthropic docs",
+          "date": "2026-11-30"
+        }
+      ],
+      "original": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "label": "Anthropic-Doku"
+      }
+    },
+    {
+      "id": "antigravity-cli-1-5-19",
+      "headline": "Antigravity CLI 1.5.19 bringt Transcript-Modus und Aufräumbefehl",
+      "status": "confirmed",
+      "summary": "Laut Changelog auf GitHub bringt Version 1.5.19 der Antigravity CLI einen Transcript-Modus, der sich im Vollbild mit zweimal Esc bei leerem Prompt öffnet; dort lässt sich mit / suchen, mit [ und ] zwischen Prompts springen und mit r ein Prompt zum Bearbeiten zurück ins Eingabefeld holen, ohne Dateien zu ändern. Neu sind auch agy conversations list und agy conversations clean, die gespeicherte Unterhaltungen samt Speicherverbrauch anzeigen und alte oder große löschen, außerdem setzen Sessions mit laufenden Hintergrund-Tasks oder Subagents jetzt von selbst fort. Dazu kommen Fixes, etwa dass per Admin-Policy entfernte „Always allow“-Regeln nicht mehr mitten im Turn zurückkommen; ein Release-Datum steht nicht im Changelog, der schon eine Version 1.5.20 listet.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2127024779291238794",
+        "handle": "StatsWire",
+        "date": "2026-11-29",
+        "via": true
+      },
+      "original": {
+        "url": "https://raw.githubusercontent.com/google-antigravity/antigravity-cli/main/CHANGELOG.md",
+        "label": "Changelog auf GitHub"
+      }
+    }
+  ]
+}
