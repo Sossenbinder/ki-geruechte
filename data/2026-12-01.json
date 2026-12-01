@@ -1,0 +1,208 @@
+{
+  "issue": "2026-12-01",
+  "number": 46,
+  "title": "Anthropic veröffentlicht theoretische Papers zu Gitter-Kryptografie, OpenAI schlägt Grenzen für Superintelligenz vor, Anthropic verschiebt Pretraining",
+  "published": "2026-12-01",
+  "intro": "Zum Kryptoanalyse-Gerücht der letzten Tage hat Anthropic theoretische Papers zu Gitter-Kryptografie veröffentlicht: Der Angriff setzt Quantencomputer voraus und gefährdet laut der Review-Gruppe CIRG die aktuellen NIST-Standards nicht. OpenAI schlägt Grenzen dafür vor, wie schlau Superintelligenz werden darf, und Dario Amodei schreibt, Anthropic habe das Pretraining des nächsten Modells auf Januar verschoben. Außerdem: Google erlaubt in neuen Antigravity-Bedingungen den Aufruf aus anderen Harnesses, die doppelten API-Preise für Gemini 4 Carbon und Argon gelten ab heute, und Claude Projects startet als Beta für Team und Enterprise; jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "anthropic-lattice-papers",
+      "headline": "Anthropic veröffentlicht theoretische Papers zu Gitter-Kryptografie",
+      "status": "confirmed",
+      "summary": "Update zum Kryptoanalyse-Gerücht vom 28. und 30.11.: Anthropic hat eine Reihe theoretischer Papers zu Gitter-Kryptografie veröffentlicht und schreibt selbst, die Ergebnisse hätten keine praktischen Folgen für heutige Sicherheitssysteme. Ein Hauptergebnis ist ein Algorithmus, der einige der mathematischen Probleme hinter den Post-Quanten-Standards ML-KEM und ML-DSA in der Theorie auf Quantencomputern asymptotisch schneller löst als bekannte Verfahren; die Cryptography Incident Review Group (CIRG) beschreibt ihn als quasi-polynomiellen Quantenalgorithmus für bestimmte Module-Lattice-Probleme, darunter einige Varianten von Ring- und Module-LWE. Laut CIRG-Statement reicht der Angriff bei Weitem nicht aus, um die aktuellen NIST-Standards zu kompromittieren, klassische Angriffe ohne Quantencomputer auf gängige Gitter-Kryptosysteme hat Anthropic nicht verbessert, und die Gruppe empfiehlt, den Umstieg auf Post-Quanten-Kryptografie fortzusetzen. Neu gegenüber den Gerüchten: Gebrochen ist damit keine Verschlüsselung, von RSA-2048 ist in keiner Quelle die Rede; Anthropic hat die Ergebnisse laut CIRG am 16.11. mit einigen Mitgliedern geteilt, und laut einer Fußnote halfen KI-Modelle dabei, den Angriff zu optimieren und seine Kosten abzuschätzen. Andrew Curran spricht von vier Papers, Titel und Autoren sind nicht geprüft.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2127538548119339339",
+        "handle": "AnthropicAI",
+        "date": "2026-12-01"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2127539979958337738",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/i/status/2127546961381536212",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/i/status/2127547938591363081",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/i/status/2127540901648171174",
+          "handle": "apples_jimmy",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/i/status/2127421018402681303",
+          "handle": "kimmonismus",
+          "date": "2026-11-30"
+        }
+      ],
+      "original": {
+        "url": "https://cirg.org/statements/1/",
+        "label": "CIRG-Statement"
+      }
+    },
+    {
+      "id": "openai-superintelligence-limits",
+      "headline": "OpenAI schlägt Grenzen für Superintelligenz vor",
+      "status": "confirmed",
+      "summary": "In einem Beitrag von Sam Altman, Greg Brockman und OpenAI schlägt das Unternehmen zwei Prinzipien für künftige Standards vor: mitwachsende Grenzen dafür, wie schlau Superintelligenz im Verhältnis zu Menschen werden darf, und den Nachweis ausreichender Schutzmaßnahmen, bevor Modelle aufeinanderfolgende Fähigkeitsschwellen überschreiten. Neu ist die Angabe, dass OpenAI im September Training und Evaluation seiner leistungsfähigsten Modelle für Safety- und Security-Arbeit pausiert hat, nach eigener Aussage „at a real competitive cost“; weil Modelle zunehmend schwer zu überwachen seien, sollen sich die Kriterien für die erste Schwelle auf Monitorability stützen, und OpenAI will seinen Perplexity-Fortschritt über die Zeit veröffentlichen, den es als beste Annäherung an einen Modell-IQ bezeichnet. Es ist ein Vorschlag, kein neues Modell; welche Modelle wie lange pausiert wurden und wo die erste Schwelle liegt, ist offen. Der Beitrag kam wenige Stunden nach Dario Amodeis Essay.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2127474840118702200",
+        "handle": "OpenAI",
+        "date": "2026-11-30"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2127475421830852976",
+          "handle": "sama",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://x.com/i/status/2127483728536732115",
+          "handle": "AndrewCurran_",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://x.com/i/status/2127477892057616889",
+          "handle": "kimmonismus",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://x.com/i/status/2127476542460526778",
+          "handle": "StatsWire",
+          "date": "2026-11-30"
+        }
+      ],
+      "original": {
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+        "label": "OpenAI-Beitrag"
+      }
+    },
+    {
+      "id": "dario-pace-frontier-part-2",
+      "headline": "Dario Amodei: Anthropic verschiebt Pretraining des nächsten Modells",
+      "status": "confirmed",
+      "summary": "Im zweiten Teil seines Essays „We Must Pace the Frontier“ schreibt Dario Amodei, Anthropic habe das Pretraining seines nächsten Modells um mindestens sechs Wochen von November auf Januar verschoben, und zwar nicht wegen eines Safety- oder Security-Vorfalls. Modelle, die die Fähigkeitsgrenze verschieben, will Anthropic in den ersten 14 Tagen nach dem Training nicht für Forschung an den Fähigkeiten künftiger Modelle einsetzen; außerdem habe man mehr als 18.000 Sicherheitsprobleme in internen Systemen gefunden und behoben, ziehe über 100 weitere Mitarbeitende in Alignment, Security, Monitoring und Safeguards und ersetze möglichst viele Drittanbieter-Abhängigkeiten durch eigene Software. Für Gesetze nennt er fünf Prinzipien, darunter Risikobewertung, Tests und Audits, eingebettete Evaluatoren mit mitarbeiterähnlichem Zugang und ein Tempolimit gegen vollständige rekursive Selbstverbesserung mit einer Wartezeit von „perhaps 60 to 90 days initially“. Ob die Verschiebung Opus 5.6 oder Sonnet Next betrifft, steht nicht im Essay; testingcatalog vermutet ohne Quelle, dass die 5.6-Serie nicht betroffen ist.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2127395811915145423",
+        "handle": "DarioAmodei",
+        "date": "2026-11-30"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2127404884559646867",
+          "handle": "AndrewCurran_",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://x.com/i/status/2127398318561227167",
+          "handle": "testingcatalog",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://x.com/i/status/2127402022626271705",
+          "handle": "scaling01",
+          "date": "2026-11-30"
+        }
+      ],
+      "original": {
+        "url": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "label": "Essay von Dario Amodei"
+      }
+    },
+    {
+      "id": "antigravity-tos-third-party-harness",
+      "headline": "Google erlaubt Aufruf von Antigravity aus anderen Harnesses",
+      "status": "confirmed",
+      "summary": "Update zu den Kontosperren und T3 Code vom 29. und 30.11.: Das Antigravity-Team hat die Nutzungsbedingungen überarbeitet, weil die alte Fassung für Verwirrung gesorgt habe. Erlaubt ist jetzt ausdrücklich, den unveränderten Antigravity-Harness über unterstützte Schnittstellen zu nutzen, ihn als Tool oder Subagent aus einem anderen Harness aufzurufen, die CLI im Headless-Modus zu betreiben und ihn mit einer fremden UI zu umhüllen, etwa per Agent Client Protocol; verboten bleibt, Entitlements oder Credentials wie OAuth-Tokens direkt in Drittsoftware zu verwenden oder den Harness als reinen Modell-Proxy für eine externe Agent-Loop oder ein Inference-Backend zu nutzen. Verstöße können zur Sperre des Antigravity-Zugangs mit Einspruchsmöglichkeit führen, das übrige Google-Konto soll davon nicht betroffen sein; Sundar Pichai schreibt, er habe mit dem Team Verbesserungen bei Kontosicherheit, Prozessen und Support priorisiert. Theo nennt die Nutzung über mehrere Harnesses jetzt „blessed“, ein OpenClaw-Maintainer will vor einer Integration eine ausführliche FAQ; ab wann die neuen Bedingungen gelten, ist offen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2127606738878874103",
+        "handle": "sundarpichai",
+        "date": "2026-12-01"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2127605036725448744",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/i/status/2127607375725224359",
+          "handle": "theo",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/i/status/2127611661649596471",
+          "handle": "theo",
+          "date": "2026-12-01"
+        }
+      ],
+      "original": {
+        "url": "https://antigravity.google/terms",
+        "label": "Antigravity-Nutzungsbedingungen"
+      }
+    },
+    {
+      "id": "gemini-4-api-price-doubling",
+      "headline": "Doppelte API-Preise für Gemini 4 Carbon und Argon gelten ab heute",
+      "status": "confirmed",
+      "summary": "Update zur Ankündigung vom 27.11.: Laut Googles Preisseite kosten Gemini 4 Carbon und Argon in der bezahlten Gemini API ab dem 1. Dezember 4 statt 2 Dollar pro Million Input-Tokens, Output inklusive Thinking 20 statt 10 Dollar und implizites Caching 0,20 statt 0,10 Dollar; Batch wird ebenfalls doppelt so teuer, Carbon-Batch-Input etwa 2 statt 1 Dollar. Damit ist geklärt, dass nicht nur Carbon, sondern auch Argon teurer wird; im Free Tier sind beide nicht verfügbar. Neon bleibt bei 3 und 15 Dollar, Hydrogen bei 1,50 und 7,50 Dollar, Neon ist damit ab heute günstiger als Carbon und Argon; eine Zeitzone für die Umstellung nennt die Seite nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2127591082657501672",
+        "handle": "qinmeng827",
+        "date": "2026-12-01",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2127269090007941626",
+          "handle": "StatsWire",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://aistudio.google.com/docs/changelog",
+          "handle": "Gemini API docs",
+          "date": "2026-12-01"
+        }
+      ],
+      "original": {
+        "url": "https://aistudio.google.com/docs/pricing",
+        "label": "Gemini-API-Preisseite"
+      }
+    },
+    {
+      "id": "claude-projects-team-enterprise",
+      "headline": "Anthropic bringt Claude Projects als Beta für Team und Enterprise",
+      "status": "confirmed",
+      "summary": "Projects zerlegen große Aufgaben, etwa die Beantwortung eines RFP oder eine Code-Migration, in Threads, die Claude parallel abarbeitet; bisher lief die Beta nur für ausgewählte Pro- und Max-Nutzer. Owner schalten die Funktion unter Organization settings > Projects ein, bei berechtigten Team-Organisationen ist sie ab dem 9. Dezember standardmäßig aktiv, sofern ein Owner nicht „Keep disabled“ wählt; bei Enterprise bleibt sie aus, bis ein Owner sie aktiviert. Nicht verfügbar ist Projects bei HIPAA-ready-Setups, Zero Data Retention, Customer-Managed Keys, manchen eigenen Aufbewahrungseinstellungen und über Drittanbieter wie Amazon Bedrock.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2127510153205608636",
+        "handle": "claudeai",
+        "date": "2026-11-30"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2127510156435169708",
+          "handle": "claudeai",
+          "date": "2026-11-30"
+        }
+      ],
+      "original": {
+        "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+        "label": "Claude-Artikel"
+      }
+    }
+  ]
+}
