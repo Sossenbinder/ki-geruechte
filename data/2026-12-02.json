@@ -1,0 +1,167 @@
+{
+  "issue": "2026-12-02",
+  "number": 47,
+  "title": "Amazon veröffentlicht Open-Weights-Modell Ergo, OpenAI stellt GPT-6.2 Cyber vor, DeepMind bringt CellGemma",
+  "published": "2026-12-02",
+  "intro": "Amazon steigt mit Ergo bei den offenen Modellen ein: 1,1 Billionen Parameter, Fokus auf agentisches Coding, Gewichte auf Hugging Face. OpenAI stellt mit GPT-6.2 Cyber ein Security-Modell vor, das zunächst nur berechtigte Kunden bekommen, und Google DeepMind veröffentlicht CellGemma, ein offenes Modell, das die Reaktion menschlicher Zellen auf Medikamente vorhersagen soll. Außerdem: Laut StatsWire tauchen „gemini-eap“-Quotas für mehrere Modalitäten auf, und laut testingcatalog testet Google Gemini 4 Helium offenbar schon in der Arena, bestätigt ist beides nicht; jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "amazon-ergo-open-weights",
+      "headline": "Amazon veröffentlicht Open-Weights-Modell Ergo",
+      "status": "confirmed",
+      "summary": "Ergo ist ein Mixture-of-Experts-Modell mit 1,1 Billionen Parametern, davon 55 Milliarden aktiv pro Token, einem Kontextfenster von 1M Tokens und bis zu 128K Output-Tokens; es verarbeitet nur Text und ist laut Bedrock-Modellkarte für agentisches Coding und professionelle Arbeit gebaut. Die Gewichte liegen auf Hugging Face unter Amazon-FMR/Ergo (MXFP4, 626 GB, dazu MXFP8- und BF16-Varianten), die „Amazon Ergo Open-Weights License“ erlaubt kostenlos Betrieb, Fine-Tuning, Änderung, Weitergabe und kommerzielle Nutzung im Rahmen einer Acceptable Use Policy; in Bedrock heißt das Modell amazon.ergo-1.0 und läuft nur über Cross-Region Inference. Der Preis liegt bei 1 bzw. 3 Dollar pro Million Input- und Output-Tokens (US-Region 1,10 bzw. 3,30 Dollar), Amazon nennt über 400 Output-Tokens pro Sekunde, ein Turbo-Modus mit 2.200 Tokens pro Sekunde ist in einer begrenzten Preview, Preise dafür folgen. In Amazons eigener Benchmark-Tabelle erreicht Ergo 74,2 Prozent in DeepSWE, das beste offene Modell ist dort laut Amazon Kimi K3.1 Pro mit 77,9, dazu 46,2 Prozent in Terminal-Bench 4.0; unabhängige Evals gibt es noch nicht, Vergleiche mit Opus 5.5 und GPT-6 Astra stammen nur aus Posts auf X.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/kimmonismus/status/2127830217989197963",
+        "handle": "kimmonismus",
+        "date": "2026-12-01",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "handle": "Hugging Face",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+          "handle": "AWS docs",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/StatsWire/status/2127825614782558347",
+          "handle": "StatsWire",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/testingcatalog/status/2127856997017981197",
+          "handle": "testingcatalog",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2127857147870580932",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/theo/status/2127866133227450755",
+          "handle": "theo",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/surivenk/status/2127980027056693440",
+          "handle": "surivenk",
+          "date": "2026-12-02"
+        }
+      ],
+      "original": {
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "label": "Amazon-Ankündigung"
+      }
+    },
+    {
+      "id": "openai-gpt-6-2-cyber",
+      "headline": "OpenAI stellt GPT-6.2 Cyber für Security-Teams vor",
+      "status": "confirmed",
+      "summary": "OpenAI beschreibt GPT-6.2 Cyber als neues Modell mit „unprecedented cybersecurity capabilities“ und effizienterem Token-Verbrauch; berechtigte Kunden bekommen laut OpenAI Early Access über die OpenAI API, Codex und Amazon Bedrock, auf der gemeinsamen Seite von OpenAI und AWS heißt es zu Bedrock allerdings „coming soon“. Dazu finanziert OpenAI bis zu 25 Millionen Dollar an AWS-Credits für berechtigte AWS-Kunden aus Branchen der Daseinsvorsorge, je Kunde 50.000 Dollar für qualifizierte Daybreak-Modelle auf Bedrock, gültig bis 31.03.2027; das Vorgängermodell GPT-6 Cyber vom 05.11. ist für berechtigte AWS-Kunden ab sofort über Daybreak Red verfügbar. Es handelt sich um ein zugangsbeschränktes Spezialmodell der GPT-6.2-Reihe, kein neues Flaggschiff; Model-ID, Benchmarks und Preise nennt OpenAI bisher nicht, eine eigene Ankündigungsseite gibt es nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAI/status/2127921497021046995",
+        "handle": "OpenAI",
+        "date": "2026-12-02"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/testingcatalog/status/2127923378619105617",
+          "handle": "testingcatalog",
+          "date": "2026-12-02"
+        }
+      ],
+      "original": {
+        "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+        "label": "OpenAI-Beitrag zu AWS"
+      }
+    },
+    {
+      "id": "google-cellgemma",
+      "headline": "Google DeepMind veröffentlicht CellGemma für die Krebsforschung",
+      "status": "confirmed",
+      "summary": "CellGemma ist ein offenes Modell auf Basis der Gemma-4-E4B-Architektur, das vorhersagt, wie menschliche Zellen auf Medikamente reagieren; trainiert wurde es auf mehr als 564 Millionen Zellzuständen, laut Modellkarte hat es 8 Milliarden Parameter inklusive Embeddings, effektiv 4,5 Milliarden. Die Gewichte stehen unter Apache-2.0-Lizenz auf Hugging Face, dazu nennt Google Colab und Google AI Studio; laut Modellkarte ist CellGemma nur für die Forschung gedacht und darf nicht für Diagnosen oder die Patientenversorgung eingesetzt werden. Als Beispiel nennt Google einen Laborversuch: Schilddrüsenkrebszellen mit wenig GPNMB wurden nach Vorbehandlung mit vom Modell priorisierten Wirkstoffen von GPNMB-CAR-T-Zellen eliminiert, ohne Vorbehandlung nicht; unabhängig geprüft ist das bisher nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+        "handle": "GoogleDeepMind",
+        "date": "2026-12-01"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/sundarpichai/status/2127810568619012413",
+          "handle": "sundarpichai",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/demishassabis/status/2127850794989109276",
+          "handle": "demishassabis",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://huggingface.co/google/cellgemma-e4b",
+          "handle": "Hugging Face",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/testingcatalog/status/2127814436798730536",
+          "handle": "testingcatalog",
+          "date": "2026-12-01"
+        }
+      ],
+      "original": {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "label": "Google-Blog"
+      }
+    },
+    {
+      "id": "gemini-eap-quota-identifiers",
+      "headline": "Bericht: Google legt „gemini-eap“-Quotas für mehrere Modalitäten an",
+      "status": "rumor",
+      "summary": "Laut StatsWire stehen in Googles Vertex-AI-Quota-Registry neue Einträge wie gemini-eap, gemini-eap-audio, gemini-eap-embeddings, gemini-eap-flash und gemini-eap-image; in einem zweiten Post spricht StatsWire von acht neuen „gemini-eap“-Quota-Buckets für ein Early Access Program in der Gemini API, darunter auch -pro, -live, -video und -music. Die beiden Posts widersprechen sich teilweise (Vertex AI vs. Gemini API, fünf vs. acht Namen), Screenshots oder eine Google-Seite dazu liegen nicht vor. Quota-Namen sind keine Modelle: Dass Google Early-Access-Varianten für mehrere Modalitäten vorbereitet, ist StatsWires Deutung, Modellnamen und Termine gibt es nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2127841115080692062",
+        "handle": "StatsWire",
+        "date": "2026-12-01"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/StatsWire/status/2127841849561801057",
+          "handle": "StatsWire",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-helium-arena",
+      "headline": "Bericht: Google testet Gemini 4 Helium offenbar in der Arena",
+      "status": "rumor",
+      "summary": "Update zur Meldung vom 24.11. über Helium-Strings im Code der Gemini-Web-App und Googles Teaser mit Periodensystem-Motiv: Neu ist die Behauptung von testingcatalog, Google teste einen Checkpoint von Gemini 4 Helium seit mehreren Tagen in der Arena, und zwar unter dem Namen „gemini-4-carbon-high“. Eine Quelle nennt testingcatalog nicht, und weil gemini-4-carbon-high auch die Model-ID von Carbon in der CLI ist, kann hinter dem Eintrag ebenso gut Carbon selbst stecken. Dass Helium eine Flash-Lite-Variante ist, vermutet testingcatalog nur; Google hat weder eine Model-ID noch Preis oder Termin für Helium genannt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/testingcatalog/status/2127867456735863224",
+        "handle": "testingcatalog",
+        "date": "2026-12-01"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2127666519215636697",
+          "handle": "testingcatalog",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://x.com/i/status/2127768415800561967",
+          "handle": "ashawv5i",
+          "date": "2026-12-01"
+        }
+      ]
+    }
+  ]
+}
