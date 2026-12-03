@@ -1,0 +1,225 @@
+{
+  "issue": "2026-12-03",
+  "number": 48,
+  "title": "Tech-Konzerne drängen auf Post-Quanten-Kryptografie, Anthropic veröffentlicht Gegenbeispiel zum Invarianter-Unterraum-Problem, Google bringt Gemini 4 Live",
+  "published": "2026-12-03",
+  "intro": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI und Oracle unterstützen in einer gemeinsamen Erklärung den Aufruf der US-Regierung, schnell auf die Post-Quanten-Standards des NIST umzusteigen; CISA, NSA und ONCD schreiben dazu, amerikanische „SI“-Firmen hätten Entdeckungen gemeldet, die einen Teil der heute genutzten Kryptografie betreffen. Anthropic hat ein Paper samt Lean-Formalisierung veröffentlicht, laut dem ein internes Claude-Modell ein Gegenbeispiel zum Invarianter-Unterraum-Problem gefunden hat, unabhängig geprüft ist das bisher nicht. Außerdem: Google bringt die Audio-Modelle Gemini 4 Live und Live Translate, Claude- und OpenAI-Modelle laufen über AWS AI Factories im eigenen Rechenzentrum, OpenAI-Modelle bleiben in Grok Build, Dots kommen weltweit in die bezahlten ChatGPT-Pläne, und laut einzelnen Testern testet Anthropic offenbar neue Checkpoints von Opus Next und Sonnet Next; jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "post-quantum-joint-statement",
+      "headline": "Acht Tech-Konzerne unterstützen schnellen Umstieg auf Post-Quanten-Kryptografie",
+      "status": "confirmed",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI und Oracle schreiben in einer gemeinsamen Erklärung, sie unterstützten ausdrücklich die Empfehlung der US-Regierung, auf die Algorithmen der Post-Quanten-Standards des NIST umzusteigen und die Migration so schnell wie möglich voranzutreiben; man helfe Organisationen und Regierungen bei der Umstellung. Gemeint ist eine gemeinsame Mitteilung von CISA, NSA und dem Office of the National Cyber Director vom 02.12.: Darin heißt es, amerikanische „SI“-Firmen (SI steht dort für „Super Intelligence“) hätten Entdeckungen gemeldet, die die Sicherheit eines Teils der aktuell genutzten Kryptografie betreffen; nach Rücksprache mit diesen Firmen seien die Fortschritte keine unmittelbare und flächendeckende Bedrohung, Industrie und Behörden sollen ihre digitale Infrastruktur aber zügig aufrüsten. Die Mitteilung verweist auf die im Juni unterzeichnete Executive Order 14412, nennt aber keine Firmen, keine technischen Empfehlungen und keine Fristen. Was genau entdeckt wurde und ob es um Anthropics Gitter-Papers geht (siehe Ausgabe vom 01.12.), sagen weder Mitteilung noch Erklärung; Cloudflare schrieb bereits am 01.12. im eigenen Blog, Post-Quanten-Kryptografie sei weiterhin sicher und Anthropics Forschung betreffe eingesetzte Kryptosysteme nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128328091781226844",
+        "handle": "AnthropicAI",
+        "date": "2026-12-03"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128337212819357795",
+          "handle": "OpenAI",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "handle": "OpenAI-Blog",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "handle": "CISA",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+          "handle": "Cloudflare-Blog",
+          "date": "2026-12-01"
+        }
+      ],
+      "original": {
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "label": "Gemeinsame Erklärung bei Anthropic"
+      }
+    },
+    {
+      "id": "claude-invariant-subspace",
+      "headline": "Anthropic: Claude-Modell findet Gegenbeispiel zum Invarianter-Unterraum-Problem",
+      "status": "confirmed",
+      "summary": "Anthropic hat in seinem GitHub-Repo formal-math ein Paper mit dem Titel „A counterexample to the invariant subspace problem on ℓ²“ samt Lean-4-Formalisierung veröffentlicht: Es beschreibt einen beschränkten Operator auf ℓ² ohne nicht-trivialen abgeschlossenen invarianten Unterraum und beantwortet das Problem für separable unendlichdimensionale komplexe Hilberträume damit negativ. Laut README hat ein internes Claude-Forschungsmodell das Ergebnis gefunden und auch Paper und Lean-Code geschrieben, Anthropic-Forscher hätten die Argumentation gelesen und bestätigt; der Operator ist eine Kontraktion, gebaut als Normgrenzwert von Erweiterungen nilpotenter Operatoren auf endlichdimensionalen Räumen. Das README schränkt selbst ein, dass Lean zwar die Beweise prüft, aber keine Maschine prüft, ob Statement.lean dasselbe aussagt wie das Paper; Abweichungen zwischen Lean-Weg und Paper listet DEVIATIONS.md. Veröffentlicht hat es Anthropic selbst, unabhängig verifiziert ist das Ergebnis bisher nicht und ein Peer Review gibt es nicht, das README nennt weder Fachjournal noch arXiv-Eintrag; welches Modell genau dahintersteckt, sagt Anthropic nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128215012368081009",
+        "handle": "AndrewCurran_",
+        "date": "2026-12-02",
+        "via": true
+      },
+      "original": {
+        "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+        "label": "Anthropic-Repo auf GitHub"
+      }
+    },
+    {
+      "id": "gemini-4-live",
+      "headline": "Google veröffentlicht Audio-Modelle Gemini 4 Live und Gemini 4 Live Translate",
+      "status": "confirmed",
+      "summary": "Gemini 4 Live senkt die Latenz bis zum ersten Audio laut Google auf 0,39 Sekunden und ist damit mehr als dreimal so schnell wie Gemini 3.8 Live, in Tau Voice v2 erreicht es mit hohem Thinking 79,6 Prozent statt 65,1 Prozent; beide Modelle bringen mehr als 2.000 fertige Stimmen mit, Custom Voice Replication gibt es für Tier-3-Projekte in der Gemini API. Live Translate unterstützt mehr als 70 Sprachen und halbiert die Latenz bis zur ersten Übersetzung fast, von über drei auf unter zwei Sekunden, gemessen an 1.500 Sprachsegmenten in 12 Sprachpaaren. Beide Modelle sind als Preview in Google AI Studio und der Gemini Live API verfügbar, Gemini 4 Live steckt außerdem schon in Antigravity und der Gemini-App und kommt in den nächsten Wochen weltweit in Search Live; Live Translate kommt in die Translate-App, in Google Meet für berechtigte Abonnenten und Workspace-Kunden und auf Googles smarte Brille, die am 10.12. zunächst in den USA und Korea startet. Preise nennt Google im Blog nicht; laut StatsWire entsprechen sie Gemini 3.8 Live, also 0,75 bzw. 4,50 Dollar pro Million Text-Tokens für Input und Output und 3 bzw. 12 Dollar für Audio, bestätigt ist das nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128176059686248660",
+        "handle": "GoogleDeepMind",
+        "date": "2026-12-02"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128177250336166383",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://x.com/i/status/2128159921036558602",
+          "handle": "StatsWire",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://x.com/i/status/2128187674083442868",
+          "handle": "testingcatalog",
+          "date": "2026-12-02"
+        }
+      ],
+      "original": {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "label": "Google-Blog"
+      }
+    },
+    {
+      "id": "aws-ai-factories-claude-openai",
+      "headline": "Claude und OpenAI-Modelle laufen über AWS AI Factories im eigenen Rechenzentrum",
+      "status": "confirmed",
+      "summary": "Anthropic und OpenAI bringen ihre Modelle über AWS AI Factories in die Rechenzentren von Kunden: Der Kunde stellt Fläche, Strom und Kühlung, AWS baut und betreibt die Infrastruktur, ausgeliefert wird über Amazon Bedrock, und Prompts sowie Antworten bleiben vor Ort. Bei Anthropic gibt es Claude Opus, Sonnet und Haiku in freigegebenen Regionen, der Zugang zu Fable-Modellen hängt von der Region ab; Nationalität und Sicherheitsfreigabe der Betreiber legen Kunde und AWS gemeinsam fest, als Kunden nennt Anthropic Akbank aus der Türkei und Forlex aus Brasilien. OpenAI betont, dass Teams dieselben Bedrock-APIs wie in den AWS-Regionen nutzen können, welche Modelle on-premises laufen, sagt OpenAI nicht; Preise und die Liste der Regionen fehlen bei beiden.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128280613883162826",
+        "handle": "claudeai",
+        "date": "2026-12-03"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128193948124619259",
+          "handle": "OpenAI",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+          "handle": "OpenAI-Blog",
+          "date": "2026-12-01"
+        }
+      ],
+      "original": {
+        "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+        "label": "Claude-Artikel"
+      }
+    },
+    {
+      "id": "openai-spacex-grok-build",
+      "headline": "OpenAI einigt sich mit SpaceX, Modelle bleiben in Grok Build",
+      "status": "confirmed",
+      "summary": "OpenAI hat mit SpaceX eine neue Vereinbarung geschlossen, durch die OpenAI-Modelle einschließlich Astra in Grok Build, dem früheren Cursor, verfügbar bleiben; laut OpenAI soll der Zugang zu Astra-Modellen für mehr Entwickler und Unternehmen ausgeweitet werden, dazu kommen strengere Regeln, wie Modelle und ihre Outputs genutzt werden dürfen. Im August hatte OpenAI angekündigt, den Cursor-Vertrag nach der Übernahme durch SpaceX auslaufen zu lassen, mit geplantem Abschalttermin am 12.11., und den Zugang dann vorübergehend verlängert. Vertragsbedingungen, Preise und Termine nennt OpenAI nicht; laut testingcatalog sind GPT-6.2 Sol und Astra bereits verfügbar, laut Theo sind Nicht-Grok-Modelle nicht mehr im Abo enthalten und kosten zusätzliche Credits, bestätigt ist beides nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128275305320399293",
+        "handle": "OpenAI",
+        "date": "2026-12-03"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128277602653847580",
+          "handle": "testingcatalog",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/i/status/2128310795385840058",
+          "handle": "theo",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/i/status/2128282014222840236",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-03"
+        }
+      ],
+      "original": {
+        "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+        "label": "OpenAI-Beitrag"
+      }
+    },
+    {
+      "id": "openai-dots-global",
+      "headline": "OpenAI bringt Dots weltweit in Plus, Pro und Business",
+      "status": "confirmed",
+      "summary": "Dots, OpenAIs persönliche Assistenten in ChatGPT, sind jetzt weltweit in Plus, Pro, Business Standard und Business Premium enthalten, ausdrücklich auch in der EU, Großbritannien, Island, Norwegen, der Schweiz und Liechtenstein; bei ChatGPT Enterprise sind sie standardmäßig aktiviert. Enterprise-Teams können Dots bis 13.01.2027 ohne Aufpreis testen, abgerechnet wird ab 14.01.2027; in Plus, Pro und Business gibt es vorübergehend erweiterte Nutzung, dazu kommen Wallet für Plus und Pro in den USA und ein Dots Privacy Center. Wie die Limits nach der Übergangszeit aussehen und ob Free und Go Dots bekommen, sagt OpenAI nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128136924430991456",
+        "handle": "OpenAI",
+        "date": "2026-12-02"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128248766792618217",
+          "handle": "sama",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://x.com/i/status/2128148538475552819",
+          "handle": "OpenAIDevs",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://x.com/i/status/2128148107309572509",
+          "handle": "kimmonismus",
+          "date": "2026-12-02"
+        }
+      ],
+      "original": {
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "label": "OpenAI-Blog"
+      }
+    },
+    {
+      "id": "opus-next-stealth-continues",
+      "headline": "Bericht: Anthropic testet offenbar neue Checkpoints von Opus Next und Sonnet Next",
+      "status": "rumor",
+      "summary": "Laut dem Tester legit_api hat Anthropic am Abend des 02.12. neue Checkpoints von Opus Next und Sonnet Next ausgerollt, nachdem er am Mittag noch geschrieben hatte, die Stealth-Tests seien beendet; die internen Hashes seien neu und das Routing wieder aktiv, synthwavedd berichtet Ähnliches für Sonnet bei einem Teil der Claude-Code-Nutzer. Das neue Opus nennt auf Nachfrage einen Reasoning-Effort-Wert von 25 bei xhigh, Sonnet 15; solche Selbstauskünfte sind Modell-Outputs, keine Spezifikationen, und dass der neue Checkpoint der bisher beste sei, ist die Einschätzung eines einzelnen Testers. Anthropic hat sich nicht geäußert, eine Model-ID, einen Namen wie Opus 5.6 oder einen Termin gibt es nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128198970266497338",
+        "handle": "legit_api",
+        "date": "2026-12-02"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128079930550362297",
+          "handle": "legit_api",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://x.com/i/status/2128198872761602542",
+          "handle": "synthwavedd",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://x.com/i/status/2128224206907428946",
+          "handle": "chetaslua",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://x.com/i/status/2128276389430243745",
+          "handle": "legit_api",
+          "date": "2026-12-03"
+        }
+      ]
+    }
+  ]
+}
