@@ -1,0 +1,203 @@
+{
+  "issue": "2026-12-04",
+  "number": 49,
+  "title": "Alibaba veröffentlicht Qwen4-35B-A3B, Berichte über NSA-Bitte an KI-Labore, MiniMax stellt M4 vor",
+  "published": "2026-12-04",
+  "intro": "Alibaba veröffentlicht mit Qwen4-35B-A3B das erste offene Modell der Qwen4-Familie, ein multimodales MoE-Modell mit etwa 3 Milliarden aktiven Parametern unter Apache 2.0. Zur gestrigen Post-Quanten-Meldung gibt es neue Berichte: Laut einem Post, der als Axios-Bericht weitergereicht wird, hat die NSA KI-Labore gebeten, ihre Krypto-Forschung zu pausieren, The Information und die FT berichten über weitere Details, bestätigt ist davon nichts. Außerdem: MiniMax stellt M4 vor, die Gewichte sollen erst in einigen Wochen folgen, Google bringt MedGemma 2 und Gemini 4 Neon in die Suche, laut Bloomberg will DeepSeek womöglich nicht mehr alle Modelle als Open Source veröffentlichen, und OpenAI verdoppelt ab März die Ultrafast-Preise für GPT-6.2; jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "qwen4-35b-a3b",
+      "headline": "Alibaba veröffentlicht Qwen4-35B-A3B als Open-Weights-Modell",
+      "status": "confirmed",
+      "summary": "Qwen4-35B-A3B ist ein nativ multimodales Mixture-of-Experts-Modell mit 35 Milliarden Parametern, davon laut Modellkarte etwa 3 Milliarden aktiv, dazu 20 Milliarden für N-Gram-Embeddings und 2 Milliarden für Multi-Token-Prediction; es nimmt Text, Bilder und Video entgegen, gibt Text aus und hat ein Kontextfenster von 1.048.576 Tokens. Die Gewichte stehen unter Apache 2.0 auf Hugging Face, laut Hugging-Face-Blog in BF16, FP8 und als GGUF, mit Day-0-Support in Transformers; vLLM, SGLang, Ollama und Unsloth haben ebenfalls Support angekündigt. Alibaba schreibt, das Modell schlage das dichte Qwen3.8-27B, liege auf dem Niveau von Qwen3.8-Flash-Next bei etwa einem Drittel der Größe und laufe quantisiert auf einer einzelnen GPU; Alibabas eigene Benchmark-Tabellen liegen nur als Bilder vor. Laut Artificial Analysis kommt es im Intelligence Index auf 25 Punkte, Qwen3.8 27B (xhigh) auf 20 und Qwen3.8-Flash-Next auf 28, die API kostet dort 0,06 bzw. 0,36 Dollar pro Million Input- und Output-Tokens; das sind Angaben eines Dritten. Es ist das erste kleine offene Modell der Qwen4-Familie, Qwen4-27B und größere Qwen4-Gewichte gibt es noch nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128672205282435077",
+        "handle": "Alibaba_Qwen",
+        "date": "2026-12-04"
+      },
+      "more_sources": [
+        {
+          "url": "https://huggingface.co/blog/qwen4",
+          "handle": "Hugging-Face-Blog",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/i/status/2128689014370918506",
+          "handle": "Alibaba_Qwen",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/i/status/2128705927318786164",
+          "handle": "indesjyo",
+          "date": "2026-12-04"
+        }
+      ],
+      "original": {
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "label": "Modellkarte auf Hugging Face"
+      }
+    },
+    {
+      "id": "crypto-nsa-followup-reports",
+      "headline": "Bericht: NSA bittet KI-Labore um Pause bei Krypto-Forschung",
+      "status": "rumor",
+      "summary": "Update zur Meldung vom 03.12. über die gemeinsame Post-Quanten-Erklärung der Tech-Konzerne: Laut einem Post von dnvolz, der auf X als Axios-Bericht weitergereicht wird, hat die NSA KI-Labore in den vergangenen Wochen gebeten, ihre Kryptografie-Forschung zu pausieren und weitere Arbeit daran auf ein kleines Team zu beschränken, das sich eng mit dem Geheimdienst abstimmt. Laut The Information warnt OpenAI seine Forscher davor, KI, auch nur intern verfügbare Modelle, für Arbeit an Faktorisierung, diskreten Logarithmen und ähnlicher Mathematik einzusetzen, Krypto-Forschung laufe dort nur noch nach dem Need-to-know-Prinzip; laut FT, wie kimmonismus zitiert, haben die gemeldeten Erkenntnisse RSA-2048 nicht gebrochen, neue Ergebnisse von OpenAI und Anthropic deuteten aber darauf hin, dass KI andere aktuell genutzte Verfahren früher angreifen könnte als erwartet. AndrewCurran_ schreibt, die Warnung der Behörden gehe auf Meldungen von Anthropic und OpenAI zurück, eine Quelle nennt er nicht. Keiner der Artikel war abrufbar, die Labs haben nichts davon bestätigt, und welche Verfahren betroffen sein könnten, ist offen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128549602718884346",
+        "handle": "dnvolz",
+        "date": "2026-12-03"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128580801717735912",
+          "handle": "apples_jimmy",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/i/status/2128580082096619665",
+          "handle": "theinformation",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/i/status/2128588193868222940",
+          "handle": "kimmonismus",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/i/status/2128588587478462646",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "minimax-m4",
+      "headline": "MiniMax stellt M4 vor, Gewichte folgen später",
+      "status": "confirmed",
+      "summary": "MiniMax M4 ist laut MiniMax-Blog ein nativ multimodales Modell mit 2,74 Billionen Parametern, davon 66 Milliarden aktiv pro Token, und einem Kontextfenster von 1 Million Tokens; die API kostet 0,80 Dollar pro Million Input-Tokens, 3,10 Dollar pro Million Output-Tokens und 0,05 Dollar für gecachten Input, außerdem gibt es M4 im M Plan und in MiniMax Code. Die Gewichte sind noch nicht veröffentlicht: MiniMax will sie nach internen und externen Safety-Evaluierungen freigeben und hofft, das in den nächsten Wochen abzuschließen, auf Hugging Face gibt es bisher kein M4-Repo. Dass M4 laut MiniMax-Report in 27 von 30 Benchmarks alle anderen offenen Modelle schlägt und auf Huaweis Ascend 950DT 1.589 Tokens pro Sekunde pro Chip schafft, stammt aus einem Post von kimmonismus, den Report selbst konnten wir nicht prüfen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128509154583015544",
+        "handle": "kimmonismus",
+        "date": "2026-12-03",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128509005370683781",
+          "handle": "testingcatalog",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/i/status/2128522897891414082",
+          "handle": "chetaslua",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/i/status/2128666232991940999",
+          "handle": "TheoZhang3321",
+          "date": "2026-12-04"
+        }
+      ],
+      "original": {
+        "url": "https://www.minimax.io/blog/m4",
+        "label": "MiniMax-Blog"
+      }
+    },
+    {
+      "id": "medgemma-2",
+      "headline": "Google veröffentlicht MedGemma 2 für Health-KI-Entwickler",
+      "status": "confirmed",
+      "summary": "MedGemma 2 basiert auf Gemma 4 und kommt in zwei Größen: als Mixture-of-Experts-Modell mit 26 Milliarden Parametern, davon 4 Milliarden aktiv pro Token, und als E4B mit effektiv 4 Milliarden Parametern; beide nehmen multimodalen Input und geben Text aus. Laut Google Research beherrscht MedGemma 2 natives Tool Calling, zitiert klinische Quellen, erzeugt SQL- und FHIR-Abfragen und schreibt Python-Code für klinische Scores; gegenüber Gemma 4 nennt Google etwa in MedAgentBench 6 bzw. 9 Prozent und in MedCalc-Bench-Verified 10 bzw. 56 Prozent Verbesserung. Die Modelle gibt es auf Hugging Face, im Model Garden von Google Cloud, über Ollama, vLLM, Unsloth, llama.cpp und MLX; laut Google sind die Outputs nicht für Diagnosen, Behandlungsentscheidungen oder andere direkte klinische Anwendungen gedacht, eine Lizenz nennt der Research-Post nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128536733155479702",
+        "handle": "sundarpichai",
+        "date": "2026-12-03"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128536778009108496",
+          "handle": "GoogleDeepMind",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/i/status/2128538250834772238",
+          "handle": "Google",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2",
+          "handle": "Google-Blog",
+          "date": "2026-12-03"
+        }
+      ],
+      "original": {
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "label": "Google-Research-Blog"
+      }
+    },
+    {
+      "id": "gemini-4-neon-search-and-event",
+      "headline": "Google bringt Gemini 4 Neon in den KI-Modus der Suche",
+      "status": "confirmed",
+      "summary": "Abonnenten von Google AI Pro und Ultra können Gemini 4 Neon jetzt im KI-Modus der Google-Suche über das Modell-Dropdown auswählen, die Funktion wird weltweit ausgerollt; Google bewirbt das für schwierigere und mehrstufige Fragen. Neon selbst ist kein neues Modell, es ist seit dem 18.11. verfügbar; Länder, Sprachen und Zeitplan des Rollouts nennt Google nicht. OfficialLoganK von Google lädt außerdem für den 10.12. zu einem Gemini-4-Abend in San Francisco ein, mit Demos und Leuten aus dem Team, Teilnahme nur auf Bewerbung; genannt werden Argon, Carbon, Hydrogen und Neon, ob dort etwas Neues vorgestellt wird, sagt Google nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128672364518887798",
+        "handle": "Google",
+        "date": "2026-12-04"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128647420531851513",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-limit-open-source",
+      "headline": "Bericht: DeepSeek könnte Open-Source-Releases einschränken",
+      "status": "rumor",
+      "summary": "Laut einem Post von Bloomberg auf X hat DeepSeek erklärt, womöglich nicht mehr alle seine Modelle als Open Source zu veröffentlichen, und nennt als Grund Sicherheitsbedenken, unter anderem Cyberangriffe. Den Bloomberg-Artikel konnten wir nicht lesen, auf der Website von DeepSeek findet sich keine entsprechende Aussage. Wer bei DeepSeek das wo gesagt hat, welche Modelle betroffen wären und ab wann, ist offen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128582583071940919",
+        "handle": "business",
+        "date": "2026-12-03"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128633164872785970",
+          "handle": "scaling01",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/i/status/2128654299207200904",
+          "handle": "testingcatalog",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "openai-ultrafast-pricing",
+      "headline": "OpenAI verdoppelt Ultrafast-Preise für GPT-6.2 ab März",
+      "status": "confirmed",
+      "summary": "Laut OpenAIs API-Preisseite kostet Ultrafast für GPT-6.2 Astra und GPT-6.2 Sol bis 28.02.2027 das Dreifache des Standardpreises und ab 01.03.2027 (Pacific Time) das Sechsfache. Beim Input heißt das für Astra 24 statt künftig 48 Dollar pro Million Tokens bei einem Standardpreis von 8 Dollar, für Sol 6 statt 12 Dollar bei einem Standardpreis von 2 Dollar. Weitere Angaben von StatsWire, etwa zu Output-Preisen oder zum Verbrauch in ChatGPT Pro, sind auf der Preisseite nicht geprüft.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128683710492860589",
+        "handle": "StatsWire",
+        "date": "2026-12-04",
+        "via": true
+      },
+      "original": {
+        "url": "https://developers.openai.com/api/docs/pricing",
+        "label": "OpenAI-Preisseite"
+      }
+    }
+  ]
+}
