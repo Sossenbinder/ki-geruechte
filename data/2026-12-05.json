@@ -1,0 +1,225 @@
+{
+  "issue": "2026-12-05",
+  "number": 50,
+  "title": "Anthropic zeigt Pretraining-Loss interner Modelle, OpenAI veröffentlicht Manuskripte zu exotischen 4-Sphären, P=BQP-Gerücht offenbar Fehlalarm",
+  "published": "2026-12-05",
+  "intro": "Anthropic veröffentlicht seine Pretraining-Loss-Kurve und bestätigt dabei erstmals offiziell, dass intern leistungsfähigere Modelle laufen; OpenAI stellt sechs Manuskripte samt Lean-Formalisierung zu exotischen 4-Sphären in sein Mathe-Repo. Das Gerücht, OpenAI habe einen Beweis für P = BQP, wird laut Posts mit Verweis auf OpenAI-Quellen dementiert, bestätigt ist dabei weder das eine noch das andere. Außerdem: Google meldet 100 Billionen API-Tokens für Gemini 4 Neon, laut Trackern bereitet Claude Code das Routing für einen Sonnet-Nachfolger vor, Artificial Analysis bewertet MiniMax M4, und hinter dem Videomodell „Black Falcon“ steckt laut Code-Funden offenbar Alibabas Wan 4.0; jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "anthropic-pretraining-loss",
+      "headline": "Anthropic veröffentlicht Pretraining-Loss-Kurve, darunter interne Modelle",
+      "status": "confirmed",
+      "summary": "Anthropics Chief Science Officer Jared Kaplan zeigt im Research-Beitrag „Measuring model capabilities for pacing the frontier“ die Pretraining-Loss-Kurve von Anthropic, als Antwort darauf, dass OpenAI-Chefwissenschaftler Jakub Pachocki im Vormonat OpenAIs Loss-Trend veröffentlicht hatte. Kaplan schreibt, die meisten Claude-Modelle, die Anthropic dieses Jahr veröffentlicht hat, seien mit weniger als 10²⁶ FLOPs trainiert worden; RL habe große Fähigkeitssprünge gebracht, den Loss aber kaum verändert; Kaplan wägt deshalb Vor- und Nachteile von Loss als Maß für den Stand der Frontier ab. Als Vergleich nutzt Anthropic eine interne Version des Epoch Capabilities Index (AECI), etwa 130, 133 und 140 Punkte für Sonnet 3.5, 3.6 und 3.7 sowie 127 für GPT-4o, 142,5 für o1, 137 für GPT-4.5 und 149 für o3, die besten veröffentlichten Modelle der Labs lägen jeweils innerhalb von etwa zehn Punkten. In den Diagrammen tauchen auch „interne Modelle“ auf, das mit dem niedrigsten Loss nennt Anthropic sein leistungsfähigstes intern eingesetztes Modell; das ist die erste offizielle Aussage von Anthropic, dass es solche Modelle gibt, Name, Model-ID und Termin fehlen. AECI-Werte für die internen Modelle nennt der Beitrag im Text nicht; synthwavedd, TokenGremlin, testingcatalog und scaling01 lesen aus demselben Diagramm etwa 176, 182 und 186 Punkte (186,3) ab, gegenüber 179,4 für Fable 5.2, und die Namen Sonnet-Next und Opus-Next stammen ebenfalls von ihnen, nicht von Anthropic.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128932614069444731",
+        "handle": "AnthropicAI",
+        "date": "2026-12-04"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128937546805567671",
+          "handle": "synthwavedd",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/i/status/2128944429700698473",
+          "handle": "TokenGremlin",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/i/status/2128959500719997331",
+          "handle": "testingcatalog",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/i/status/2128948327844823193",
+          "handle": "scaling01",
+          "date": "2026-12-04"
+        }
+      ],
+      "original": {
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "label": "Anthropic-Research-Beitrag"
+      }
+    },
+    {
+      "id": "openai-math-exotic-four-spheres",
+      "headline": "OpenAI veröffentlicht sechs Manuskripte zu exotischen 4-Sphären",
+      "status": "confirmed",
+      "summary": "OpenAI hat im GitHub-Repo openai/math sechs Manuskripte zu exotischen 4-Sphären samt Lean-Formalisierung veröffentlicht, im Verlauf des Repos eingetragen unter „Exotic four-spheres and the smooth Poincaré conjecture“ mit Datum 04.12.2026. Laut diesem Eintrag verfolgen die Arbeiten zwei Ansätze, einen über Khovanov-Homologie und einen über nichtabelsche Monopole; der Lean-Beweis soll zeigen, dass es eine glatte 4-Mannigfaltigkeit gibt, die zur Standard-4-Sphäre homöomorph, aber nicht diffeomorph ist. Die Manuskripte stammen laut README von einem nicht genannten internen OpenAI-Modell, OpenAI bezeichnet sie als Rohdaten der Forschung statt fertiger Paper und schreibt selbst, nicht formalisierte Ergebnisse könnten Fehler enthalten; im Oktober hatte OpenAI drei Manuskripte wegen eines Vorzeichenfehlers zurückgezogen. Ob die Mathematik stimmt, ist offen: Die PDFs und die Lean-Datei haben wir nicht geprüft, und ob die Formalisierung auch die im Titel eines Manuskripts genannten unendlich vielen exotischen 4-Sphären abdeckt, ist unklar.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129026724486885436",
+        "handle": "AndrewCurran_",
+        "date": "2026-12-05",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2129027342274302435",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-05"
+        }
+      ],
+      "original": {
+        "url": "https://github.com/openai/math",
+        "label": "OpenAI-Repo auf GitHub"
+      }
+    },
+    {
+      "id": "openai-p-bqp-false-positive",
+      "headline": "Gerücht über P=BQP-Beweis bei OpenAI offenbar Fehlalarm",
+      "status": "rumor",
+      "summary": "Update zur Meldung vom 04.12. über die NSA und KI-Labore: Am Abend des 04.12. verbreitete sich ein Post von Godel Terminal, den kimmonismus und AndrewCurran_ Martin Shkreli zuschreiben, laut dem OpenAI den Geheimdiensten einen Beweis für P = BQP gemeldet habe, dazu die Behauptung eines ungenannten Tech-CEOs, Kryptografie auf Basis elliptischer Kurven lasse sich binnen Monaten praktisch knacken. Gegen 0:35 Uhr leiteten testingcatalog und AndrewCurran_ Posts weiter, nach denen OpenAI-Quellen das dementieren und OpenAI kein solches Ergebnis hat; von wem genau die Dementis stammen, geht aus den Posts nicht hervor, eine offizielle OpenAI-Stellungnahme haben wir nicht gefunden. Zur gleichen Zeit fiel Bitcoin laut einem von scaling01 zitierten Post unter 42.000 Dollar, fast 20 Prozent im Tagesverlauf; ob das mit dem Gerücht zusammenhängt, ist offen. AndrewCurran_ schreibt außerdem, OpenAI und Anthropic hätten der NSA je einen Durchbruch in der Kryptografie gemeldet, was genau, sei unbekannt; auch das ist nicht bestätigt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128997109915611634",
+        "handle": "AndrewCurran_",
+        "date": "2026-12-05"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128996329070428635",
+          "handle": "testingcatalog",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2128951167614886331",
+          "handle": "kimmonismus",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/i/status/2128965105979404342",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/i/status/2128995167654875597",
+          "handle": "scaling01",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2129003936720003508",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-neon-100t-tokens",
+      "headline": "Google meldet 100 Billionen API-Tokens für Gemini 4 Neon",
+      "status": "confirmed",
+      "summary": "Laut Sundar Pichai hat Gemini 4 Neon zwei Wochen nach dem Start 100 Billionen kumulierte Tokens über Googles APIs erreicht, 50 Prozent schneller als jedes frühere Google-Modell; Logan Kilpatrick stellt klar, dass das nur die API ist, nicht Antigravity. Außerdem sind laut Pichai die täglich aktiven Nutzer von Antigravity um mehr als 60 Prozent gestiegen, die bezahlten Abos von Google AI Ultra haben sich seit dem Start von Gemini 4 mehr als verdoppelt, und die Gemini-App wird so viel genutzt wie nie; absolute Zahlen und wie die 50 Prozent gemessen sind, nennt Google nicht. Kilpatrick meldet dazu sofortige Upgrades der Quota-Tiers in der Gemini API und Verbesserungen beim Caching, die die Cache-Trefferquote in vielen Fällen um mehr als 10 Prozent erhöhen; schnellere Rate-Limit-Erhöhungen in unter 10 Minuten für berechtigte Kunden sollen möglichst nächste Woche folgen. Im Changelog der Gemini API steht für den 04.12. ein dauerhaftes implizites Caching auf SSD für Gemini-4-Modelle, das verdrängte Cache-Präfixe bis zu 12 Stunden speichert, ob das die von Kilpatrick gemeinte Änderung ist, ist nicht gesagt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129009868380279120",
+        "handle": "sundarpichai",
+        "date": "2026-12-05"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2129011456029122582",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2129030031532065156",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2128985771411673205",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/i/status/2128986098135392687",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://aistudio.google.com/docs/changelog",
+          "handle": "Gemini-API-Changelog",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-sonnet-next-fallback",
+      "headline": "Bericht: Claude Code bereitet Routing für neues Sonnet-Modell vor",
+      "status": "rumor",
+      "summary": "Laut synthwavedd behandelt das neueste Claude-Code-Update Fallbacks für Modelle neuer als Sonnet 5.5 anders: Die Fallbacks für Cyber und ML zeigen nun auf Sonnet 5 statt bisher Opus 4.8 bzw. Opus 5, und das gilt nur für künftige Sonnet-Modelle, an der Fallback-Liste für Opus habe sich nichts geändert. StatsWire beschreibt für Claude Code 2.1.337 (npm `next`) ein Routing für Sonnet-Versionen über 5.5 mit Opus 5 als Fallback für Bio und Sonnet 5 für Cyber und Frontier, die beiden Tracker widersprechen sich also darin, welche Fallbacks betroffen sind. Im öffentlichen Changelog von Claude Code steht zu 2.1.337 vom 04.12. nichts dazu, das widerlegt die Berichte nicht, sie beruhen aber allein auf der Code-Analyse der Tracker. Dass ein Release kurz bevorsteht, ist synthwavedds Schlussfolgerung; Anthropic hat sich nicht geäußert, und weder der Name Sonnet 5.6 noch ein Termin sind bestätigt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128908322115879402",
+        "handle": "synthwavedd",
+        "date": "2026-12-04"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128909897765195788",
+          "handle": "synthwavedd",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/i/status/2128932874782953744",
+          "handle": "StatsWire",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "minimax-m4-aa-47",
+      "headline": "Artificial Analysis: MiniMax M4 kommt im Intelligence Index auf 47 Punkte",
+      "status": "confirmed",
+      "summary": "Update zur Meldung vom 04.12.: Artificial Analysis gibt MiniMax M4 im Intelligence Index (v5.0.2) 47 Punkte, gleichauf mit Kimi K3.1 Pro bei weniger als halb so hohen Kosten pro Aufgabe; auf der Modellseite stehen 1,74 Dollar pro Index-Aufgabe, im Schnitt erzeugt M4 laut AA 149.000 Output-Tokens pro Aufgabe. Im Wissenstest AA-Omniscience v1.1 kommt M4 laut AA auf 16 Punkte, bei 41 Prozent Genauigkeit und 42 Prozent Halluzinationsrate. AA listet M4 mit 66 Milliarden aktiven von insgesamt etwa 2,7 Billionen Parametern als proprietäres Modell, die Gewichte sind dort als nicht verfügbar markiert.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2128949346867843393",
+        "handle": "ArtificialAnlys",
+        "date": "2026-12-04"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128949349564703155",
+          "handle": "ArtificialAnlys",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/i/status/2128949352882475186",
+          "handle": "ArtificialAnlys",
+          "date": "2026-12-04"
+        }
+      ],
+      "original": {
+        "url": "https://artificialanalysis.ai/models/minimax-m4",
+        "label": "Modellseite bei Artificial Analysis"
+      }
+    },
+    {
+      "id": "wan-4-black-falcon",
+      "headline": "Bericht: Alibaba testet Wan 4.0 offenbar als „Black Falcon“",
+      "status": "rumor",
+      "summary": "Ein Videomodell namens „Black Falcon“ steht laut TokenGremlin mit mehr als 900 Stimmen auf Platz 1 der Higgsfield Arena, vor Seedance 2.5. Ein Account, dessen Post testingcatalog weiterleitet, will im Frontend-Code von Higgsfield eine Regel gefunden haben, die „Wan 4“ als „Black Falcon“ anzeigt, dazu den Eintrag VIDEO_WAN_40 = \"black_falcon\"; prüfen konnten wir das nicht, und die Werte von 1.173 Elo und 61,7 Prozent Siegquote nennt nur testingcatalog. Laut chetaslua erzeugt das Modell bis zu 45 Sekunden Video in 1080p. Von Alibaba gibt es keine Aussage, und auf GitHub und Hugging Face findet sich nichts zu Wan 4.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129001323773178073",
+        "handle": "testingcatalog",
+        "date": "2026-12-05"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2128974915931910327",
+          "handle": "TokenGremlin",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/i/status/2128974830699749835",
+          "handle": "chetaslua",
+          "date": "2026-12-04"
+        }
+      ]
+    }
+  ]
+}
