@@ -1,0 +1,230 @@
+{
+  "issue": "2026-12-06",
+  "number": 51,
+  "title": "Anthropic und OpenAI bestätigen Schwächen in Kryptografie, Gemini 4 Cobalt und Krypton offenbar in Google-Code, Antigravity meldet 5 Millionen Nutzer",
+  "published": "2026-12-06",
+  "intro": "Anthropic und OpenAI bestätigen in einer gemeinsamen Erklärung, dass ihre Forscher beim Testen unveröffentlichter Modelle Schwächen in einem Teil der Internet-Kryptografie gefunden haben; welche Verfahren betroffen sind, sagen sie nicht. Laut Code-Funden auf X stehen die Namen Gemini 4 Cobalt und Krypton in Google-nahen Repos, und laut X-Posts hat Google DeepMind fast 28.000 Paper nach Lean übersetzt, auf GitHub belegbar sind bisher nur die Repos. Außerdem: Antigravity meldet 5 Millionen wöchentlich aktive Nutzer, vLLM und SGLang bekommen offenbar Support für DeepSeek V4.1, das Stealth-Modell Tinsel Alpha stammt laut Community-Recherchen offenbar von Meta, und OpenAI nimmt GPT-5.6 Sol und Terra aus Codex; jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "joint-statement-cryptography",
+      "headline": "Anthropic und OpenAI bestätigen Schwächen in verbreiteter Kryptografie",
+      "status": "confirmed",
+      "summary": "Update zu den Meldungen vom 03. und 04.12.: Anthropic und OpenAI schreiben in einer gemeinsamen Erklärung, dass Forscher beider Firmen beim Testen unveröffentlichter Modelle unabhängig voneinander Schwächen in einem Teil der im Internet genutzten Kryptografie gefunden haben. Die Schwächen liegen laut Erklärung in der zugrunde liegenden Mathematik und bestanden schon immer, sie betreffen die Post-Quanten-Standards des NIST nicht, sind keine unmittelbare Gefahr für die Öffentlichkeit und haben nichts mit Anthropics jüngsten Papern zu Gitter-Kryptografie zu tun. Beide Firmen haben die Funde nach eigenen Angaben umgehend der US-Regierung gemeldet, unterstützen deren Aufruf zum schnelleren Umstieg auf Post-Quanten-Kryptografie und ziehen die Migration ihrer eigenen Systeme auf das erste Halbjahr 2027 vor, kritische Systeme früher; Methoden und genaue Zeitpunkte der Funde veröffentlichen sie nicht, der Zugang zu den Ergebnissen ist eingeschränkt, und neue Safeguards sollen verhindern, dass ihre Modelle beim Bau neuer Angriffe auf verbreitete Kryptografie helfen. Es ist die erste offizielle Bestätigung aus den Labs zu den Berichten der vergangenen Tage. Welche Verfahren betroffen sind, wie viele Funde es gibt und wann sie gemacht wurden, sagt die Erklärung nicht; die Lesart von Matt Huang, es gebe neue theoretische Angriffe auf Elliptische-Kurven-Kryptografie, steht nicht darin, und ein Zusammenhang mit dem Bitcoin-Kursrutsch am Abend ist nicht belegt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129264898932899987",
+        "handle": "AnthropicAI",
+        "date": "2026-12-05"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2129265016436334731",
+          "handle": "OpenAI",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "handle": "OpenAI-Blog",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2129266700269068584",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2129276631000723476",
+          "handle": "testingcatalog",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2129278085065547987",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-05"
+        }
+      ],
+      "original": {
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "label": "Anthropic-News"
+      }
+    },
+    {
+      "id": "gemini-4-cobalt-krypton-strings",
+      "headline": "Bericht: Google-Code listet Gemini 4 Cobalt und Krypton als Pro-Modelle",
+      "status": "rumor",
+      "summary": "Laut testingcatalog und StatsWire stehen die bisher unveröffentlichten Modellnamen Gemini 4 Cobalt und Gemini 4 Krypton im Repo einer VS-Code-Extension eines Google-Cloud-Mitarbeiters, beide als Pro-Modelle eingestuft, dazu Gemini 4 Gluon als Flash-Lite. StatsWire nennt außerdem ein Android-Repo von Google mit der ID gemini-4-cobalt-eap neben den bereits veröffentlichten Argon, Carbon, Hydrogen und Neon; vermutlich gehen die Posts auf denselben Fund zurück. Die Repos konnten wir nicht prüfen, im Repo google-gemini/gemini-cli findet sich keiner der Namen, und Google hat sich nicht geäußert. Dass Krypton das große Gemini-4-Modell ist und nächste Woche kommt, vermutet kimmonismus, Termine und Spezifikationen gibt es nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129207672251543903",
+        "handle": "testingcatalog",
+        "date": "2026-12-05"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2129194501529010473",
+          "handle": "StatsWire",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2129253835851846009",
+          "handle": "StatsWire",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2129210724354572496",
+          "handle": "Prathkum",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2129230312878326197",
+          "handle": "kimmonismus",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "deepmind-lean-papers",
+      "headline": "Bericht: Google DeepMind stellt Lean-Fassungen von Forschungspapern auf GitHub",
+      "status": "rumor",
+      "summary": "Laut kimmonismus hat Google DeepMind fast 28.000 Forschungspaper ab 2008, davon mehr als 5.400 aus 2026, per KI nach Lean übersetzt und in einer gemeinsamen Bibliothek namens PaperLib auf GitHub gestellt. Belegen lässt sich nur ein Teil: In der GitHub-Organisation google-deepmind gibt es eine Reihe von Lean-Repos nach dem Muster formal-papers-<Jahr> unter Apache 2.0, die am 05. und 06.12. aktualisiert wurden. Die Zahlen, der Name PaperLib und dass Gemini 4 die Übersetzung erledigt hat, stehen nur in X-Posts; eine Ankündigung von Google gibt es nicht, und ob die Übersetzungen korrekt sind, ist offen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129295216393998787",
+        "handle": "kimmonismus",
+        "date": "2026-12-05"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2129317180273820092",
+          "handle": "Prathkum",
+          "date": "2026-12-05"
+        }
+      ],
+      "original": {
+        "url": "https://github.com/google-deepmind?q=paper&type=all",
+        "label": "Repos von Google DeepMind auf GitHub"
+      }
+    },
+    {
+      "id": "antigravity-5m-weekly-users",
+      "headline": "Antigravity meldet 5 Millionen wöchentliche Nutzer und setzt Quotas zurück",
+      "status": "confirmed",
+      "summary": "Ein Post zu Googles Antigravity meldet 5 Millionen wöchentlich aktive Nutzer und setzt die Gemini-Quotas für alle Nutzer zurück; Sundar Pichai hat den Post zitiert, Logan Kilpatrick hat darauf geantwortet. Auf der Antigravity-Website, im Changelog und in den Google-Blogs steht die Zahl nicht, sie stammt also nur von X, und wie Google wöchentlich aktive Nutzer zählt, ist nicht angegeben. Am 05.12. hatte Pichai bereits gemeldet, dass die täglich aktiven Nutzer von Antigravity um mehr als 60 Prozent gestiegen sind; den letzten Quota-Reset gab es am 22.11.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129340863381942277",
+        "handle": "sundarpichai",
+        "date": "2026-12-05"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2129342853163966610",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2129339180241093085",
+          "handle": "testingcatalog",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2129410543840899577",
+          "handle": "StatsWire",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4-1-engine-prs",
+      "headline": "Bericht: vLLM und SGLang bereiten Support für DeepSeek V4.1 vor",
+      "status": "rumor",
+      "summary": "Laut StatsWire referenzieren mehrere neue PRs in vLLM und SGLang DeepSeek V4.1 und Optimierungen für Engram-Checkpoints. Die PRs gibt es, etwa SGLang #55610 und #55715 und einen Draft in vLLM (#72023), eingereicht von externen Contributors, nicht erkennbar von DeepSeek; alle darin genannten Checkpoints sind V4.1-Flash, etwa nvidia/DeepSeek-V4.1-Flash-1017-NVFP4. Einen größeren V4.1-Checkpoint zeigen die PRs nicht, StatsWires Angabe, DeepSeek V4 Pro tauche in nächtlichen Benchmarks auf AMD MI35x auf, ist nicht belegt, und von DeepSeek gibt es keinen Post. Es geht also um Inference-Support für ein Modell, das weitgehend nach dem bereits bekannten V4.1-Flash aussieht, nicht um eine neue Modellankündigung.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129342556878364716",
+        "handle": "StatsWire",
+        "date": "2026-12-05"
+      },
+      "more_sources": [
+        {
+          "url": "https://github.com/sgl-project/sglang/pull/55610",
+          "handle": "SGLang-PR",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://github.com/sgl-project/sglang/pull/55715",
+          "handle": "SGLang-PR",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://github.com/vllm-project/vllm/pull/72023",
+          "handle": "vLLM-PR",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "tinsel-alpha-meta",
+      "headline": "Bericht: Stealth-Modell Tinsel Alpha stammt offenbar von Meta",
+      "status": "rumor",
+      "summary": "Auf OpenRouter und OpenCode ist ein kostenloses Stealth-Modell namens tinsel-alpha gelistet, beschrieben als kleines Modell für Coding- und Tool-Use-Aufgaben in großer Menge, mit 1 Million Tokens Kontext und Text-, Bild-, Video-, Datei- und Audio-Input; einen Hersteller nennen die Seiten nicht. Zwei Posts, die chetaslua weiterleitet, führen es auf Meta zurück: Einer vergleicht die Spezifikationen mit Metas Muse Ember 1.0, der andere will den Traffic bis ins Netz von Meta Platforms Ireland verfolgt haben. Prüfen konnten wir das nicht, Meta hat sich nicht geäußert, und ob es ein neues Modell oder Muse Ember unter anderem Namen ist und wie lange es kostenlos bleibt, ist offen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129067524549730778",
+        "handle": "StatsWire",
+        "date": "2026-12-05",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2129067641960849790",
+          "handle": "StatsWire",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2129082180425134270",
+          "handle": "chetaslua",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/i/status/2129082427813536042",
+          "handle": "chetaslua",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://opencode.ai/docs/zen/",
+          "handle": "OpenCode-Doku",
+          "date": "2026-12-05"
+        }
+      ],
+      "original": {
+        "url": "https://openrouter.ai/stealth/tinsel-alpha",
+        "label": "Modellseite bei OpenRouter"
+      }
+    },
+    {
+      "id": "codex-retire-gpt-5-6-sol-terra",
+      "headline": "OpenAI nimmt GPT-5.6 Sol und Terra aus Codex",
+      "status": "confirmed",
+      "summary": "Laut OpenAIs Codex-Doku hat Codex GPT-5.6 Sol und GPT-5.6 Terra am 02.12. für die meisten Nutzer aus der Modellauswahl entfernt. Ab dem 23.12. wechselt Codex in betroffenen Threads beim nächsten Senden automatisch das Modell: von GPT-5.6 Sol auf GPT-6.2 Sol, von GPT-5.6 Terra auf GPT-6.1 Terra. Ausgenommen sind laut Doku Daybreak-Blue- und UAE-Residency-Workspaces; einen Grund nennt OpenAI nicht, ein neues Modell ist damit nicht verbunden.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129208926834999360",
+        "handle": "StatsWire",
+        "date": "2026-12-05",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://learn.chatgpt.com/docs/changelog",
+          "handle": "Codex-Changelog",
+          "date": "2026-12-02"
+        }
+      ],
+      "original": {
+        "url": "https://learn.chatgpt.com/docs/models",
+        "label": "Codex-Doku zu Modellen"
+      }
+    }
+  ]
+}
