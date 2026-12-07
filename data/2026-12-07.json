@@ -1,0 +1,146 @@
+{
+  "issue": "2026-12-07",
+  "number": 52,
+  "title": "Laut Axios und Reuters bremst die US-Regierung KI-Labore bei Krypto-Forschung, Gemini offenbar mit Thinking-Level max, Amodei gegen einseitige Pause",
+  "published": "2026-12-07",
+  "intro": "Laut Axios und Reuters haben die US-Regierung und die NSA KI-Labore gebeten, ihre Arbeit an Mathematik zum Knacken von Verschlüsselung zu pausieren; den Reuters-Artikel konnten wir nicht lesen, und die Labs haben nichts bestätigt. Google DeepMind schreibt im README zu formal-papers, dass KI-Systeme die Lean-Fassungen autonom erstellt haben, und Gemini-API und Antigravity CLI kennen offenbar ein neues Thinking-Level max. Außerdem: Codex leitet laut testingcatalog manche Tester offenbar auf ein Modell namens Astra Next um, Antigravity bekommt offenbar PixelBot-Avatare, und Dario Amodei lehnt eine einseitige Pause der US-KI-Branche ab; jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "nsa-axios-reuters",
+      "headline": "Berichte: US-Regierung bremst KI-Labore bei Krypto-Forschung",
+      "status": "rumor",
+      "summary": "Update zur Meldung vom 04.12.: Axios hat am 06.12. einen neuen exklusiven Artikel von Jim VandeHei nachgelegt: Das Thema läuft demnach seit dem Sommer in privaten Gesprächen zwischen Trump-Regierung und den Frontier-Labs, und Anthropic, OpenAI und in geringerem Maß Google haben der NSA und der CAISI gemeldet, dass sie bei Mathematik, die beim Knacken von Verschlüsselung helfen könnte, schneller vorankommen als erwartet; geknackt haben sie Verschlüsselung demnach nicht, sie halten das mit genug Rechenleistung aber inzwischen für plausibel. Die Trump-Regierung hat die Labs laut Axios gebeten, diese Arbeit zu pausieren, ob alle das getan haben, ist unklar; außerdem prüft die NSA unveröffentlichte Modelle gründlicher als bekannt und bremst sie gelegentlich, und die Regierung hat mehrere Modelle abgelehnt oder zurückgezogen, welche, schreibt Axios nicht. Reuters berichtet laut X-Posts, die NSA erwäge weitreichende Auflagen für KI-gestützte Krypto-Forschung, etwa Sicherheitsfreigaben für heikle Arbeiten und dass die NSA wichtige Funde zuerst zu sehen bekommt, und Google, OpenAI und Anthropic hätten solche Arbeit auf Bitte der NSA pausiert. Den Reuters-Artikel selbst konnten wir nicht abrufen, und weder die NSA noch die Labs haben sich zu den Berichten geäußert.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129630448490025127",
+        "handle": "AndrewCurran_",
+        "date": "2026-12-06",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2129650688590491713",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://x.com/i/status/2129666004544540688",
+          "handle": "liquidtrading",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://x.com/i/status/2129667253864108085",
+          "handle": "firesidealpha",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://x.com/i/status/2129695644059328555",
+          "handle": "Polymarket",
+          "date": "2026-12-06"
+        }
+      ],
+      "original": {
+        "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+        "label": "Axios"
+      }
+    },
+    {
+      "id": "deepmind-formal-papers-readme",
+      "headline": "Google DeepMind: KI hat formal-papers autonom erstellt, Fehler erwartet",
+      "status": "confirmed",
+      "summary": "Update zur Meldung vom 06.12.: Das Haupt-Repo google-deepmind/formal-papers mit README weist die Lean-Fassungen als Projekt von Google DeepMind aus; sie stehen unter Apache 2.0, umfassen nur Werke unter freizügigen Lizenzen und sind laut README kein offiziell unterstütztes Google-Produkt, eine Ankündigung per Blog oder X haben wir nicht gefunden. Die Formalisierungen sind in Lean 4 geschrieben und nutzen die gemeinsame Bibliothek PaperLib, die auf Mathlib, TauCeti, cslib und cslib-frontier aufbaut und laut README breiter, aber weniger kuratiert ist; bekannte Sätze, deren Beweis noch fehlende Theorie bräuchte, stehen als „megatheorem“ mit einem privaten Lean-Axiom drin. Formalisierungen, Doku und Notizen haben laut README KI-Systeme autonom erstellt, und DeepMind rechnet mit Fehlern: Der Lean-4-Kernel prüft die Beweise ohne sorry, Definitionen und Aussagen können aber von der gemeinten Mathematik abweichen, und die Hinweise auf Abweichungen sind keine Fehlervorwürfe an die Originalpaper. Wie viele Paper es sind, steht nicht im README, die Zahlen fast 28.000 bzw. 27.939 und die 1.109 als „refuted“ markierten stammen nur aus X-Posts, und Gemini nennt das README nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129295216393998787",
+        "handle": "kimmonismus",
+        "date": "2026-12-05",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2129698008165982416",
+          "handle": "itsnextwork",
+          "date": "2026-12-06"
+        }
+      ],
+      "original": {
+        "url": "https://github.com/google-deepmind/formal-papers",
+        "label": "Repo google-deepmind/formal-papers auf GitHub"
+      }
+    },
+    {
+      "id": "gemini-thinking-level-max",
+      "headline": "Google bereitet offenbar Thinking-Level max für Gemini vor",
+      "status": "rumor",
+      "summary": "Laut einem Screenshot von lyraxana nennt die Gemini-API bei einem ungültigen thinking_level die Werte minimal, low, medium, high, xhigh und max als unterstützt, lehnt max für das getestete Modell aber mit „Thinking level THINKING_LEVEL_MAX is not supported for this model“ ab. StatsWire hat in der Antigravity CLI ein internes Feature-Gate THINKING_LEVEL_MAX gefunden; im Screenshot steht MAX = 6 im Enum ThinkingLevel, und Code-Kommentare nennen high als Obergrenze für gemini-4-carbon bzw. Argon, xhigh für gemini-4-hydrogen bzw. Neon. Welches Modell max bekommen soll und wann, ist unbekannt; die API haben wir nicht selbst getestet, und von Google gibt es dazu nichts.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129688295705563148",
+        "handle": "lyraxana",
+        "date": "2026-12-06"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2129789884428607751",
+          "handle": "StatsWire",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "openai-astra-next-codex",
+      "headline": "Bericht: Codex leitet manche Tester offenbar auf Astra Next um",
+      "status": "rumor",
+      "summary": "Laut testingcatalog leitet Codex Anfragen an GPT-6.2 Astra bei einigen Testern auf eine verbesserte Version des Astra-Modells um, die testingcatalog Astra Next nennt, möglicherweise GPT-6.3 Astra; ersten Tests zufolge ist es deutlich schneller und braucht weniger Tokens, ein Video liegt bei. Ähnliche Behauptungen zu GPT-6.3 Astra haben wir am 05. und 06.12. als Hype ausgelassen, neu ist ein Bericht speziell zu Codex mit Video. Eine Modell-ID gibt es nicht, der Name ist eine Vermutung, wie viele Tester betroffen sind und ob die Leistungsangaben stimmen, ist offen, und OpenAI hat weder das Modell noch einen Termin bestätigt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129736411863519309",
+        "handle": "testingcatalog",
+        "date": "2026-12-07"
+      }
+    },
+    {
+      "id": "antigravity-pixelbots",
+      "headline": "Bericht: Antigravity bekommt animierte PixelBot-Avatare",
+      "status": "rumor",
+      "summary": "Laut testingcatalog enthält der neueste Antigravity-Build PixelBots mit eigenen animierten Avataren: 200 Designs, jeweils mit Name und einem Hintergrund-Merkmal (Ember, Ice oder Aurora), dazu Logik für die Seitenleiste, Status-Animationen und Labels; schon vorher kam Logik zum Anlegen von Agenten mit Avatar, Name und Ziel hinzu. Ob der Name PixelBots bleibt, ist laut testingcatalog unklar; testingcatalog vermutet, dass Google damit gegen Dots, Grok Bot und Ähnliches antreten will. Google hat sich nicht geäußert, wie die Funktion arbeitet und ob und wann sie erscheint, ist offen; mit dem offiziellen Remote-Agents-Update vom 05.12. hat der Fund nichts zu tun.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129720512225927178",
+        "handle": "testingcatalog",
+        "date": "2026-12-07"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2129732501686092253",
+          "handle": "testingcatalog",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://x.com/i/status/2129456366674939986",
+          "handle": "auricxofficial",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "amodei-no-unilateral-pause",
+      "headline": "Dario Amodei lehnt einseitige KI-Pause der USA ab",
+      "status": "confirmed",
+      "summary": "In einer Antwort an Scott Alexander unter seinem Thread „We Must Pace the Frontier“ schreibt Dario Amodei, weder Anthropic noch die US-KI-Branche sollten einseitig pausieren; eine wirklich globale, überprüfbare Pause mit China sollte man aber umsetzen, auch wenn Amodei die Chancen dafür und vor allem dafür, sie länger durchzuhalten, für sehr gering hält. Realistischer sei eine globale Verlangsamung: In Demokratien bremst strenge Regulierung das Tempo, Chip-Exportkontrollen, Vorgehen gegen Distillation und schnell bessere Sicherheit in den Labs bremsen China so weit, dass sich die Demokratien das leisten können, China bremst sich selbst etwas, weil KI für die KP eine politische Bedrohung ist, und dazu kommt begrenzte ausgehandelte Zurückhaltung, etwa Notfall-Hotlines und ein Verbot der schlimmsten militärischen Einsätze wie Biowaffen. Amodei sieht gute Chancen, dass das mindestens ein bis zwei zusätzliche Jahre für Arbeit an Safety und Alignment bringt, und eine kleine Chance auf mehr. Der Post gibt Amodeis Meinung wieder und ist keine Ankündigung: Auf die NSA-Berichte bezieht er sich nicht, Änderungen an Anthropics Release-Plänen nennt er nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129780817027379486",
+        "handle": "DarioAmodei",
+        "date": "2026-12-07"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2127450547443937347",
+          "handle": "slatestarcodex",
+          "date": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}
