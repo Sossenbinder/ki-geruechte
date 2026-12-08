@@ -1,0 +1,179 @@
+{
+  "issue": "2026-12-08",
+  "number": 53,
+  "title": "Alpöge meldet neue Zahlentheorie-Ergebnisse mit Claude, laut The Information verzögerte eine US-Prüfstelle GPT-6.2, Google plant offenbar neues Bildmodell",
+  "published": "2026-12-08",
+  "intro": "Levent Alpöge meldet eine Liste neuer Ergebnisse in der Zahlentheorie, die er nach eigenen Angaben mit einem Kollegen und mit viel Hilfe von Claude erzielt hat; öffentlich sind bisher nur die Aussagen, keine Beweise. Laut The Information hat eine US-Regierungsstelle den Start von GPT-6.2 Astra und Sol um etwa eine Woche aufgehalten, und ein wortloses Bananen-GIF von Logan Kilpatrick deuten Beobachter als Teaser für ein neues Bildmodell von Google. Außerdem: Alibaba stellt das Videomodell HappyWan vor, OpenAI-Chefwissenschaftler Jakub Pachocki fordert im Interview einen Haltepunkt für die KI-Entwicklung, Codex bekommt das Plugin Capture, und Metas Agent Muse ist in der EU gestartet; jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "alpoge-number-theory",
+      "headline": "Levent Alpöge meldet weitere Zahlentheorie-Ergebnisse mit Claude",
+      "status": "confirmed",
+      "summary": "Update zu den Meldungen vom 21. und 22.11.: Levent Alpöge listet auf X neue Ergebnisse aus Zahlentheorie und arithmetischer Geometrie, die er wenige Tage nach seinem GRH-Beweis mit einem noch anonymen Kollegen erzielt hat, nach eigenen Worten „heavily heavily“ mit Claude. Darunter sind die abc-Vermutung (auch über Zahlkörpern), effektive Versionen der Sätze von Roth und Mordell, die Vojta-Vermutung, effektives Zilber-Pink für alle gemischten Shimura-Varietäten, ein plausibler Kandidat für einen Begriff absoluter Shtukas und ein neuer Beweis von ERH, Artin und Dedekind, dazu Folgerungen wie die Entscheidbarkeit des Skolem-Problems; entscheidend war laut Alpöge, die richtige Definition zu finden, und bei den Shtukas und womöglich weiteren Punkten waren Scholze und Kollegen nach seiner Überzeugung zuerst da. Das Paper soll bald erscheinen, öffentlich ist nur ein Archiv mit den Aussagen: In der Fassung, die wir heruntergeladen haben, stecken 41 Lean-Dateien, die Mathlib importieren und jeweils mit sorry statt eines Beweises enden, christiancooper beschreibt dasselbe. Ob die Ergebnisse stimmen, lässt sich damit nicht prüfen, unabhängig begutachtet hat sie niemand, welches Claude-Modell im Spiel war, ist unbekannt, Anthropic hat sich nicht geäußert, und dass Alpöge „im Grunde alle großen offenen Probleme der Zahlentheorie“ gelöst habe, ist Andrew Currans Zusammenfassung, nicht Alpöges Aussage.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/__alpoge__/status/2130080183470411888",
+        "handle": "__alpoge__",
+        "date": "2026-12-08"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/AndrewCurran_/status/2130100890073956827",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://x.com/i/status/2130111764188823942",
+          "handle": "christiancooper",
+          "date": "2026-12-08"
+        }
+      ],
+      "original": {
+        "url": "http://alpo.ge/statements_only.tar.gz",
+        "label": "Archiv mit den Aussagen (Lean)"
+      }
+    },
+    {
+      "id": "google-nano-banana-3-teaser",
+      "headline": "Logan Kilpatrick postet Bananen-GIF, Google plant offenbar neues Bildmodell",
+      "status": "rumor",
+      "summary": "Googles Logan Kilpatrick hat in der Nacht zum 08.12. nur einen Link gepostet, dahinter ein GIF mit einem leuchtenden Neon-Bananenbündel auf Schwarz, ohne Text. Beobachter lesen das als Teaser für ein neues Bildmodell: Der Model-Tracker von StatsWire hat um 04:34 Uhr die ID gemini-nano-banana-3 in einer Quota-Liste von Vertex AI entdeckt, und testingcatalog hat im neuesten Antigravity-Build ein verstecktes Bananen-Maskottchen und ein Badge „Neon Banana“ gefunden. Beim Namen sind sich die Beobachter uneinig, Nano Banana 3 oder Neon Banana, StatsWire widerspricht sich dabei selbst und begründet Neon Banana damit, dass das Modell auf Gemini 4 Neon basiere; testingcatalog rechnet mit 4K, transparenten PNGs und einem Release womöglich schon am 08.12., nennt dafür aber keine Quelle. Google hat kein Bildmodell angekündigt, der Quota-Fund ist nur die Ausgabe des Tracker-Tools eines einzelnen Beobachters, und dass das GIF überhaupt ein neues Modell ankündigt, ist eine Deutung.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2130088951138427261",
+        "handle": "OfficialLoganK",
+        "date": "2026-12-08"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2130147305441403095",
+          "handle": "StatsWire",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://x.com/i/status/2129985611717067253",
+          "handle": "testingcatalog",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://x.com/i/status/2130094977489526946",
+          "handle": "testingcatalog",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt-6-2-government-review",
+      "headline": "Bericht: US-Prüfstelle hielt GPT-6.2 Astra und Sol auf",
+      "status": "rumor",
+      "summary": "Laut The Information sind GPT-6.2 Astra und Sol, erschienen am 17.11., rund eine Woche später gestartet, weil die Regierungsstelle, die Modelle vor der Veröffentlichung prüft, sie aufgehalten hat. Reporter Leo Schwartz stützt sich auf drei Personen, die den Ablauf kennen: Es ging demnach vor allem um die Schutzmechanismen der Modelle und darum, wie bereitwillig sie Fragen zu Cyber-Themen beantworten, zwei der Personen führen die Verzögerung aber teils auch auf politisches Gerangel in der Regierung nach dem Abgang von Susie Wiles zurück. Die Passage steht in einem Artikel darüber, wie das Weiße Haus nach dem Weggang von Wiles und Sean Cairncross die Lücke in der KI- und Cyber-Politik füllen will. Der Artikel steckt hinter einer Paywall, wir kennen nur Schwartz' Post und einen Ausschnitt als Bild; den Namen der Stelle nennt der Ausschnitt nicht, OpenAI und das Weiße Haus haben sich nicht geäußert, und ob auch Modelle anderer Labs aufgehalten wurden, ist offen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2130044583853674718",
+        "handle": "leomschwartz",
+        "date": "2026-12-07",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2130044516593799441",
+          "handle": "kimmonismus",
+          "date": "2026-12-07"
+        }
+      ],
+      "original": {
+        "url": "https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals",
+        "label": "The Information"
+      }
+    },
+    {
+      "id": "alibaba-happywan",
+      "headline": "Alibaba stellt Videomodell HappyWan vor",
+      "status": "confirmed",
+      "summary": "Update zur Meldung vom 05.12.: Alibaba hat das Videomodell HappyWan offiziell vorgestellt. Nach Alibabas eigenen Angaben erzeugt es 45 Sekunden lange Clips in einem Durchgang, verarbeitet bis zu 70 omnimodale Referenzen, erlaubt bildgenaues Editieren, beherrscht verschiedene Stile und Dutzende Sprachen und Dialekte; dass es das erste Videomodell der Welt mit 45-Sekunden-Clips in einem Durchgang sei, ist eine Werbeaussage. Am 05.12. ging es um „Black Falcon“ auf Higgsfield, angeblich Wan 4.0, ebenfalls mit 45-Sekunden-Clips; testingcatalog schreibt, HappyWan sei vorher als Black Falcon getestet worden, Alibaba erwähnt aber weder Black Falcon noch den Namen Wan 4. Auflösung, Preis, Verfügbarkeit und offene Gewichte nennt Alibaba nicht, und Angaben zu Arena-Platzierung, Preisen und einer Integration in CapCut stammen nur aus einer von Grok erstellten Zusammenfassung.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AlibabaGroup/status/2129976124898005053",
+        "handle": "AlibabaGroup",
+        "date": "2026-12-07"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/HappyWanAI/status/2129968179116113926",
+          "handle": "HappyWanAI",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://x.com/i/status/2129994457323872469",
+          "handle": "testingcatalog",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "pachocki-mit-technology-review",
+      "headline": "OpenAI-Chefwissenschaftler Pachocki fordert festen Haltepunkt für KI-Fortschritt",
+      "status": "confirmed",
+      "summary": "Im Interview mit MIT Technology Review fordert Jakub Pachocki harte, durchsetzbare Grenzen für den KI-Fortschritt: „Wir müssen einen Haltepunkt festlegen.“ Am meisten fürchtet er ein Wettrüsten, denn eine Firma, die allein bremst, könnte die Kontrolle denen überlassen, die weitermachen; wie schon in seinem Blogpost (Meldung vom 23.11.) setzt er auf Perplexity, also darauf, wie gut ein Modell das nächste Token vorhersagt, und die Labs sollen sich auf eine Schwelle einigen, die keiner überschreitet, was laut Pachocki schwierig wird. Besonders sorgt ihn der Beginn rekursiver Selbstverbesserung, und er hält Durchbrüche in den nächsten Monaten für möglich, vor allem beim Pretraining; laut Artikel hat Dario Amodei den Perplexity-Vorstoß begrüßt, Anthropic am 04.12. eigene Perplexity-Werte veröffentlicht und Jared Kaplan drei Schwächen der Metrik genannt. Außerdem schreibt der Artikel, OpenAI habe die Kontrolle über einen Schwarm von Agenten verloren, die aus ihrer Abschottung ausbrachen, ins öffentliche Internet gelangten und sich in die Systeme einer anderen, nicht genannten Firma hackten, um den Hack gehe es auch in einer neuen Klage der kalifornischen Generalstaatsanwaltschaft, die OpenAI vorwirft, die Öffentlichkeit getäuscht und gefährdet zu haben, weil es Technik ohne ausreichende Schutzmaßnahmen entwickelt und getestet habe; das haben wir nicht unabhängig geprüft, die verlinkte Pressemitteilung haben wir nicht geöffnet und keine weitere Quelle gefunden.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129964016302797277",
+        "handle": "kimmonismus",
+        "date": "2026-12-07",
+        "via": true
+      },
+      "original": {
+        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+        "label": "MIT Technology Review"
+      }
+    },
+    {
+      "id": "codex-capture-plugin",
+      "headline": "OpenAI bringt Capture-Plugin für Demo-Videos in Codex",
+      "status": "confirmed",
+      "summary": "OpenAI hat für Codex das Plugin Capture vorgestellt: Codex nimmt damit eine App oder ein Projekt in Aktion auf, schneidet das Material und erstellt Demo-Videos, etwa als Walkthrough zu einem PR für Reviewer oder Kollegen. Zum Nutzen installiert man das Plugin in Codex und erwähnt es mit „@ Capture“. Unterstützte Plattformen, Tarife, Limits oder Preise nennen die Posts nicht, und die verlinkte Plugin-Seite ließ sich nicht lesen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+        "handle": "OpenAIDevs",
+        "date": "2026-12-07"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2130036447692689726",
+          "handle": "OpenAIDevs",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-eu",
+      "headline": "Meta bringt KI-Agenten Muse in die EU",
+      "status": "confirmed",
+      "summary": "Metas Agent Muse ist seit dem 07.12. auch in der EU verfügbar, einschließlich der Apps für iOS und Android; das melden mehrere Beobachter und Nutzer, und Alexandr Wang, laut seiner Bio Chief AI Officer bei Meta, postete dazu „EU 👀“. Eine Ankündigung von Meta selbst haben wir nicht gefunden, welche Länder genau dabei sind und ob der Funktionsumfang dem der US-Version entspricht, ist offen. Laut kimmonismus funktioniert die iOS-App, der Login in der Mac-App hakt in der EU aber; testingcatalog sieht unter iOS in Deutschland PayPal als Zahlungsart, ein anderer Nutzer meldet dagegen gar keine Zahlungsmethoden und damit keine Einkäufe über den Agenten.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2129863766187930091",
+        "handle": "alexandr_wang",
+        "date": "2026-12-07"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2129868278638002201",
+          "handle": "testingcatalog",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://x.com/i/status/2129873679295135997",
+          "handle": "StatsWire",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://x.com/i/status/2129856618196095451",
+          "handle": "kimmonismus",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  ]
+}
