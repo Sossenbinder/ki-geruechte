@@ -1,0 +1,132 @@
+{
+  "issue": "2026-12-09",
+  "number": 54,
+  "title": "Google veröffentlicht Nano Banana 3, Claude findet Zwergplaneten-Kandidaten, Bericht: CIA teilt Geheimdienstinfos mit KI-Labs",
+  "published": "2026-12-09",
+  "intro": "Google hat Nano Banana 3 offiziell veröffentlicht, einen Tag nach dem Bananen-Teaser von Logan Kilpatrick. Anthropic meldet, dass ein Doktorand mit Claude einen Kandidaten für einen neuen Zwergplaneten in öffentlichen Teleskopdaten gefunden hat, und laut einem von Andrew Curran zitierten Bericht der Washington Post teilt die CIA streng geheime Auslandsinformationen mit führenden US-KI-Firmen. Außerdem: Meta bringt Muse Ember 1.1, Searchlight Cyber hat mit Codex und Daybreak eine .NET-Lücke gefunden, und in Cursor sind offenbar neue Grok-Modell-IDs aufgetaucht; jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "google-nano-banana-3-launch",
+      "headline": "Google veröffentlicht Bildmodell Nano Banana 3",
+      "status": "confirmed",
+      "summary": "Update zur Meldung vom 08.12.: Nach dem Bananen-GIF von Logan Kilpatrick hat Google DeepMind Nano Banana 3 jetzt offiziell veröffentlicht, laut Google das bisher präziseste Bildmodell, ausgelegt auf schrittweises Editieren mit freigestellten Objekten, Szenen in Ebenen (laut Kilpatrick über SVG) und transparenten Hintergründen. Dazu kommen konsistente Figuren, zuverlässige Edits über mehrere Runden, Farbsteuerung per HEX-Wert und Kontrolle über Schriften; das Modell wird in der Gemini-App, in Google AI Studio und in Flow ausgerollt, kostet laut Kilpatrick so viel wie Nano Banana 2.1, und laut testingcatalog ist „Neon Banana“ in Antigravity ein Bildgenerator-Subagent, der auf Nano Banana 3 läuft. Bei der Auflösung widersprechen sich die Posts: DeepMind nennt Exporte bis 8K, Kilpatrick bis zu 8K bei nativ 1K und 2K, die Gemini-App dagegen bis 2K für Abonnenten von Google AI Pro und Ultra (Nutzer ab 18); eine API-Modell-ID und das zugrunde liegende Basismodell nennt Google nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+        "handle": "GoogleDeepMind",
+        "date": "2026-12-08"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/GoogleDeepMind/status/2130347351772684374",
+          "handle": "GoogleDeepMind",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://x.com/OfficialLoganK/status/2130348107565293715",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://x.com/OfficialLoganK/status/2130348507618013435",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://x.com/GeminiApp/status/2130359372874432595",
+          "handle": "GeminiApp",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://x.com/testingcatalog/status/2130410653722529952",
+          "handle": "testingcatalog",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-ember-1-1",
+      "headline": "Meta veröffentlicht Muse Ember 1.1",
+      "status": "confirmed",
+      "summary": "Meta hat Muse Ember 1.1 veröffentlicht, ein Update seines kleinsten und effizientesten Modells: Bei Agent-, Coding- und multimodalen Evals schneidet es laut Meta besser ab als Ember 1.0 und kostet pro Aufgabe ungefähr die Hälfte, außerdem eignet es sich laut Meta als Subagent, während das größere Muse Wonder plant. Bis zum 15. Dezember ist es in Muse Code und über die Meta Model API als muse-ember-1.1 kostenlos, danach kostet es 0,07 Dollar pro Million Input-Tokens und 0,35 Dollar pro Million Output-Tokens, 30 Prozent weniger als Ember 1.0 und ohne Aufschlag für lange Prompts. Artificial Analysis gibt dem Modell in seinem Index 41 Punkte, 5 mehr als zuvor; das ist eine Messung von außen, die Parameterzahl nennt Meta nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AIatMeta/status/2130332900449001661",
+        "handle": "AIatMeta",
+        "date": "2026-12-08"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/ArtificialAnlys/status/2130340799162560698",
+          "handle": "ArtificialAnlys",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-claude-dwarf-planet-candidate",
+      "headline": "Doktorand findet mit Claude Kandidaten für neuen Zwergplaneten",
+      "status": "confirmed",
+      "summary": "Anthropic meldet, dass Nolan Koblischke, ein Doktorand, der Galaxien erforscht, mit Claude einen Kandidaten für einen neuen Zwergplaneten in öffentlichen Teleskopdaten gefunden hat. Eigentlich sollte Claude Fable 5.2 nach einem möglichen neunten Planeten suchen und schrieb dafür eigene Software, um astronomische Aufnahmen zu stapeln; Planet 9 fand es nicht, aber innerhalb von fünf Stunden einen außergewöhnlich hellen Kandidaten in Aufnahmen des NASA-Teleskops TESS, den es auch in Bildern bis zurück ins Jahr 2010 wiederfand, und ein anderes Teleskop sah das Objekt danach dort, wo Claude es vorhergesagt hatte. Der geschätzte Durchmesser liegt bei 700 bis 900 km, etwa einem Drittel von Pluto; ein Team am MIT hat dasselbe Objekt unabhängig gefunden, Koblischke ist jetzt Co-Autor ihres Papers, Bezeichnung, Paper und Details zum bestätigenden Teleskop nennt Anthropic nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AnthropicAI/status/2130380794904317956",
+        "handle": "AnthropicAI",
+        "date": "2026-12-08"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/AnthropicAI/status/2130380798281068685",
+          "handle": "AnthropicAI",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://x.com/AnthropicAI/status/2130380802764746820",
+          "handle": "AnthropicAI",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://x.com/AnthropicAI/status/2130380804639375667",
+          "handle": "AnthropicAI",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "openai-daybreak-dotnet-vulnerability",
+      "headline": "Searchlight Cyber findet mit Codex und Daybreak schwere .NET-Lücke",
+      "status": "confirmed",
+      "summary": "Microsoft hat laut OpenAI eine schwere Sicherheitslücke im .NET Framework unter Windows gepatcht, die Searchlight Cyber mit Codex und OpenAIs Daybreak-Modellen entdeckt hat; OpenAI hat die Reaktion koordiniert. Gemeinsam haben sie mit Codex verfolgt, wie sich die Lücke durch Microsoft Exchange und SharePoint zieht, die Auswirkungen in OpenAIs Labor geprüft und das Ganze an Microsoft gemeldet. CVE-Nummer, Schweregrad, Patch-Datum und eine Stellungnahme von Microsoft nennt der Post nicht, den verlinkten Artikel auf openai.com haben wir nicht geöffnet.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAI/status/2130429982266843333",
+        "handle": "OpenAI",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "xai-grok-cyber-bio-ids-cursor",
+      "headline": "Neue Grok-Modell-IDs für Cyber und Bio offenbar in Cursor aufgetaucht",
+      "status": "rumor",
+      "summary": "Laut StatsWire stehen in der Modell-Registry von Cursor 3.34.3 neun Grok-Modell-IDs: grok-4.7-cyber-red, grok-4.7-cyber-blue und grok-4.7-bio sowie dieselben Varianten für grok-4.6 und grok-4.5. Das behauptet nur dieser eine Beobachter, einen Screenshot haben wir nicht geprüft, und wie die Zusätze red und blue zu verstehen sind, ist seine Deutung. xAI hat sich nicht geäußert.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2130516749304946693",
+        "handle": "StatsWire",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "cia-shares-intel-with-ai-labs",
+      "headline": "Bericht: CIA teilt geheime Auslandsinformationen mit US-KI-Firmen",
+      "status": "rumor",
+      "summary": "Laut Andrew Curran berichtet die Washington Post, gestützt auf einen aktuellen und zwei ehemalige US-Regierungsvertreter, dass die CIA streng geheime Auslandsinformationen und Analysen mit führenden US-KI-Firmen teilt, damit diese ihren Vorsprung vor China halten. Dafür ist demnach eine eigene interne Einheit zuständig, und das Vorgehen bricht mit jahrzehntelanger Praxis; es folgt darauf, dass Anthropic und OpenAI mit Schwachstellen in der Kryptografie auf die Regierung zugegangen waren. Den Artikel selbst haben wir nicht geöffnet, eine Stellungnahme von CIA oder Labs haben wir nicht gesehen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AndrewCurran_/status/2130516002320593096",
+        "handle": "AndrewCurran_",
+        "date": "2026-12-09"
+      }
+    }
+  ]
+}
