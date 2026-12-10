@@ -1,0 +1,112 @@
+{
+  "issue": "2026-12-10",
+  "number": 55,
+  "title": "Anthropic startet Explore in Claude, Google öffnet AI Ultra für Drittanbieter-Tools, Bericht: GPT-6.3 Astra in OpenAI-Konfiguration",
+  "published": "2026-12-10",
+  "intro": "Anthropic hat mit Explore eine neue Seite in Claude gestartet, auf der man geteilte Artifacts findet und eigene Versionen davon baut, und Google lässt Abonnenten von Google AI Ultra ihr Abo 30 Tage lang in Coding-Tools wie Amp und Open Code nutzen. Bei OpenAI meldet ein Beobachter einen Konfigurationseintrag für GPT-6.3 Astra, bestätigt ist das nicht. Außerdem: ein Anthropic-Paper zu Trainingsdaten und Misalignment, ein OpenAI-Projekt mit Mazda, ein Bloomberg-Bericht zu Gesprächen mit dem US-Geheimdienstkoordinator und zwei Google-Funde; jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "claude-explore",
+      "headline": "Anthropic startet Explore-Seite für Artifacts in Claude",
+      "status": "confirmed",
+      "summary": "Anthropic hat Explore vorgestellt, eine neue Seite in Claude, auf der man Artifacts findet, die andere teilen, und daraus eine eigene Version erstellt. Firmen mit Team- oder Enterprise-Plan bekommen eine eigene Explore-Seite, eine öffentliche kann jeder durchsuchen. Explore ist als Beta im Web und in der Desktop-App verfügbar.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/claudeai/status/2130738235211129256",
+        "handle": "claudeai",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "google-ai-ultra-third-party-harnesses",
+      "headline": "Google öffnet AI-Ultra-Abo für Drittanbieter-Tools wie Amp",
+      "status": "confirmed",
+      "summary": "Laut Logan Kilpatrick von Google lässt sich ein Abo von Google AI Ultra jetzt in Hermes, Amp, Omp, Pi, fx, Open Code und Open Claw nutzen. Das ist ein Pilot über 30 Tage, damit Nutzer Gemini Neon ausprobieren können und Google daraus lernt; für Drittanbieter-Tools gibt es nur ein kleines monatliches Kontingent. Am meisten Neon fürs Geld gibt es laut Kilpatrick weiterhin in Antigravity, wie groß das Kontingent genau ist, sagt er nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OfficialLoganK/status/2130793015321215148",
+        "handle": "OfficialLoganK",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "anthropic-pretraining-data-misalignment",
+      "headline": "Anthropic: Pretraining-Daten können zu Misalignment beitragen",
+      "status": "confirmed",
+      "summary": "In einem neuen Beitrag im Alignment-Science-Blog legt Anthropic mehrere Belege dafür vor, dass Pretraining-Daten zu Misalignment von Modellen beitragen können. Anthropic empfiehlt KI-Entwicklern deshalb, riskante Daten vor dem Pretraining herauszufiltern. Den Blogbeitrag selbst haben wir nicht geöffnet, Details zu den Belegen nennt der Post nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AnthropicAI/status/2130790798488994004",
+        "handle": "AnthropicAI",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "openai-mazda-astra-codex",
+      "headline": "OpenAI zeigt mit Mazda Fahrzeugentwicklung per Codex-Agent",
+      "status": "confirmed",
+      "summary": "OpenAI veröffentlicht gemeinsam mit Mazda Forschung dazu, wie KI-Agenten Ingenieuren helfen, viele Fahrzeugdesigns durchzuspielen und Leistungsgewinne zu erreichen, die bisher außer Reichweite waren. Astra in Codex hat dafür mit den Tools, die Mazdas Ingenieure ohnehin nutzen, Bauteile entworfen und simuliert. Der Post bricht an dieser Stelle ab, welche Bauteile es waren und was genau verbessert wurde, haben wir nicht gesehen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAI/status/2130698932653363576",
+        "handle": "OpenAI",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "openai-gpt-6-3-astra-config",
+      "headline": "Bericht: GPT-6.3 Astra in OpenAI-Konfiguration aufgetaucht",
+      "status": "rumor",
+      "summary": "Laut StatsWire steht in der Workspace-Konfiguration von OpenAI der Eintrag chatgpt.workspace.model.gpt-6.3-astra.reasoning.persistent.access; in einem zweiten Post behauptet er, GPT-6.3 Astra erscheine heute, und listet die Reasoning-Stufen Low, Medium, High, Extra High, Max, Ultra und neu Persistent sowie die Geschwindigkeitsstufen Fast und Ultrafast. Dass Persistent über Ultra liegen könnte, ist seine Vermutung, die Screenshots haben wir nicht geprüft. Gerüchte zu GPT-6.3 Astra gab es schon am 05., 06. und 07.12., neu sind der Konfigurationseintrag und der Termin, OpenAI hat weder das Modell noch ein Datum bestätigt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2130870281484874221",
+        "handle": "StatsWire",
+        "date": "2026-12-10"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/StatsWire/status/2130859305398374864",
+          "handle": "StatsWire",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-openai-odni-meetings",
+      "headline": "Bericht: Anthropic und OpenAI baten US-Geheimdienstkoordinator um Treffen",
+      "status": "rumor",
+      "summary": "Andrew Curran verlinkt einen Bloomberg-Bericht, laut dem Anthropic und OpenAI beim Office of the Director of National Intelligence (ODNI) um Treffen gebeten haben. Hintergrund ist demnach die Sorge, dass die nächsten zwei oder drei Modellgenerationen Kryptografie brechen könnten. Den Artikel haben wir nicht geöffnet, eine Stellungnahme von ODNI, Anthropic oder OpenAI haben wir nicht gesehen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2130530219241181641",
+        "handle": "AndrewCurran_",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "google-ai-studio-managed-agents-dashboard",
+      "headline": "Google AI Studio listet offenbar Dashboard für Managed Agents",
+      "status": "rumor",
+      "summary": "Laut testingcatalog meldet das Changelog von Google AI Studio ein neues Managed Agents Dashboard, mit dem man per API bereitgestellte Gemini Managed Agents beobachten, konfigurieren, auslösen und debuggen kann. Dazu gehören Trigger per Cron und Webhook, Dateien unter /workspace und Allowlists für ausgehende Verbindungen. Obwohl dort von einem Launch die Rede ist, ist das Dashboard laut testingcatalog noch nicht verfügbar, einen Post von Google dazu gibt es nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2130648172586303628",
+        "handle": "testingcatalog",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "gemini-4-1-flash-live-string",
+      "headline": "Modell-ID gemini-4.1-flash-live offenbar in Google-Repo aufgetaucht",
+      "status": "rumor",
+      "summary": "Laut einem Post, den chetaslua weiterverbreitet, steht die ID gemini-4.1-flash-live im Repo google/adk-kotlin, in einem Commit, der aus Googles interner Codebasis synchronisiert wurde; ein neuer Test führt die ID demnach mit true. Den ursprünglichen Post und das Repo haben wir nicht selbst gesehen. Google hat sich nicht geäußert, wann ein solches Modell erscheinen könnte, ist offen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2130662496738689206",
+        "handle": "chetaslua",
+        "date": "2026-12-09"
+      }
+    }
+  ]
+}
