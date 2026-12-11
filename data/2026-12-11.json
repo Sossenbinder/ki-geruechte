@@ -1,0 +1,116 @@
+{
+  "issue": "2026-12-11",
+  "number": 56,
+  "title": "Anthropic stuft Risiken nach internem Model 7 höher ein, GPT-6.2 Astra wertet Kryo-EM-Daten aus, Bericht: GPT-6.3 Astra am Freitag",
+  "published": "2026-12-11",
+  "intro": "Anthropic hat zwei Updates zu seinem Risk Report veröffentlicht: Das interne Model 7 überschreitet demnach die RSP-Schwelle für automatisierte KI-Forschung, das Pretraining des nächsten Frontier-Modells verschiebt Anthropic auf Januar. OpenAI zeigt, wie GPT-6.2 Astra Kryo-EM-Aufnahmen in Stunden statt Wochen auswertet, und Google DeepMind stellt AlphaFold Kinome vor. Außerdem: neue Freitags-Gerüchte zu GPT-6.3 Astra und ein Axios-Bericht über eine Warnung der NSA zu KI und Verschlüsselung; jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "anthropic-risk-report-model-7",
+      "headline": "Anthropic stuft Risiken nach internem Model 7 höher ein",
+      "status": "confirmed",
+      "summary": "Anthropic hat zwei Updates zu seinem Risk Report vom August veröffentlicht. Anlass ist das interne Model 7, das deutlich leistungsfähiger ist als die Modelle im August-Bericht und laut Anthropic die RSP-Schwelle „Automated R&D in key domains“ überschreitet; KI-Forschung vollständig automatisieren kann es demnach nicht, beschleunigt sie aber deutlich. Das Risiko durch automatisierte KI-Forschung stuft Anthropic jetzt als „uncertain“ statt „low“ ein, das Misalignment-Risiko weiter als „low“, aber höher als im August, und der eigene Capability-Index AECI steigt laut Bericht inzwischen um etwa 33 statt etwa 15 Punkte pro Jahr. Anthropic schreibt außerdem, dass seine Schutzmaßnahmen ein unüberwachtes internes Deployment von Model 7 nicht zuverlässig erkennen oder verhindern würden, falls das Modell es mit voller Kraft darauf anlegte (eine Aussage über Fähigkeiten, nicht über Neigung), und verschiebt das Pretraining seines nächsten Frontier-Modells auf Januar.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+        "handle": "AnthropicAI",
+        "date": "2026-12-11"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/AndrewCurran_/status/2131199518591070592",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-11"
+        }
+      ],
+      "original": {
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "label": "Anthropic-Blog"
+      }
+    },
+    {
+      "id": "openai-gpt-6-2-astra-cryo-em",
+      "headline": "OpenAI: GPT-6.2 Astra wertet Kryo-EM-Daten in Stunden aus",
+      "status": "confirmed",
+      "summary": "Laut OpenAI hat GPT-6.2 Astra eigene Software geschrieben, die rohe Aufnahmen aus der Kryo-Elektronenmikroskopie in Stunden zu einer 3D-Karte eines Proteins verarbeitet; normalerweise dauert diese Analyse Wochen. Die Karten zeigen laut OpenAI feine molekulare Details, die helfen können zu verstehen, wie Wirkstoffe an Proteine binden. Zusammen mit Ligo Biosciences hat OpenAI dafür CryoAnalysisBench gebaut, einen Benchmark mit 100 Aufgaben von der Rekonstruktion von 3D-Karten bis zu Modellen, die die Position einzelner Atome zeigen; Ergebnisse und das konkrete Protein nennt der Post nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAI/status/2131129311134650805",
+        "handle": "OpenAI",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "google-alphafold-kinome",
+      "headline": "Google DeepMind stellt AlphaFold Kinome vor",
+      "status": "confirmed",
+      "summary": "Google DeepMind hat AlphaFold Kinome vorgestellt, ein KI-Modell, das vorhersagt, wie Zellen Signale verarbeiten. DeepMind sieht darin einen Schritt hin zu einer virtuellen Zelle, ein zweiter Post von pushmeet spricht vom Start am selben Tag. Zu Zugang, Lizenz und Daten haben wir nur Angaben aus zweiter Hand gesehen und lassen sie deshalb weg.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+        "handle": "GoogleDeepMind",
+        "date": "2026-12-10"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/pushmeet/status/2131026728667516978",
+          "handle": "pushmeet",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt-6-3-astra-friday",
+      "headline": "Bericht: OpenAI bringt GPT-6.3 Astra offenbar am Freitag",
+      "status": "rumor",
+      "summary": "Update zur Meldung vom 10.12.: Der von StatsWire für Donnerstag angekündigte Release kam nicht, stattdessen hat OpenAI laut StatsWire am Morgen alle zehn GPT-6.3-Astra-Schlüssel samt Persistent-Eintrag wieder aus der Workspace-Konfiguration entfernt. Am Abend schrieb kimmonismus, ein für ihn sehr verlässlicher „Chris“ nenne Freitag, also den 11.12., als Termin; StatsWire griff das auf, und testingcatalog hatte schon zuvor darauf hingewiesen, dass Astra-Modelle bisher freitags erschienen sind, nennt das aber selbst Spekulation. Wer Chris ist und was er genau geschrieben hat, haben wir nicht gesehen, OpenAI hat weder Modell noch Termin bestätigt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/kimmonismus/status/2131136757043519860",
+        "handle": "kimmonismus",
+        "date": "2026-12-10"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/StatsWire/status/2131218138377384379",
+          "handle": "StatsWire",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://x.com/StatsWire/status/2130887846118756541",
+          "handle": "StatsWire",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://x.com/testingcatalog/status/2130963728703041823",
+          "handle": "testingcatalog",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "nsa-encryption-warning-axios",
+      "headline": "Bericht: NSA warnt US-Firmen vor KI-Angriffen auf Verschlüsselung",
+      "status": "rumor",
+      "summary": "Laut einem Axios-Bericht, den kimmonismus zusammenfasst, haben die NSA und andere Stellen US-Firmen aufgefordert, ihre Sicherheit zu verschärfen, weil unveröffentlichte KI-Modelle kurz davor seien, Verschlüsselung zu knacken; ein hochrangiger Regierungsvertreter nannte die Labs demnach „rücksichtslos“. Andrew Curran schreibt außerdem, Mitglieder des Kongresses seien nach geheimen Briefings zu Verschlüsselung so beunruhigt, dass sie der NSA zusätzlich 2 Milliarden Dollar für den Umgang mit KI geben wollen. Den Axios-Artikel und Currans verlinkte Quelle konnten wir nicht öffnen, eine Stellungnahme der NSA oder der Labs haben wir nicht gesehen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/kimmonismus/status/2131026974143340737",
+        "handle": "kimmonismus",
+        "date": "2026-12-10",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/AndrewCurran_/status/2131236565510987917",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-11"
+        }
+      ],
+      "original": {
+        "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+        "label": "Axios"
+      }
+    }
+  ]
+}
