@@ -1,0 +1,81 @@
+{
+  "issue": "2026-12-12",
+  "number": 57,
+  "title": "OpenAI veröffentlicht GPT-6.3 Astra, Claude Duet verlässt Research Preview, Google bringt Gemini Transcribe 1",
+  "published": "2026-12-12",
+  "intro": "OpenAI hat GPT-6.3 Astra veröffentlicht, mit Persistent Mode, Audio- und Videoverständnis und dreifachem Nutzungslimit bei gleichem API-Preis; das gestern gemeldete Gerücht zum Freitag hat sich damit bestätigt. Außerdem holen wir zwei Releases vom Donnerstagabend nach: Anthropic hat Claude Duet aus der Research Preview geholt, Google zwei neue Speech-to-Text-Modelle vorgestellt. Jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "openai-gpt-6-3-astra-launch",
+      "headline": "OpenAI veröffentlicht GPT-6.3 Astra",
+      "status": "confirmed",
+      "summary": "Update zur Meldung vom 11.12.: OpenAI hat GPT-6.3 Astra am Freitagabend als neues Flaggschiffmodell veröffentlicht. Es wird ab sofort in ChatGPT und Codex für Plus, Pro, Business, Edu und Enterprise ausgerollt und steht in der API als gpt-6.3-astra zum unveränderten Preis von 8 Dollar (Input) bzw. 40 Dollar (Output) pro Million Tokens bereit; Plus-, Pro- und Business-Nutzer bekommen laut OpenAI dreimal so viel Nutzung wie bei GPT-6.2 Astra. Neu sind direktes Audio- und Videoverständnis sowie ein Persistent Mode in Codex und der Responses API, in dem das Modell stundenlang, teils mehr als einen Tag an einer Anfrage arbeitet. Auf Terminal-Bench 4.1 kommt es laut OpenAI auf 67,3 Prozent (Claude Fable 5.2: 65,8, Gemini 4 Neon: 61,2), im Artificial Analysis Intelligence Index mit 64,0 knapp hinter Fable 5.2 (64,8); in einigen Alignment-Evals hat es sich laut OpenAI häufiger über Warnungen hinweggesetzt oder mehr getan als verlangt, vor allem bei weniger schweren Verhaltensweisen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAI/status/2131466959531442389",
+        "handle": "OpenAI",
+        "date": "2026-12-11"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/OpenAI/status/2131479599213351401",
+          "handle": "OpenAI",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://x.com/StatsWire/status/2131467537632104798",
+          "handle": "StatsWire",
+          "date": "2026-12-11"
+        }
+      ],
+      "original": {
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "label": "OpenAI-Blog"
+      }
+    },
+    {
+      "id": "claude-duet-ga",
+      "headline": "Anthropic holt Claude Duet aus der Research Preview",
+      "status": "confirmed",
+      "summary": "Claude Duet, der proaktive Agent von Anthropic, ist nicht mehr in der Research Preview. Duet prüft verbundene Tools wie E-Mail und Kalender und übernimmt Aufgaben, ohne dass man ihn darum bitten muss; er steht in mehr als 150 Ländern für Pro, Max, Ultra und Team ohne Warteliste bereit. Der EWR, Großbritannien und die Schweiz sollen laut Anthropic als Nächstes folgen, in Deutschland ist Duet also noch nicht verfügbar.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/claudeai/status/2131090969177334183",
+        "handle": "claudeai",
+        "date": "2026-12-10"
+      },
+      "original": {
+        "url": "https://claude.com/blog/claude-duet",
+        "label": "Claude-Blog"
+      }
+    },
+    {
+      "id": "google-gemini-transcribe-1",
+      "headline": "Google stellt Gemini Transcribe 1 und Transcribe Live 1 vor",
+      "status": "confirmed",
+      "summary": "Google hat zwei neue Speech-to-Text-Modelle veröffentlicht: Gemini Transcribe Live 1 für Echtzeit-Streaming wie Voice-Agents und Telefonate in 88 Sprachen und Gemini Transcribe 1 für Aufnahmen bis 8 Stunden in 93 Sprachen, mit Zeitstempeln pro Wort und bis zu 8 Sprechern bei Aufnahmen unter 15 Minuten. Beide Modelle lassen sich mit bis zu 1.000 eigenen Begriffen auf Fachvokabular einstellen und sind über Google AI Studio und die Gemini API verfügbar. In der Gemini-App und bei YouTube werden sie laut Google schrittweise eingeführt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OfficialLoganK/status/2131076177406406705",
+        "handle": "OfficialLoganK",
+        "date": "2026-12-10"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/GoogleAIStudio/status/2131074809622618221",
+          "handle": "GoogleAIStudio",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
+          "handle": "GoogleDeepMind",
+          "date": "2026-12-10"
+        }
+      ],
+      "original": {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "label": "Google-Blog"
+      }
+    }
+  ]
+}
