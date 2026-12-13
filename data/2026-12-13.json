@@ -1,0 +1,56 @@
+{
+  "issue": "2026-12-13",
+  "number": 58,
+  "title": "OpenAI veröffentlicht neue Mathe-Manuskripte, Google bringt Gemini 4 in Notebook",
+  "published": "2026-12-13",
+  "intro": "OpenAI hat zwölf neue Manuskripte in sein Mathe-Repo auf GitHub gestellt und beansprucht darin Ergebnisse zu bekannten offenen Problemen, darunter die Riemannsche Vermutung. Außerdem rollt Google Gemini 4 in Notebook für alle Google-AI-Abonnenten aus. Jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "openai-math-repo-december-12",
+      "headline": "OpenAI veröffentlicht zwölf neue Manuskripte zu offenen Mathe-Problemen",
+      "status": "confirmed",
+      "summary": "OpenAI hat im GitHub-Repo openai/math zwölf neue Manuskripte veröffentlicht und beansprucht darin Ergebnisse zu mehreren bekannten offenen Problemen. Acht davon behandeln Transzendenz, darunter die Schanuel-Vermutung und ihre p-adische Variante, die Mumford-Tate-Vermutung für abelsche Varietäten, die algebraische Unabhängigkeit ungerader Zeta-Werte sowie die Leopoldt- und die Gross-Kuz'min-Vermutung; drei befassen sich mit diophantischen Problemen, etwa einer expliziten Schranke für Tripel in der abc-Vermutung, und eines mit der erweiterten Riemannschen Vermutung für Dedekindsche Zetafunktionen, deren rationaler Fall die Riemannsche Vermutung ist. Unabhängig geprüft sind die Ergebnisse bisher nicht; im Repo verweist OpenAI auf Levent Alpöge, der am 7.12. mit Claude Ergebnisse zu einigen dieser Probleme gemeldet hatte, und schreibt, man wolle den eigenen Ansatz zeigen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2131803672946630736",
+        "handle": "danintheory",
+        "date": "2026-12-12"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2131815797458923800",
+          "handle": "sama",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://x.com/i/status/2131805215082828086",
+          "handle": "kimmonismus",
+          "date": "2026-12-12"
+        }
+      ],
+      "original": {
+        "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+        "label": "openai/math auf GitHub"
+      }
+    },
+    {
+      "id": "google-gemini-4-notebook",
+      "headline": "Google bringt Gemini 4 in Notebook",
+      "status": "confirmed",
+      "summary": "Gemini 4 ist jetzt in Notebook verfügbar und wird für alle Abonnenten von Google AI ausgerollt. Antworten sollen laut Google schneller und genauer werden; dazu kommen präzisere Quellenangaben, bessere Ergebnisse bei Mathe und Code, flüssigeres Arbeiten in großen Notebooks und Antworten, die auch dann fertig werden, wenn man den Tab schließt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2131796227692114383",
+        "handle": "Gemini_Notebook",
+        "date": "2026-12-12"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2131844140350816731",
+          "handle": "testingcatalog",
+          "date": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}
