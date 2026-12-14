@@ -1,0 +1,140 @@
+{
+  "issue": "2026-12-14",
+  "number": 59,
+  "title": "DeepSeek veröffentlicht V4.1-Flash-1214, OpenAI startet Skydive, Google bringt Gemini-Agent",
+  "published": "2026-12-14",
+  "intro": "DeepSeek hat mit V4.1-Flash-1214 ein neues Modell mit offenen Gewichten veröffentlicht, OpenAI bringt mit Skydive einen Computer-Use-Agenten in ChatGPT, und Google startet einen proaktiven Agenten in der Gemini-App. Dazu kommen ein Preprint, in dem Mathematiker die Vaughtsche Vermutung mithilfe von GPT-6.3 Astra widerlegen wollen, und Nutzerberichte über ein mögliches Routing auf neue Claude-Modelle. Jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "headline": "DeepSeek veröffentlicht V4.1-Flash-1214 mit offenen Gewichten",
+      "status": "confirmed",
+      "summary": "DeepSeek hat DeepSeek-V4.1-Flash-1214 veröffentlicht, ein Update von V4.1-Flash und V4.1-Flash-1017 mit stärkeren Agent-Fähigkeiten; das Modell ist in Web, App und API verfügbar, an den API-Aufrufen ändert sich nichts. Die Gewichte (763 Milliarden Parameter) liegen unter MIT-Lizenz auf Hugging Face, empfohlen wird ein Kontextfenster von 1 Million Tokens; die Ausgaben sind ähnlich lang wie bei 1017, parallele Tool-Aufrufe sparen aber Runden und Wartezeit. Nach Herstellerangaben kommt es auf Terminal-Bench 4.1 auf 61,1 (1017: 39,2; GPT 6.2 Sol: 61,5; Claude Opus 5.5: 66,4) und auf OSWorld V2.1 auf 83,3 (Opus 5.5: 87,2); der OSWorld-Wert stammt aus einer Teilmenge mit 82 Aufgaben und ist mit Werten aus anderen Berichten nicht direkt vergleichbar, unabhängig nachgeprüft ist keine der Zahlen. DeepSeek selbst sieht das Modell auf dem Niveau von Open-Source-Modellen, die ein Vielfaches größer sind, aber noch hinter den führenden proprietären Modellen; in einem zweiten Post zum Thema rekursive Selbstverbesserung schreibt DeepSeek, das Modell sei auch bei Aufgaben für das eigene Training wie Kernel-Entwicklung und Framework-Design besser, gemessen auf zwei internen Benchmarks.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2132452693746864478",
+        "handle": "deepseek_ai",
+        "date": "2026-12-14"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2132452704144458070",
+          "handle": "deepseek_ai",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://x.com/i/status/2132445231945552196",
+          "handle": "StatsWire",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://x.com/i/status/2132454497574150556",
+          "handle": "kimmonismus",
+          "date": "2026-12-14"
+        }
+      ],
+      "original": {
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "label": "Hugging Face"
+      }
+    },
+    {
+      "id": "openai-skydive",
+      "headline": "OpenAI startet Computer-Use-Agent Skydive in ChatGPT",
+      "status": "confirmed",
+      "summary": "Skydive ist ein Computer-Use-Agent in der ChatGPT-Desktop-App für macOS und stammt laut OpenAI aus der GPT-6-Modellfamilie. Er wird für Pro-Nutzer außerhalb des EWR, Großbritanniens und der Schweiz sowie weltweit für Business Premium ausgerollt, in Deutschland bekommen ihn also vorerst nur Business-Premium-Kunden; Windows und die übrigen Regionen sollen bald folgen. Laut einem Post von @scaling01 antwortet Skydive dank Live-Videostream statt Screenshots 17-mal (Default) bzw. 26-mal (Fastest) schneller als die bisherige Computer-Use-Funktion in ChatGPT, bestätigt ist das nicht; der Leaker @synthwavedd behauptet zudem, Skydive basiere auf „GPT-6.1 Terra“, auch dazu gibt es von OpenAI nichts.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2132557293476823050",
+        "handle": "OpenAI",
+        "date": "2026-12-14"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2132557295125139942",
+          "handle": "OpenAI",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://x.com/i/status/2132557299093017008",
+          "handle": "OpenAI",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://x.com/scaling01/status/2132553342869995614",
+          "handle": "scaling01",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://x.com/synthwavedd/status/2132554942694953008",
+          "handle": "synthwavedd",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-agent-app",
+      "headline": "Google bringt proaktiven Agenten in die Gemini-App",
+      "status": "confirmed",
+      "summary": "Der neue Gemini-Agent arbeitet in einer durchgehenden Unterhaltung in einem eigenen Agent-Tab und meldet sich auch von selbst: morgens mit einem Überblick über Prioritäten, Terminkonflikte und neue Mails, tagsüber nur, wenn es sich lohnt, etwa bei einer unbezahlten Rechnung, einer Doppelbuchung oder einer dringenden Mail. Er kann Termine in Google Calendar organisieren, Antworten in Gmail entwerfen, Preise im Web vergleichen und bei Unternehmen anrufen; Nachrichten und Käufe bestätigt man per Sprache oder mit einem Tipp, Hintergrundarbeit im Web läuft in hardwareisolierten VMs auf der Agent Compute Engine von Google Cloud. Der Agent ist kostenlos und startet zunächst in den USA, Kanada, Australien und Südkorea auf Mobilgeräten, im Web, unter macOS und Windows, in Deutschland ist er also noch nicht verfügbar.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2132529795909259707",
+        "handle": "OfficialLoganK",
+        "date": "2026-12-14"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2132530008744923482",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-14"
+        }
+      ],
+      "original": {
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+        "label": "Google-Blog"
+      }
+    },
+    {
+      "id": "anthropic-opus-next-routing",
+      "headline": "Nutzer berichten von Routing auf neue Claude-Modelle",
+      "status": "rumor",
+      "summary": "Der X-Nutzer @synthwavedd hat Claude bei Extra Effort gebeten, seinen Reasoning-Effort als Zahl auszugeben, und nennt dafür Werte für Opus Next (25), Opus 5.5 (40), Sonnet Next (15), Sonnet 5.5 (30) und Haiku Next (40 oder 15). @StatsWire schreibt, Sonnet werde demnach auf Sonnet Next geroutet, und @pr0mptcat berichtet von einem eigenen Lauf, in dem „Opus 5.6 (routed)“ 2,21 Dollar und 17 Minuten brauchte, Opus 5.5 dagegen 7,23 Dollar und 33 Minuten. Belastbar ist das nicht: Die Effort-Zahlen sind Selbstauskünfte des Modells, „routed“ ist die Deutung der Nutzer, der Kostenvergleich ein Einzelfall, und Anthropic hat weder neue Modelle noch ein Routing bestätigt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2132519736734867898",
+        "handle": "synthwavedd",
+        "date": "2026-12-14"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2132521706380304874",
+          "handle": "StatsWire",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://x.com/i/status/2132615708144193744",
+          "handle": "pr0mptcat",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "uic-vaught-conjecture-astra",
+      "headline": "Mathematiker wollen Vaughtsche Vermutung mit GPT-6.3 Astra widerlegt haben",
+      "status": "confirmed",
+      "summary": "In einem Preprint zeigen Gabriel Conant, James Freitag, Matthew Harrison Trainor und Caroline Terry, dass sich ein Gegenbeispiel zur Vaughtschen Vermutung aus der infinitären Logik in die Prädikatenlogik erster Stufe übertragen lässt; angewendet auf das Gegenbeispiel von Ackerman, Freer und Knight sei die Vermutung damit auch dort falsch. Die Ideen stammen laut den Autoren überwiegend von ChatGPT 6.3 Astra, das am 11.12. ein Gegenbeispiel zu Martins Vermutung aus der Modelltheorie fand und am 13.12. die Übertragung zeigte; auch den Text hat ChatGPT geschrieben, die Autoren haben ihn nur leicht überarbeitet. Eine Lean-Formalisierung liegt auf GitHub. Unabhängig geprüft ist das Ergebnis nicht: Der Preprint ist nicht begutachtet, die Autoren nennen ihn selbst schwer lesbar, und die Lean-Dateien wurden für diese Meldung nicht geprüft; die Zuordnung zur University of Illinois Chicago stammt von @AndrewCurran_.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2132479390605005106",
+        "handle": "AndrewCurran_",
+        "date": "2026-12-14",
+        "via": true
+      },
+      "original": {
+        "url": "https://hexagonmath.org/2612.01919v1",
+        "label": "Preprint auf hexagonmath.org"
+      }
+    }
+  ]
+}
