@@ -1,0 +1,99 @@
+{
+  "issue": "2026-12-15",
+  "number": 60,
+  "title": "OpenAI verzichtet auf volle rekursive Selbstverbesserung, Claude baut Home-Screen-Widgets, Bericht zu Gemini Notebook",
+  "published": "2026-12-15",
+  "intro": "OpenAI schließt volle rekursive Selbstverbesserung aus und benennt sein RSI-Team in „Research Intelligence“ um, Artificial Analysis zeigt, wie stark der Reasoning-Effort Benchmark-Ergebnisse verschiebt. Anthropic bringt Home-Screen-Widgets in die Claude-App und /eval-builder in Claude Code, außerdem bereitet Google laut einem Bericht von @testingcatalog Immersive Audio Overviews für Gemini Notebook vor. Jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "openai-human-understanding-rsi",
+      "headline": "OpenAI verzichtet auf volle rekursive Selbstverbesserung",
+      "status": "confirmed",
+      "summary": "In einem Blogpost schreibt OpenAI, man verfolge keine volle rekursive Selbstverbesserung, also keinen geschlossenen Kreislauf, in dem KI-Systeme neue Modellgenerationen entwerfen, trainieren und einsetzen, ohne dass Menschen die Forschung bewerten. Bevor eine Methode ins große Training geht, muss ein menschlicher Research Owner die Belege vorlegen, und Entscheidungen über Training und Deployment brauchen von Menschen geprüfte Safety Cases. Sein RSI-Team benennt OpenAI in „Research Intelligence“ um, weil der Name für Verwirrung gesorgt habe; offen ist laut OpenAI noch, wie man Lücken im menschlichen Verständnis misst und wann sie eine langsamere Entwicklung oder eine Pause rechtfertigen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2132612939320553826",
+        "handle": "OpenAI",
+        "date": "2026-12-15"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2132618192438870261",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://x.com/i/status/2132616013602775481",
+          "handle": "testingcatalog",
+          "date": "2026-12-15"
+        }
+      ],
+      "original": {
+        "url": "https://openai.com/index/preserving-human-understanding/",
+        "label": "OpenAI-Blog"
+      }
+    },
+    {
+      "id": "artificialanalysis-reasoning-effort",
+      "headline": "Artificial Analysis zeigt, wie stark Reasoning-Effort Benchmarks verschiebt",
+      "status": "confirmed",
+      "summary": "Je nach Effort-Stufe schwankt der Wert eines einzelnen Modells im Artificial Analysis Intelligence Index um bis zu 29 Punkte, das ist mehr als der Abstand von 23 Punkten zwischen Claude Fable 5.2 und GLM-5.4 bei maximalem Effort. Bei 10 aktuellen Modellen von Anthropic, OpenAI, Google, MiniMax und Z ai überlappen sich die Wertebereiche fast alle, 8 von 10 wechseln zwischen niedrigster und höchster Stufe den Rang, und Fable 5.2 und GPT-6.3 Astra tauschen mehrfach Platz eins. Claude Sonnet 5.5 kommt je nach Stufe auf 26 bis 55 Punkte und braucht für den Index bis zu 16-fach so viele Output-Tokens, MiniMax-M4 nur doppelt so viele; Vergleiche ohne Angabe des Effort-Levels können laut Artificial Analysis also in beide Richtungen ausgehen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2132666233858539805",
+        "handle": "ArtificialAnlys",
+        "date": "2026-12-15"
+      }
+    },
+    {
+      "id": "claude-home-screen-widgets",
+      "headline": "Claude baut Home-Screen-Widgets nach Beschreibung",
+      "status": "confirmed",
+      "summary": "Man beschreibt Claude, was man sehen will, etwa Notizen fürs nächste Meeting oder ein Pickleball-Scoreboard, und Claude baut daraus ein Widget für den Homescreen. Widgets können Daten aus einer verbundenen App abrufen und bleiben aktuell. Die Funktion ist als Beta für iOS und Android verfügbar. Laut @testingcatalog gilt die Beta für Pro, Max und Ultra ab iOS 26.4 und Android 12, unter Android kann man in Widgets außerdem wischen und Text eingeben; von Anthropic selbst kommen diese Details nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2132534213522149429",
+        "handle": "claudeai",
+        "date": "2026-12-14"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2132597185699311654",
+          "handle": "testingcatalog",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-eval-builder",
+      "headline": "Claude Code macht alte Pull Requests zu Code-Review-Evals",
+      "status": "confirmed",
+      "summary": "Der neue Befehl /eval-builder in Claude Code macht aus vergangenen Pull Requests ein Eval für Code Reviews. Er lässt /code-review auf PRs mit bekannten Bugs laufen und zeigt, welche Bugs erkannt und welche übersehen wurden.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2132635379463537078",
+        "handle": "ClaudeDevs",
+        "date": "2026-12-15"
+      }
+    },
+    {
+      "id": "google-notebook-immersive-audio",
+      "headline": "Bericht: Gemini Notebook bekommt Immersive Audio Overviews mit Musik",
+      "status": "rumor",
+      "summary": "Google bereitet laut @testingcatalog Immersive Audio Overviews mit Hintergrundmusik für Gemini Notebook vor. Nach seinen Posts erzeugt Gemini Notebook dann automatisch mehrere kurze Hörproben zur Auswahl, über eine eigene Option lassen sich Musik, Geschwindigkeit, Stimme, Anzahl der Hosts und mehr genau einstellen, und die Overviews kann man als Video mit Untertiteln herunterladen. Der Leaker erwartet den Start noch diese Woche, offiziell bestätigt hat Google das nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2132643819355099398",
+        "handle": "testingcatalog",
+        "date": "2026-12-15"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2132646885718466922",
+          "handle": "testingcatalog",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}
