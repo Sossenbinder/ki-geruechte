@@ -1,0 +1,176 @@
+{
+  "issue": "2026-12-17",
+  "number": 62,
+  "title": "Google stellt Gemini Titanium und Gemini Live Duplex 1 vor, Meta bringt Muse 2, Bericht zu Fable Next",
+  "published": "2026-12-17",
+  "intro": "Google stellt mit Gemini Titanium ein Cybersecurity-Modell für geprüfte Partner vor, bringt die Sprachmodelle Gemini Live 1 und Gemini Live Duplex 1 und startet Immersive Audio Overviews offiziell. Meta veröffentlicht Muse Image 2 und Muse Video 2, Claude for Outlook ist allgemein verfügbar, und laut einem Bericht von TestingCatalog leitet Anthropic Fable 5.2 bei einigen Nutzern auf Fable Next um. Jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "gemini-titanium",
+      "headline": "Google stellt Cybersecurity-Modell Gemini Titanium vor",
+      "status": "confirmed",
+      "summary": "Gemini Titanium ist Googles Modell für Cyberabwehr, gedacht unter anderem für das Finden, Ausnutzen und Patchen von Schwachstellen, Pentests, Malware-Reverse-Engineering und AI Red Teaming; es kostet 6 Dollar pro Million Input-Tokens und 30 Dollar pro Million Output-Tokens. Zugang gibt es vorerst nur für geprüfte Partner über die neue Stufe Fairwind Beacon des Fairwind-Programms, etwa Betreiber kritischer Infrastruktur, verbündete Regierungen und autorisierte Red-Teams; die Verfügbarkeit in CodeMender soll in den kommenden Wochen folgen. Google nennt Benchmark-Werte wie 92,2 Prozent pass@1 auf SEC-bench Pro und 99,2 Prozent auf SRE-Bench, mehrere davon sind interne Benchmarks; laut Google fanden fünf Forschende in einem 48-stündigen Vorabtest mehr als 100 Zero-Days in kritischen Systemen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2133231054593167371",
+        "handle": "GoogleDeepMind",
+        "date": "2026-12-16"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2133231118652473750",
+          "handle": "Google",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://x.com/i/status/2133231268032651678",
+          "handle": "GoogleAI",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://x.com/i/status/2133236655821869218",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://x.com/i/status/2133243450736730354",
+          "handle": "demishassabis",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://x.com/i/status/2133233506667098210",
+          "handle": "testingcatalog",
+          "date": "2026-12-16"
+        }
+      ],
+      "original": {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "label": "Google-Blog"
+      }
+    },
+    {
+      "id": "gemini-live-duplex-1",
+      "headline": "Google bringt Sprachmodelle Gemini Live 1 und Gemini Live Duplex 1",
+      "status": "confirmed",
+      "summary": "Gemini Live Duplex 1 ist Googles erstes Full-Duplex-Modell, das gleichzeitig sehen, zuhören und sprechen kann, vorrangig auf Englisch; Gemini Live 1 ist das Echtzeit-Sprachmodell für Voice-Agents mit mehr als 70 Sprachen und mehr als 2.000 Stimmen. Beide sind in Google AI Studio und über die Live Interactions API verfügbar (gemini-live-duplex-1, gemini-live-1), Gemini Live 1 kommt außerdem in die Gemini-App auf Mobilgeräten; gecachte Input-Tokens kosten 95 Prozent weniger, alle Audioausgaben tragen ein SynthID-Wasserzeichen. Laut Google steigt Duplex 1 auf Platz 1 im Speech-to-Speech-Index von Artificial Analysis ein, Live 1 auf Platz 3, und Live 1 erreicht 88,0 Prozent auf Sierra Tau-Bench 3.0 Voice nach 79,2 Prozent beim Vorgänger.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2133291643482599751",
+        "handle": "GoogleDeepMind",
+        "date": "2026-12-16"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2133291819282886742",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://x.com/i/status/2133292186582315093",
+          "handle": "GoogleAI",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://x.com/i/status/2133279643499475016",
+          "handle": "testingcatalog",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://x.com/i/status/2133276050012430785",
+          "handle": "aitrackerbot",
+          "date": "2026-12-16"
+        }
+      ],
+      "original": {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "label": "Google-Blog"
+      }
+    },
+    {
+      "id": "notebooklm-immersive-audio-official",
+      "headline": "Google startet Immersive Audio Overviews als Beta",
+      "status": "confirmed",
+      "summary": "Das Gerücht aus der Ausgabe vom 15.12. ist jetzt offiziell: Der Account @Gemini_Notebook kündigt Immersive Audio Overviews als neues Beta-Format an, verfügbar ab sofort für Pro- und Ultra-Nutzer auf Mobilgeräten und im Web, Free-Nutzer folgen in den kommenden Wochen. Bestätigt sind Musik und Soundeffekte, bis zu 10 Hosts mit wählbaren Rollen wie Einzelsprecher, Co-Moderation oder Host und Gast sowie vorgeschlagene oder eigene Show-Formate. Die im Bericht genannten automatischen Hörproben zur Auswahl, Einstellungen für Geschwindigkeit und Stimme und der Download als Video mit Untertiteln stehen nicht im Post.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2133255134331502683",
+        "handle": "Gemini_Notebook",
+        "date": "2026-12-16"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2133272695475245542",
+          "handle": "testingcatalog",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-image-video-2",
+      "headline": "Meta veröffentlicht Muse Image 2 und Muse Video 2",
+      "status": "confirmed",
+      "summary": "Muse Video 2 erzeugt laut Meta mehrere Einstellungen, verlängert Videos und bearbeitet sie per natürlicher Sprache, jeweils mit synchronem Ton; Muse Image 2 soll realistischere Bilder liefern, einzelne Bilder präzise bearbeiten und Personen über mehrere Runden konsistent halten. Die Modelle kommen schrittweise in die Meta Model API, die Muse-App und Metas weitere Apps, laut Relays heißen sie in der API muse-image-2.0 und muse-video-2.0. Videos sind laut TechCrunch auf 30 Sekunden begrenzt; Benchmarks, Preise oder Auflösung nennt Meta nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2133323393197887676",
+        "handle": "AIatMeta",
+        "date": "2026-12-16"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2133318608495272060",
+          "handle": "aitrackerbot",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://x.com/i/status/2133320473400516886",
+          "handle": "testingcatalog",
+          "date": "2026-12-16"
+        }
+      ],
+      "original": {
+        "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "label": "TechCrunch"
+      }
+    },
+    {
+      "id": "claude-outlook-ga",
+      "headline": "Claude for Outlook ist allgemein verfügbar",
+      "status": "confirmed",
+      "summary": "Claude for Outlook steht jetzt in allen bezahlten Plänen bereit, neben Claude for Excel, PowerPoint und Word; das Add-in fasst ungelesene Mails zusammen, entwirft Antworten, merkt sich Feedback zum Schreibstil und unterstützt jetzt wiederkehrende Termine. In Word gibt es ein überarbeitetes Redlining, bei dem alle Tracked Changes an einer Stelle angenommen oder abgelehnt werden können, und PowerPoint hält sich besser an Firmenvorlagen und bearbeitet mehrere Folien gleichzeitig. Für Admins kommen unter anderem die Prüfung von Add-in-Sessions über die Compliance API, Customer-managed Keys und Sperren für bestimmte Microsoft-Purview-Labels hinzu.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2133249367868092649",
+        "handle": "claudeai",
+        "date": "2026-12-16"
+      },
+      "original": {
+        "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+        "label": "claude.com"
+      }
+    },
+    {
+      "id": "anthropic-fable-next-routing",
+      "headline": "Bericht: Anthropic leitet Fable 5.2 teils auf Fable Next um",
+      "status": "rumor",
+      "summary": "Laut einem Bericht von TestingCatalog landen einige Nutzer in Claude Code bei Fable 5.2 auf einem unveröffentlichten Checkpoint namens „Fable Next“; der Tester @legit_api teilte eine Beispielanimation und hält sie für insgesamt besser als den Opus-Next-Checkpoint von Ende November. Als Erkennungsmerkmal gilt der vom Modell selbst ausgegebene Reasoning-Effort-Wert, der bei der vermuteten Fable-Next-Route auf xHigh 25 statt 80 beträgt. Anthropic hat Fable Next nicht angekündigt, und solche Routings können Experimente sein, die nie erscheinen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/i/status/2133144605990248781",
+        "handle": "testingcatalog",
+        "date": "2026-12-16"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/i/status/2133144609270452255",
+          "handle": "testingcatalog",
+          "date": "2026-12-16"
+        }
+      ],
+      "original": {
+        "url": "https://www.testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next/",
+        "label": "TestingCatalog"
+      }
+    }
+  ]
+}
