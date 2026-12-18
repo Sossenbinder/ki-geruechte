@@ -1,0 +1,143 @@
+{
+  "issue": "2026-12-18",
+  "number": 63,
+  "title": "Mistral bringt Mistral 5 Nano und Flash, Musk nennt Grok-Zeitplan, Anthropic startet Claude Conjectures, Bericht zu Gemini Helium",
+  "published": "2026-12-18",
+  "intro": "Mistral veröffentlicht mit Mistral 5 Nano und Mistral 5 Flash die ersten Modelle der Mistral-5-Familie als Open-Weight-Preview, Elon Musk nennt den Zeitplan für Grok 4.8 und Grok 4.9, und Anthropic stellt den Katalog Claude Conjectures samt Förderprogramm vor. Dazu kommen quick write für die Claude-Desktop-App, Inkling Interaction von Thinking Machines und Muse Realtime Voice von Meta; laut Berichten von Watchern ist gemini-helium-medium in der stabilen Antigravity-Version gelistet, und die Gemini API akzeptiert offenbar thinking_level: \"max\". Jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "mistral-5-nano-flash",
+      "headline": "Mistral veröffentlicht Mistral 5 Nano und Flash als Preview",
+      "status": "confirmed",
+      "summary": "Mistral hat Mistral 5 Nano und Mistral 5 Flash (Spitzname „NemoChonks“) als Preview unter einer Open-Weight-Lizenz veröffentlicht, die MXFP4-Gewichte verteilt Mistral per BitTorrent-Magnet-Links direkt auf X; vortrainiert wurden beide gemeinsam mit NVIDIA auf der DSX AI Factory Platform im Rahmen der Nemotron Coalition, das Post-Training hat Mistral übernommen. Nano hat 95 Milliarden Parameter (7 Milliarden aktiv), läuft laut Mistral auf einer einzelnen NVIDIA-Hopper-GPU oder per API und soll bei agentischer Cyberabwehr und Vulnerability-Patching stark sein, bösartige Aufgaben aber häufig verweigern. Flash hat 422 Milliarden Parameter (24 Milliarden aktiv) und kommt laut Mistral auf 40,4 Punkte im Artificial Analysis Intelligence Index; damit liege es bei rund 33 Prozent geringerer Größe gleichauf mit den aktuellen Modellen von DeepSeek, GLM und Qwen und vor jedem Open-Weight-Modell aus den USA.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/MistralAI/status/2133629913743663493",
+        "handle": "MistralAI",
+        "date": "2026-12-17"
+      },
+      "original": {
+        "url": "https://mistral.ai/news/mistral-5/",
+        "label": "Mistral-Blog"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/MistralAI/status/2133584867233268201",
+          "handle": "MistralAI",
+          "date": "2026-12-17"
+        },
+        {
+          "url": "https://x.com/NVIDIAAI/status/2133635804648128539",
+          "handle": "NVIDIAAI",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "xai-grok-roadmap-4-8-4-9",
+      "headline": "Elon Musk nennt Zeitplan für Grok 4.8 und 4.9",
+      "status": "confirmed",
+      "summary": "Elon Musk hat auf X den Release-Plan von xAI für die nächsten Wochen veröffentlicht: Grok 1.7T steckt gerade im Reinforcement Learning und soll nächste Woche als Grok 4.8 erscheinen. Musk dämpft selbst die Erwartungen und nennt das Modell eine „deutliche Verbesserung gegenüber Grok 4.7, aber noch kein führendes Modell“. Grok 1.8T mit Looped-Architektur und besseren Trainingsdaten ist nächste Woche fertig trainiert, geht danach ins RL und soll in etwa 3 bis 4 Wochen als Grok 4.9 kommen; das Training von Grok 3.6T, ebenfalls looped, startet am 24. Dezember, und Musk wäre nach eigener Aussage überrascht, wenn es nicht mit Frontier-Modellen mithalten kann.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/elonmusk/status/2133743338071212488",
+        "handle": "elonmusk",
+        "date": "2026-12-18"
+      }
+    },
+    {
+      "id": "anthropic-claude-conjectures",
+      "headline": "Anthropic veröffentlicht Claude Conjectures mit Hypothesen aus der Molekularbiologie",
+      "status": "confirmed",
+      "summary": "Anthropics Team für Molekularbiologie hat in den vergangenen zwei Monaten mit Teams aus Claude-Agenten öffentlich verfügbare Genomikdaten ausgewertet und dabei Zehntausende Kandidaten für Entdeckungen in der Molekularbiologie gefunden. Im offenen Katalog Claude Conjectures veröffentlicht Anthropic jetzt eine kuratierte Auswahl der ersten paar Hundert Kandidaten, damit Forschende die Belege prüfen und die Hypothesen testen können, etwa genetische Codes, die acht statt drei Buchstaben auf einmal lesen, ein bisher übersehenes, im menschlichen Gehirn aktives Gen und natürlich vorkommende Gen-Editoren mit möglichem medizinischen Nutzen. Parallel startet ein Förderprogramm mit bis zu 100 Millionen Dollar für Wissenschaftler, die die Hypothesen experimentell überprüfen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+        "handle": "AnthropicAI",
+        "date": "2026-12-17"
+      },
+      "original": {
+        "url": "https://www.anthropic.com/conjectures",
+        "label": "Anthropic-Blog"
+      }
+    },
+    {
+      "id": "claude-quick-write-desktop",
+      "headline": "Anthropic bringt quick write in die Claude-Desktop-App",
+      "status": "confirmed",
+      "summary": "Mit quick write in der Claude-Desktop-App lässt sich per gedrücktem Tastenkürzel in fast jeder App auf dem Rechner Text diktieren oder Claude einen Antwortentwurf schreiben lassen. Die Funktion ist als Beta in den Plänen Free, Pro, Max und Ultra verfügbar. Am selben Tag hat Anthropic auch Claude Code auf dem Desktop aktualisiert: Man kann Claude jetzt während einer laufenden Aufgabe nach dem Status fragen oder eine weitere Anfrage schicken, und Claude antwortet, ohne die Aufgabe zu unterbrechen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/claudeai/status/2133624240683589660",
+        "handle": "claudeai",
+        "date": "2026-12-17"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+          "handle": "ClaudeDevs",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "thinking-machines-inkling-interaction",
+      "headline": "Thinking Machines stellt Echtzeitmodell Inkling Interaction vor",
+      "status": "confirmed",
+      "summary": "Thinking Machines Lab hat Inkling Interaction gestartet, ein permanent aktives, multimodales Echtzeit-Interaktionsmodell, das sich im Playground des Unternehmens ausprobieren lässt. Es folgt auf die Research Preview zu Interaktionsmodellen vom Mai, verfolgt laufend, was der Nutzer sieht, sagt und tut, und entscheidet selbst, wann es sich meldet, etwas vorwegnimmt oder still bleibt. Außerdem unterstützt es parallele Ausgaben: Das Modell kann separate agentische Task-Streams abspalten, etwa zum Suchen, Anzeigen oder Bauen, und deren Ergebnisse in die Hauptunterhaltung zurückführen, ohne die Live-Interaktion zu verlassen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/thinkymachines/status/2133649998873292857",
+        "handle": "thinkymachines",
+        "date": "2026-12-17"
+      },
+      "original": {
+        "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+        "label": "Thinking-Machines-Blog"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/testingcatalog/status/2133711173174407537",
+          "handle": "testingcatalog",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-realtime-voice",
+      "headline": "Meta stellt Muse Realtime Voice über Model API bereit",
+      "status": "confirmed",
+      "summary": "Meta hat Muse Realtime Voice, das Speech-to-Speech-System hinter der Sprachfunktion in Muse, für Entwickler über die Meta Model API freigegeben. Das System kombiniert ein Sprachmodell für Unterhaltungen mit einem textbasierten Backend für Reasoning und Agenten-Aufgaben. Braucht eine Anfrage Tools oder mehr Reasoning, gibt es die Arbeit an ein Muse-Modell oder den eigenen Agenten des Entwicklers ab und führt das Gespräch im Hintergrund weiter; laut Meta liefert es bei agentischen Voice-Aufgaben starke Ergebnisse zu geringeren Kosten als konkurrierende Echtzeit-Sprachmodelle.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AIatMeta/status/2133626130967965841",
+        "handle": "AIatMeta",
+        "date": "2026-12-17"
+      }
+    },
+    {
+      "id": "google-gemini-helium-max-thinking",
+      "headline": "Bericht: Antigravity listet Gemini Helium, Gemini API kennt MAX",
+      "status": "rumor",
+      "summary": "Laut dem Watcher @StatsWire ist die Modell-ID gemini-helium-medium („Gemini Helium (Medium)“) aus dem Insiders-Build von Googles Antigravity in die stabile Desktop-Version 2.42.0 (zuvor 2.41.3) gewandert, weniger als 24 Stunden nach dem ersten Auftauchen in Insiders. Am 17. Dezember haben @lyraxana und @StatsWire außerdem eine neue Reasoning-Stufe MAX im öffentlichen Schema der Gemini API entdeckt, die Skala reicht damit von MINIMAL über LOW, MEDIUM, HIGH und XHIGH bis MAX; laut @StatsWire akzeptiert die Live-API bereits thinking_level: \"max\". Google hat weder Gemini Helium noch die Stufe MAX angekündigt, und ob beide Änderungen zum selben Release gehören, ist offiziell nicht bestätigt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2133750148597780869",
+        "handle": "StatsWire",
+        "date": "2026-12-18"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/StatsWire/status/2133547825258741863",
+          "handle": "StatsWire",
+          "date": "2026-12-17"
+        },
+        {
+          "url": "https://x.com/lyraxana/status/2133516281034965295",
+          "handle": "lyraxana",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}
