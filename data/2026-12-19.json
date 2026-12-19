@@ -1,0 +1,174 @@
+{
+  "issue": "2026-12-19",
+  "number": 64,
+  "published": "2026-12-19",
+  "title": "Google veröffentlicht Gemini Helium, OpenAI bringt GPT-Live-1.2, Meta Muse Glimmer 1.5, Bericht zu Gemini Silicon",
+  "intro": "Google hat Gemini Helium veröffentlicht, OpenAI bringt das Voice-Modell GPT-Live-1.2 mit Live-Video, und Meta stellt mit Muse Glimmer 1.5 ein Open-Weights-Modell für lokale Agenten- und Coding-Aufgaben vor. Außerdem schränkt Anthropic ab dem nächsten Opus-Modell die Nutzung von Claude für LLM-Pretraining-Forschung ein, und laut TestingCatalog könnte „Silicon“ der Codename eines weiteren Gemini-4-Modells sein. Jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "google-gemini-helium",
+      "status": "confirmed",
+      "headline": "Google veröffentlicht Gemini Helium",
+      "summary": "Google DeepMind hat Gemini Helium veröffentlicht, ein Modell für Geschwindigkeit, Effizienz und hohe Last, etwa parallele Subagents, Coding, Reasoning und Alltagsaufgaben. Laut Sundar Pichai kommt es auf xhigh auf 55 Punkte im aktualisierten Artificial Analysis Intelligence Index (v5.1), erreicht mit der Standard-Thinking-Einstellung den Spitzenwert von Gemini Hydrogen bei mehr als 40 Prozent weniger Output-Tokens und schafft Coding-Turns in internen Tests auf xhigh bis zu doppelt so schnell. Die API-Preise entsprechen laut Logan Kilpatrick denen von Gemini Hydrogen (1,50 Dollar pro Million Input-Tokens, 7 Dollar pro Million Output-Tokens); ausgerollt wird global in Gemini API, Google AI Studio, Gemini for business über die API, Google Antigravity, der Gemini-App und im AI Mode der Google-Suche für Abonnenten von Google AI Pro und Ultra.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/GoogleDeepMind/status/2133963958016999919",
+        "handle": "GoogleDeepMind",
+        "date": "2026-12-18"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/sundarpichai/status/2133963942745776573",
+          "handle": "sundarpichai",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://x.com/OfficialLoganK/status/2133964274292982215",
+          "handle": "OfficialLoganK",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://x.com/GoogleAIStudio/status/2133964878956187721",
+          "handle": "GoogleAIStudio",
+          "date": "2026-12-18"
+        }
+      ],
+      "original": {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "label": "Google-Blog"
+      }
+    },
+    {
+      "id": "openai-gpt-live-1-2",
+      "status": "confirmed",
+      "headline": "OpenAI veröffentlicht Voice-Modell GPT-Live-1.2 mit Live-Video",
+      "summary": "OpenAI hat GPT-Live-1.2 veröffentlicht, ein Voice-Modell mit nativem Full-Duplex-Video, das gleichzeitig zuhören, sprechen und sehen kann. Neu sind Live-Video-Input, etwa für Schritt-für-Schritt-Anleitungen, proaktives Feedback oder das Übersetzen von Text über die Kamera, dazu Screen-Sharing vom Smartphone, besseres Reasoning und Instruction Following sowie 15 neue Stimmen in ChatGPT mit natürlicheren Akzenten in verschiedenen Sprachen. Das Modell ist über die OpenAI API für Voice-Agents verfügbar und steckt jetzt hinter der Sprachfunktion in ChatGPT und Codex.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAI/status/2133960979360985268",
+        "handle": "OpenAI",
+        "date": "2026-12-18"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/OpenAIDevs/status/2133961310098583746",
+          "handle": "OpenAIDevs",
+          "date": "2026-12-18"
+        }
+      ],
+      "original": {
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "label": "OpenAI-Blog"
+      }
+    },
+    {
+      "id": "meta-muse-glimmer-1-5",
+      "status": "confirmed",
+      "headline": "Meta veröffentlicht Open-Weights-Modell Muse Glimmer 1.5",
+      "summary": "Meta hat Muse Glimmer 1.5 veröffentlicht, ein dichtes multimodales Modell mit 30 Milliarden Parametern und offenen Gewichten unter Apache-2.0-Lizenz. Die Architektur ist dieselbe wie bei Muse Glimmer 1.0, das Modell wurde aber komplett neu für lokale Agenten- und Coding-Aufgaben trainiert und läuft auf einem unterstützten Mac oder PC mit einer einzelnen Consumer-GPU. Laut Meta kommt es beim Reasoning mit weniger Tool-Calls aus und läuft lokal schneller; zusätzlich gibt es mit `muse-inference` ein Open-Source-Paket für lokale Inferenz, das auf das Modell optimiert ist.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AIatMeta/status/2134035004175028414",
+        "handle": "AIatMeta",
+        "date": "2026-12-18"
+      },
+      "original": {
+        "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "label": "Meta-Research-Blog"
+      }
+    },
+    {
+      "id": "anthropic-ai-research-safeguards-next-opus",
+      "status": "confirmed",
+      "headline": "Anthropic blockiert LLM-Pretraining-Forschung ab dem nächsten Opus-Modell",
+      "summary": "Anthropic erweitert die Schutzmaßnahmen für den Einsatz von Claude in der KI-Forschung, wie Mitgründer und Responsible Scaling Officer Sam McCandlish im Anthropic-Blog schreibt. Ab dem nächsten Opus-Modell blockiert Anthropic Arbeit an LLM-Pretraining-Forschung, also zu Pretraining-Daten, Tokenizern, Modellarchitekturen, Optimizern und Scaling, und zwar für Modelle jeder Größe; seit Claude Fable 5.2 hat Anthropic außerdem bei öffentlich veröffentlichten Modellen das Training gezielt angepasst, damit deren Fähigkeiten in LLM-Forschung und -Entwicklung nicht wesentlich über Claude Opus 5.5 hinausgehen. Coding und ML-Arbeit an Nicht-LLM-Modellen wie Finanzmodellen, Empfehlungssystemen oder Betrugserkennung sind nicht betroffen, und Nutzer sehen, wenn etwas blockiert wird, und können die Arbeit mit einem älteren Claude-Modell fortsetzen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/scaling01/status/2134111573098549309",
+        "handle": "scaling01",
+        "date": "2026-12-19"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/AndrewCurran_/status/2134113722394406930",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-19"
+        }
+      ],
+      "original": {
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "label": "Anthropic-Blog"
+      }
+    },
+    {
+      "id": "openai-etched-kimi-k3-kernel",
+      "status": "confirmed",
+      "headline": "OpenAI-Modelle schreiben Inferenz-Kernel für Etched-Chip in 28 Stunden",
+      "summary": "OpenAI und das Chip-Startup Etched haben Ergebnisse veröffentlicht, nach denen OpenAIs Modelle einen numerisch korrekten Gated-MLA-Inferenz-Kernel für Kimi-K3 von Grund auf geschrieben und in 28 Stunden auf 97 Prozent der geschätzten Leistungsgrenze (Roofline) optimiert haben. Die Modelle bekamen dafür Dokumentation zu Etcheds Programmiermodell und der eigenen Chip-Architektur, die nicht in ihren Trainingsdaten enthalten war. OpenAI sieht das als frühe Demonstration, wie KI die Softwareentwicklung und Inferenz-Optimierung für neue Custom-Hardware beschleunigen kann.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAI/status/2134053666172940345",
+        "handle": "OpenAI",
+        "date": "2026-12-18"
+      },
+      "original": {
+        "url": "https://openai.com/index/faster-inference-with-etched/",
+        "label": "OpenAI-Blog"
+      }
+    },
+    {
+      "id": "openai-skydive-windows",
+      "status": "confirmed",
+      "headline": "OpenAI bringt Skydive in ChatGPT auf Windows",
+      "summary": "Skydive, der Echtzeit-Computer-Use-Modus in der ChatGPT-Desktop-App, unterstützt jetzt auch Windows, wie OpenAI angekündigt hat. Laut TestingCatalog haben Nutzer mit Plus und Business Standard unter Windows und Mac bis zum 2. Januar Zugriff.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAIDevs/status/2134039628982423836",
+        "handle": "OpenAIDevs",
+        "date": "2026-12-18"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/testingcatalog/status/2134064155552543185",
+          "handle": "testingcatalog",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-flashprove-update",
+      "status": "confirmed",
+      "headline": "Anthropic macht FlashProve bis zu 30-mal effizienter",
+      "summary": "Anthropic hat FlashProve aktualisiert, einen Open-Source-Forschungsprototyp für kryptografisch beweisbare Inferenz, der im November erstmals erschienen ist. Damit kann ein Modellanbieter nachweisen, dass Antworten vom zugesagten Modell stammen, ohne die Gewichte offenzulegen. Die neue Version ist bis zu 30-mal effizienter und kann belegen, dass Safeguards angewendet wurden; außerdem lässt sich die Modellarchitektur damit geheim halten.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AnthropicAI/status/2133985631860846733",
+        "handle": "AnthropicAI",
+        "date": "2026-12-18"
+      },
+      "original": {
+        "url": "https://www.anthropic.com/research/progress-on-flashprove",
+        "label": "Anthropic-Blog"
+      }
+    },
+    {
+      "id": "google-gemini-silicon-rumor",
+      "status": "rumor",
+      "headline": "Bericht: Google plant weiteres Gemini-4-Modell mit Codename Silicon",
+      "summary": "Kurz nach dem Launch von Gemini Helium hat TestingCatalog „Silicon“ als möglichen Codenamen für ein weiteres Gemini-4-Release ins Spiel gebracht, weil die Namensreihenfolge aus einem früheren Teaser-Video bisher bis einschließlich Gemini 4 Helium zu den Releases gepasst hat. Unabhängig davon meldet StatsWire, dass 6 der 21 bisher unbenannten Modell-Slots in Google Antigravity inzwischen als Varianten von Gemini Helium identifiziert sind (M556 bis M559, M561 und M562, in Antigravity mit 1M Kontext und maximal 256K Output); 15 konfigurierte Slots sind weiter unbekannt (M560, M471 bis M474, M486 bis M489, M568 bis M573). Google hat weder ein Modell namens Gemini Silicon noch die übrigen Slots bestätigt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/testingcatalog/status/2134058278317367434",
+        "handle": "testingcatalog",
+        "date": "2026-12-18"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/StatsWire/status/2134098892509921761",
+          "handle": "StatsWire",
+          "date": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}
