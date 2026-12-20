@@ -1,0 +1,159 @@
+{
+  "issue": "2026-12-20",
+  "number": 65,
+  "published": "2026-12-20",
+  "title": "OpenAI meldet Lean-Beweis zur BSD-Vermutung, Prime Intellect veröffentlicht INTELLECT-4, Code-Funde zu Antigravity und Mistral",
+  "intro": "OpenAI hat im Repository openai/math Preprints und eine Lean-Formalisierung veröffentlicht, die die BSD-Rangvermutung beweisen sollen; eine unabhängige Prüfung durch Mathematiker steht noch aus. Prime Intellect bringt das Open-Weights-Modell INTELLECT-4, Anthropic veröffentlicht Claude Code v2.1.353, Google Antigravity generiert jetzt eigene Themes, und Anthropics Sperre für LLM-Pretraining-Forschung sorgt auf X für Kritik. Außerdem deuten Funde im Antigravity-Code auf ein mögliches Abo „Google One Ultra Lite“ hin und versteckte UI-Elemente in Mistral Vibe auf Agenten namens „Bytes“, offiziell angekündigt ist beides nicht. Jede Meldung ist als bestätigt oder Gerücht markiert.",
+  "items": [
+    {
+      "id": "openai-bsd-conjecture-lean",
+      "status": "confirmed",
+      "headline": "OpenAI meldet Lean-Beweis der BSD-Rangvermutung, Prüfung steht aus",
+      "summary": "OpenAI-Chef Sam Altman und Präsident Greg Brockman haben Preprints und eine Lean-Formalisierung aus OpenAIs öffentlichem Repository openai/math geteilt (Family 386, datiert auf den 19. Dezember), die die Rangvermutung von Birch und Swinnerton-Dyer für elliptische Kurven über den rationalen Zahlen (Q) beweisen sollen – Teil eines der sieben Millennium-Probleme. Laut `lean/docs/386.md` stammen die vier Preprints von einem nicht genannten internen OpenAI-Modell und behandeln neben der BSD-Rangvermutung die Endlichkeit der Tate-Shafarevich-Gruppen abelscher Varietäten über Zahlkörpern, eine elliptische Riemann-Vermutung für elliptische Kurven über Q und die Tate-Vermutung für Divisoren in positiver Charakteristik; in Lean formalisiert sind über Q die Rangaussage und die Endlichkeit der Tate-Shafarevich-Gruppen, über globalen Funktionenkörpern die vollständige BSD-Formel samt Leitkoeffizient. OpenAI bezeichnet die Manuskripte im README selbst als rohe Forschungsdaten und nicht als ausgearbeitete Paper und überlässt Prüfung und Anerkennung der Mathematik-Community; eine unabhängige Begutachtung durch Mathematiker steht noch aus.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/sama/status/2134459705598894566",
+        "handle": "sama",
+        "date": "2026-12-20"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/gdb/status/2134463393884967064",
+          "handle": "gdb",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://x.com/scaling01/status/2134473213413360005",
+          "handle": "scaling01",
+          "date": "2026-12-20"
+        }
+      ],
+      "original": {
+        "url": "https://github.com/openai/math/blob/main/lean/docs/386.md",
+        "label": "OpenAI Math (GitHub, Family 386)"
+      }
+    },
+    {
+      "id": "prime-intellect-intellect-4",
+      "status": "confirmed",
+      "headline": "Prime Intellect veröffentlicht Open-Weights-Modell INTELLECT-4",
+      "summary": "Prime Intellect hat INTELLECT-4 mit offenen Gewichten unter MIT-Lizenz veröffentlicht, ein reines Textmodell mit Mixture-of-Experts-Architektur, 284 Milliarden Parametern insgesamt, davon 13 Milliarden aktiv, 1 Million Tokens Kontext und MXFP8-Präzision, per Post-Training auf Basis von DeepSeek-V4-Flash-Base. Das Modell ist nativ als Recursive Language Model (RLM) für lang laufende Coding-Aufgaben, Wissensarbeit und Multi-Agent-Orchestrierung trainiert: Es schreibt Python in einem persistenten Kernel, ruft Tools aus dem Code heraus auf, komprimiert seinen eigenen Kontext und gibt Teilaufgaben an Sub-Agents ab. Der RL-Lauf dauerte laut Prime Intellect 9,5 Tage auf 456 Nvidia-B200-GPUs mit mehr als 5 Millionen Rollouts in über 20.000 parallelen Prime Sandboxes; verfügbar ist INTELLECT-4 von Anfang an über Hugging Face, vLLM, OpenRouter und Prime Intellects eigene Plattform, in Prime Agent gibt es neben einem kostenpflichtigen einen kostenlosen Tarif, dessen Traces in das Training von INTELLECT-4.1 fließen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/PrimeIntellect/status/2134141352564969675",
+        "handle": "PrimeIntellect",
+        "date": "2026-12-19"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/PrimeIntellect/status/2134141373200912564",
+          "handle": "PrimeIntellect",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://x.com/PrimeIntellect/status/2134141376355074199",
+          "handle": "PrimeIntellect",
+          "date": "2026-12-19"
+        }
+      ],
+      "original": {
+        "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+        "label": "Hugging Face"
+      }
+    },
+    {
+      "id": "anthropic-claude-code-2-1-353",
+      "status": "confirmed",
+      "headline": "Anthropic veröffentlicht Claude Code v2.1.353 mit 137 Änderungen",
+      "summary": "Anthropic hat Claude Code v2.1.353 mit 137 Änderungen veröffentlicht; neu sind unter anderem allgemein verfügbare Skills von MCP-Servern, anklickbare Bild-Thumbnails und Tooltips mit der Linkadresse beim Hovern in Vollbild-Transkripten, `earlier_results` in `claude -p --output-format json`, `ctrl+x d` zum Ablehnen einer blockierten Website oder eines blockierten Befehls, Support für Claude Tag in selbst gehosteten Umgebungen, die Installation von Plugins direkt aus VS Code und ein Code Review, das sich auf Laufzeitfehler statt auf vom Compiler erkennbare Fehler konzentriert. Behoben wurden etwa Fehler, durch die `/rewind` versehentlich Dateien überschrieb oder löschte, `/purge` auch Memory löschte, das mit ähnlich benannten Projekten geteilt war, Subagents in leeren Ordnern starteten oder der Auto-Modus Aktionen auf Opus 5 fälschlich ablehnte; `find`-Befehle, die `-prune` und `-delete` kombinieren, werden jetzt abgelehnt. Laut StatsWire wird Claude Opus 4.1 außerdem am 8. Januar 2027 auf Amazon Bedrock eingestellt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2134379044246568968",
+        "handle": "StatsWire",
+        "date": "2026-12-19"
+      },
+      "original": {
+        "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+        "label": "GitHub-Changelog"
+      }
+    },
+    {
+      "id": "google-antigravity-custom-themes",
+      "status": "confirmed",
+      "headline": "Google bringt Theme-Generator für Antigravity",
+      "summary": "Google Antigravity kann in App und CLI jetzt eigene Themes generieren. Mit `/theme` wird aus einem Prompt, einem Moodboard oder einem Screenshot ein Theme, das sich teilen und mit einem Klick anwenden lässt, inklusive Farbpaletten für hell und dunkel, Syntax-Highlighting und animierten Hintergründen für Home und Chat. Laut TestingCatalog können CLI-Nutzer Themes außerdem mit `/theme import` laden und mit `/theme new` anlegen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/antigravity/status/2134374159211741691",
+        "handle": "antigravity",
+        "date": "2026-12-19"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/testingcatalog/status/2134377694645080453",
+          "handle": "testingcatalog",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-safeguards-backlash",
+      "status": "confirmed",
+      "headline": "Anthropics Sperre für Pretraining-Forschung sorgt für Kritik auf X",
+      "summary": "Anthropics Entscheidung, ab dem nächsten Opus-Modell Arbeit an LLM-Pretraining-Forschung zu blockieren, hat auf X lautstarke Kritik unter dem Schlagwort „declaude“ ausgelöst; zu den Kritikern gehört KI-Forscher Yann LeCun, der am 19. Dezember mit „Time to declaude“ 💯 antwortete und dafür mehr als 14.000 Likes bekam. Anthropic-Mitgründer Sam McCandlish bestätigte auf X, dass Anthropics eigene interne Forschungsmodelle diesen Einschränkungen nicht unterliegen. Zugleich erklärte er, dass Anthropic den nächsten großen Pretraining-Lauf um mindestens sechs Wochen verschiebt, eine zweiwöchige Wartezeit testet, bevor neue Frontier-Modelle für Capabilities-Arbeit genutzt werden, und externe Evaluatoren einbindet.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+        "handle": "Sam_McCandlish",
+        "date": "2026-12-19"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/ylecun/status/2134295429923676256",
+          "handle": "ylecun",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://x.com/kimmonismus/status/2134385803141025828",
+          "handle": "kimmonismus",
+          "date": "2026-12-19"
+        }
+      ],
+      "original": {
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "label": "Anthropic-Blog"
+      }
+    },
+    {
+      "id": "google-antigravity-ultra-lite-banked-resets",
+      "status": "rumor",
+      "headline": "Bericht: Antigravity-Code deutet auf Ultra-Lite-Abo und Banked Resets hin",
+      "summary": "StatsWire hat im Code von Google Antigravity Hinweise auf zwei nicht angekündigte Funktionen gefunden: In den Protobuf-Definitionen, die auch im Insiders-Build vom 20. Dezember stecken, führt das Abo-Enum `G1_ULTRA_LITE_TIER` zwischen `G1_PRO_TIER` und `G1_ULTRA_TIER` (neben `FREE_TIER`, `G1_PLUS_TIER` und einem separaten `GE_ESSENTIALS_TIER`), was auf ein mögliches günstigeres Abo „Google One Ultra Lite“ hindeutet. Laut StatsWire sind diese Bezeichner nicht neu, stehen aber weiterhin im aktuellen Insiders-Build; außerdem fand StatsWire Protokollcode für „Banked Resets“, mit denen Nutzer mehrere Quota-Resets ansparen könnten, jeweils mit eigenem Ablaufdatum und an bestimmte Quota-Buckets gebunden, wobei vor dem Einlösen eine Nutzungsschwelle erreicht sein muss und in manchen Fällen ein Plan-Manager zustimmen muss. Offiziell angekündigt hat Google keine der beiden Funktionen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2134501222443098192",
+        "handle": "StatsWire",
+        "date": "2026-12-20"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/StatsWire/status/2134285480183079323",
+          "handle": "StatsWire",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "mistral-vibe-bytes-agents",
+      "status": "rumor",
+      "headline": "Bericht: Mistral arbeitet an proaktiven KI-Agenten namens Bytes",
+      "summary": "Laut TestingCatalog deuten versteckte UI-Elemente in Mistral Vibe auf „Bytes“ hin, proaktive KI-Agenten von Mistral AI. Nutzer könnten demnach eigene Bytes bauen oder fertige Vorlagen verwenden und die Icons der Agenten anpassen; in der versteckten Oberfläche ist außerdem ein „Hire“-Button zu sehen. Offiziell angekündigt hat Mistral AI Bytes bisher nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/testingcatalog/status/2134287166633382379",
+        "handle": "testingcatalog",
+        "date": "2026-12-19"
+      }
+    }
+  ]
+}
