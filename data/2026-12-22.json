@@ -1,0 +1,148 @@
+{
+  "issue": "2026-12-22",
+  "number": 67,
+  "title": "Anthropic veröffentlicht Claude Opus 5.6 und Sonnet 5.6, OpenAI startet Voyager mit GPT-Ada und bringt GPT-6.2 Cyber",
+  "published": "2026-12-22",
+  "intro": "Anthropic hat Claude Opus 5.6 und Sonnet 5.6 zu unveränderten Preisen veröffentlicht und Ergebnisse seines ersten 14-tägigen „Speed Limit“-Piloten mit dem internen Model 8 vorgelegt. OpenAI startet mit Voyager ein Einladungsprogramm für das unveröffentlichte Modell GPT-Ada und stellt mit GPT-6.2 Cyber ein Modell für Exploits und Patches vor; dazu kommen Kimi K3.2 Flash von Moonshot AI, die Antigravity-App für Android und iOS sowie Mistrals Audiofamilie Voxtral 3.1. Laut UI-Strings arbeitet OpenAI außerdem offenbar an einem Treueprogramm für ChatGPT Plus und Pro, angekündigt ist das nicht.",
+  "items": [
+    {
+      "id": "anthropic-claude-opus-sonnet-5-6",
+      "status": "confirmed",
+      "headline": "Anthropic veröffentlicht Claude Opus 5.6 und Sonnet 5.6",
+      "summary": "Anthropic hat am 21. Dezember Claude Opus 5.6 (claude-opus-5-6) und Claude Sonnet 5.6 (claude-sonnet-5-6) veröffentlicht, verfügbar in den Claude-Apps, auf der Claude Platform, bei AWS, Google Cloud und in Microsoft Foundry. Die Preise bleiben wie bei der 5.5-Generation: Opus 5.6 kostet 4 bzw. 20 Dollar pro Million Input- bzw. Output-Tokens, Sonnet 5.6 2 bzw. 10 Dollar; Sonnet 5.6 ist außerdem das neue Standardmodell im Free-Plan auf claude.ai. Anthropic nennt Verbesserungen bei Coding, Analyse, Vision und räumlichem Verständnis, das auch die neue Beta von Claude 3D Builds antreibt. Auf FrontierCode 2.0 Main (Xhigh Effort) kommt Opus 5.6 auf 57,6 Prozent und Sonnet 5.6 auf 52,1 Prozent (GPT-6.3 Astra: 44,1 Prozent), auf Terminal-Bench 4.1 auf 73,0 bzw. 67,9 Prozent (GPT-6.3 Astra: 67,3 Prozent) und im AA Intelligence Index v5.1 auf 65 bzw. 59 Punkte (GPT-6.3 Astra: 61). Thinking ist bei beiden Modellen immer aktiv, für Anfragen zu Biologie, Cybersecurity, Kryptografie und LLM-Pretraining-Forschung gelten strengere Schutzmaßnahmen, bei denen bestimmte Anfragen an ältere Modelle umgeleitet werden; vom 21. Dezember bis 3. Januar gibt es auf berechtigten Bezahlplänen bis zu doppelte Nutzungslimits.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/claudeai/status/2135097185549070631",
+        "handle": "claudeai",
+        "date": "2026-12-21"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/AnthropicAI/status/2135097431272693850",
+          "handle": "AnthropicAI",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+          "handle": "ClaudeDevs",
+          "date": "2026-12-21"
+        }
+      ],
+      "original": {
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "label": "Anthropic Blog (Claude Opus 5.6 & Sonnet 5.6)"
+      }
+    },
+    {
+      "id": "openai-voyager-gpt-ada",
+      "status": "confirmed",
+      "headline": "OpenAI startet Voyager-Programm mit unveröffentlichtem Modell GPT-Ada",
+      "summary": "OpenAI hat am 21. Dezember „OpenAI Voyager“ angekündigt, ein Programm nur auf Einladung, über das ausgewählte Unternehmen und Forschungseinrichtungen Zugriff auf unveröffentlichte Frontier-Fähigkeiten bekommen. Erstes Modell ist GPT-Ada, als frühe Partner nennt OpenAI AMD, Shopify, Higgsfield, Epic Games und Diode Computers; Preise oder einen öffentlichen Release-Termin gibt es nicht. Im Chipdesign-Teil von SemiAnalysis' GDPx-Benchmark erreicht GPT-Ada laut OpenAI 37,1 Punkte (Persistent Mode), Claude Fable 5.2 (Max Reasoning) kommt auf 15,6. In internen Tests hat GPT-Ada aus einer schriftlichen Spezifikation 64-Bit-Out-of-Order-CPU-Kerne auf RISC-V-Basis entworfen, die im Schnitt den 5,0-fachen geschätzten Durchsatz eines Referenzkerns erreichten (GPT-6.3 Astra: 2,1-fach), per GPU-Kernel-Optimierung den Durchsatz von GPT-6.3 Astra in Codex um mehr als 30 Prozent gesteigert und einem einzelnen Engineer ermöglicht, in zwei Tagen eine interne JavaScript-Engine zu bauen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAI/status/2135014448427565210",
+        "handle": "OpenAI",
+        "date": "2026-12-21"
+      },
+      "original": {
+        "url": "https://openai.com/index/voyager/",
+        "label": "OpenAI Blog (OpenAI Voyager)"
+      }
+    },
+    {
+      "id": "anthropic-model-8-speed-limit-pilot",
+      "status": "confirmed",
+      "headline": "Anthropic legt Ergebnisse seines ersten „Speed Limit“-Piloten vor",
+      "summary": "Anthropic hat Ergebnisse seines ersten 14-tägigen „Speed Limit“-Piloten zur rekursiven Selbstverbesserung von KI (RSI) veröffentlicht. Nach Trainingsende des neuen internen Frontier-Modells „Model 8“ am 3. Dezember, das bei ML-Forschung und beim Schreiben von GPU-Kerneln stärker ist als das interne Model 7, durfte Anthropic das Modell 14 Tage lang für Sicherheitsarbeit nutzen, aber nicht für Forschung an stärkeren Modellen. Laut vorläufigen Ergebnissen entfielen 0,3 Prozent der Nutzung von Model 8 direkt auf die pausierten Forschungskategorien, beim vorherigen Frontier-Modell waren es in den ersten 14 Tagen interner Nutzung rund 12 Prozent.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+        "handle": "AnthropicAI",
+        "date": "2026-12-22"
+      },
+      "original": {
+        "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "label": "Anthropic Blog (Piloting a speed limit)"
+      }
+    },
+    {
+      "id": "openai-gpt-6-2-cyber-daybreak",
+      "status": "confirmed",
+      "headline": "OpenAI stellt GPT-6.2 Cyber für Daybreak-Red-Kunden vor",
+      "summary": "OpenAI hat am 21. Dezember GPT-6.2 Cyber vorgestellt, nach eigener Aussage sein stärkstes Modell, um Exploits zu finden, Patches zu schreiben und die eigenen Fixes per Red-Teaming zu prüfen; verfügbar ist es für ausgewählte Daybreak-Red-Kunden, auch über Amazon Bedrock. Alle Daybreak-Red-Kunden bekommen außerdem Zugriff auf GPT-6.3 Astra mit weniger Ablehnungen bei defensiven Cybersecurity-Aufgaben, und die Daybreak-Blue-Alpha für GPT-6 Astra und GPT-6.1 Sol wird ausgeweitet. Auf ExploitBench Plus (Arbitrary Code Execution im Chrome-Renderer) war GPT-6.2 Cyber in 82,7 Prozent der Fälle erfolgreich, Gemini Titanium in 63,5 und Mythos 5.2 in 36,5 Prozent, bei mehr als fünfmal weniger Output-Tokens als Gemini Titanium. OpenAI hebt die Analyse von Binaries und Firmware ohne Quellcode hervor: In internen Tests fand das Modell ausnutzbare Exploit-Chains in Betriebssystemen, Routern, Enterprise-WLAN-Access-Points und Firewalls und patchte Router-Firmware direkt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAI/status/2135114759423078503",
+        "handle": "OpenAI",
+        "date": "2026-12-21"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/gdb/status/2135121554786975876",
+          "handle": "gdb",
+          "date": "2026-12-21"
+        }
+      ],
+      "original": {
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "label": "OpenAI Blog (GPT-6.2 Cyber)"
+      }
+    },
+    {
+      "id": "moonshot-kimi-k3-2-flash",
+      "status": "confirmed",
+      "headline": "Moonshot AI stellt Kimi K3.2 Flash vor",
+      "summary": "Moonshot AI hat am 22. Dezember Kimi K3.2 Flash vorgestellt, sein erstes Flash-Modell, ausgelegt auf Geschwindigkeit und niedrige Kosten bei alltäglichen Workloads. Es hat ein Kontextfenster von 1 Million Tokens und verarbeitet Bilder und Videos nativ; für anspruchsvollere Aufgaben bleibt laut Moonshot K3.1 Pro stärker, K3.2 Flash eignet sich für Workflows mit hohem Volumen, Browser-Automatisierung und als parallel laufende Subagents. Das Modell wird in Kimi Work, Kimi Code, Kimi.ai und der Kimi-App ausgerollt, API-Zugang (0,30 Dollar pro Million Input-Tokens, 1,20 Dollar pro Million Output-Tokens, 0,006 Dollar pro Million gecachter Input-Tokens) und offene Gewichte sollen in den kommenden Wochen folgen; optimiert ist es unter anderem für Huawei Ascend 950DT und T-Head Zhenwu M890.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/Kimi_Moonshot/status/2135195945151471724",
+        "handle": "Kimi_Moonshot",
+        "date": "2026-12-22"
+      },
+      "original": {
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "label": "Moonshot AI Blog (Kimi K3.2 Flash)"
+      }
+    },
+    {
+      "id": "google-antigravity-mobile-app-launch",
+      "status": "confirmed",
+      "headline": "Google bringt Antigravity-App für Android und iOS",
+      "summary": "Varun Mohan (@_mohansolo) hat am 21. Dezember den offiziellen Start der Antigravity-App für Android und iOS angekündigt. Damit sind die Hinweise auf eine Mobile-App bestätigt, die am Vortag im Antigravity-Code aufgetaucht waren. Laut Mohan ist die App dafür gedacht, unterwegs Remote Agents zu verwalten und fernzusteuern.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/_mohansolo/status/2135072489416048738",
+        "handle": "_mohansolo",
+        "date": "2026-12-21"
+      }
+    },
+    {
+      "id": "mistral-voxtral-3-1-audio-family",
+      "status": "confirmed",
+      "headline": "Mistral veröffentlicht Audiomodelle Voxtral 3.1 als Public Preview",
+      "summary": "Mistral AI hat am 21. Dezember die Audiomodellfamilie Voxtral 3.1 als Public Preview auf der Mistral API und in AI Studio gestartet; Enterprise-Teams können sie in Europa, in den USA oder selbst gehostet betreiben. Zur Familie gehören vier Modelle: Voxtral Mini Transcribe 3.1 (0,0035 Dollar pro Minute) und Voxtral Small Transcribe 3.1 (0,004 Dollar pro Minute) für Offline-Transkription und Diarisierung in 54 Sprachen, Voxtral Mini Transcribe Realtime 3.1 (0,008 Dollar pro Minute) für Streaming-Transkription mit unter 500 ms in 46 Sprachen und Dialekten sowie Voxtral Mini TTS 3.1 (13 Dollar pro Million Zeichen) für Text-to-Speech in 39 Sprachen mit 43 vordefinierten Stimmen und Voice Cloning.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/MistralAI/status/2135110060615356871",
+        "handle": "MistralAI",
+        "date": "2026-12-21"
+      },
+      "original": {
+        "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+        "label": "Mistral Docs (Voxtral 3.1)"
+      }
+    },
+    {
+      "id": "openai-plus-pro-loyalty-program-leak",
+      "status": "rumor",
+      "headline": "Bericht: OpenAI plant Treueprogramm für ChatGPT Plus und Pro",
+      "summary": "@testingcatalog hat UI-Strings entdeckt, nach denen OpenAI offenbar an einem Treueprogramm für Abonnenten von ChatGPT Plus und Pro mit Geschenken zu bestimmten Meilensteinen und zusätzlichen Credits arbeitet. Darin heißt es etwa „Your first Plus gift is almost here.“ und „Your Plus plan has a special surprise next week. Each milestone brings an even bigger gift.“ Laut @testingcatalog erscheint das Pop-up, wenn Nutzer ihr Abo kündigen wollen; OpenAI hat das Programm nicht angekündigt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/testingcatalog/status/2134779618150297749",
+        "handle": "testingcatalog",
+        "date": "2026-12-20"
+      }
+    }
+  ]
+}
