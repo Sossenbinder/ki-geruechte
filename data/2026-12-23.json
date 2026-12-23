@@ -1,0 +1,162 @@
+{
+  "issue": "2026-12-23",
+  "number": 68,
+  "title": "Mistral startet Forschungsteam Discovery, Elon Musk kündigt xAI-Modelle mit 1,8 und 3,6 Billionen Parametern an und Bericht über Anthropics KI-Pause",
+  "published": "2026-12-23",
+  "intro": "Mistral AI stellt mit Mistral Discovery ein Forschungsteam für wissenschaftliche Entdeckungen vor, und Elon Musk meldet, dass xAIs Looped-Modell mit 1,8 Billionen Parametern diese Woche fertig trainiert ist. Anthropic zeigt in einem Report, wie KI-Agenten die eigene Forschung verändern, und bringt gespeicherte Logins für Claude; OpenAI rüstet ChatGPT for Financial Services mit GPT-6.3 Astra auf. Laut einem Axios-Bericht bremst Anthropics angekündigte KI-Pause die Entwicklung offenbar nicht, dazu gibt es unbestätigte Hinweise auf Gemini 4 Neon 2, eine Antigravity-Integration in Gemini und neue Grok-Kennungen bei xAI.",
+  "items": [
+    {
+      "id": "mistral-discovery-science-team",
+      "status": "confirmed",
+      "headline": "Mistral startet Forschungsteam Mistral Discovery",
+      "summary": "Mistral AI hat am 22. Dezember Mistral Discovery angekündigt, ein neues Forschungsteam samt Partnerschaft für wissenschaftliche Entdeckungen. Laut Mistral entscheidet derzeit eine Handvoll KI-Firmen, welche Wissenschaftler Zugang zu Frontier-KI bekommen und was sie damit fragen dürfen; Discovery soll Forschern offenen Zugang zu KI-Modellen und Tools verschaffen. Das Team aus Fachwissenschaftlern, KI-Forschern und Engineers arbeitet bereits seit einigen Monaten mit einem Dutzend Wissenschaftlern an Grundlagenphysik und an den wissenschaftlichen Fähigkeiten der aktuellen Mistral-Modelle und soll im kommenden Jahr deutlich wachsen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/MistralAI/status/2135411818650534072",
+        "handle": "MistralAI",
+        "date": "2026-12-22"
+      },
+      "original": {
+        "url": "https://mistral.ai/news/mistral-discovery",
+        "label": "Mistral-Blog"
+      }
+    },
+    {
+      "id": "xai-grok-looped-models-1-8t-3-6t",
+      "status": "confirmed",
+      "headline": "Elon Musk kündigt Looped-Modelle mit 1,8 und 3,6 Billionen Parametern an",
+      "summary": "Elon Musk hat am 22. Dezember auf X geschrieben, dass das Looped-Modell von xAI mit 1,8 Billionen Parametern (1.8T) diese Woche fertig trainiert ist, und nennt es „legit“. Ende der Woche startet das Training eines Looped-Modells mit 3,6 Billionen Parametern (3.6T). Das 3.6T-Modell ist laut Musk zu groß, um es effizient zu betreiben, und soll stattdessen als Teacher und RL-Evaluator für kleinere Modelle dienen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/elonmusk/status/2135246488980639990",
+        "handle": "elonmusk",
+        "date": "2026-12-22"
+      }
+    },
+    {
+      "id": "anthropic-ai-pause-axios-report",
+      "status": "rumor",
+      "headline": "Bericht: Anthropics KI-Pause bremst die Entwicklung offenbar nicht",
+      "summary": "Anthropic hatte im vergangenen Monat angekündigt, das Tempo seiner KI-Entwicklung zu drosseln, unter anderem mit mehr als 100 Mitarbeitern, die in Safety- und Security-Teams wechseln, und einem um mindestens sechs Wochen verschobenen Pre-Training-Lauf für ein kommendes Modell. Ein Dutzend Personen aus dem Umfeld von Anthropic haben Axios nun berichtet, dass die interne Forschung und Entwicklung weiterläuft und das Pre-Training beschleunigen soll, sobald es startet, möglicherweise schon im kommenden Monat; ein Insider nennt die sechswöchige Pause „bedeutungslos“. CEO Dario Amodei hatte die Verschiebung mit besserer Absicherung der Modellgewichte und dem Alignment des Modells begründet, laut den Insidern lässt sich das Alignment eines bestimmten Modells vor dem Pre-Training aber gar nicht verbessern.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/axios/status/2135318497873818003",
+        "handle": "axios",
+        "date": "2026-12-22"
+      },
+      "original": {
+        "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+        "label": "Axios"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/kimmonismus/status/2135320259146248466",
+          "handle": "kimmonismus",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-ai-changing-ai-research",
+      "status": "confirmed",
+      "headline": "Anthropic misst, wie KI-Agenten die eigene Forschung verändern",
+      "summary": "Anthropic hat am 21. Dezember den Report „AI changing AI research“ veröffentlicht, der misst, wie interne KI-Agenten die eigene Forschung und Entwicklung verändern. Ende November hatte rund die Hälfte der Arbeit in 542 Workstreams Automatisierungsstufe 4 (AL4) erreicht, bei der ein Mensch die Richtung vorgibt und überwacht, während die KI den Großteil der Arbeit erledigt; im Februar lag der Anteil unter 1 Prozent, im August bei 26 Prozent, vollständig autonom (AL5) ist kein Bereich. Im Median gibt ein Anthropic-Forscher heute, gemessen an API-Preisen, etwa 100-mal so viel für KI-Agenten aus wie im Januar 2026, und der Code-Output pro Contributor lag im November beim rund 150-Fachen des Durchschnitts von 2021 bis 2024.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AndrewCurran_/status/2135227250224275847",
+        "handle": "AndrewCurran_",
+        "date": "2026-12-22",
+        "via": true
+      },
+      "original": {
+        "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+        "label": "Anthropic Research"
+      }
+    },
+    {
+      "id": "claude-saved-logins-beta",
+      "status": "confirmed",
+      "headline": "Anthropic bringt gespeicherte Logins für Claude",
+      "summary": "Anthropic hat am 22. Dezember angekündigt, dass Nutzer Logins für Websites speichern können, die sie mit Claude verwenden. Muss sich Claude für eine Aufgabe anmelden, loggt es sich ein und arbeitet weiter; standardmäßig bestätigt der Nutzer jede Anmeldung. Die Funktion wird als Beta für Pro-, Max- und Ultra-Pläne in den USA ausgerollt und läuft auf Mac und iOS, sowohl in Claude als auch in Claude Duet.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/claudeai/status/2135407515081064800",
+        "handle": "claudeai",
+        "date": "2026-12-22"
+      }
+    },
+    {
+      "id": "openai-chatgpt-financial-services-astra",
+      "status": "confirmed",
+      "headline": "OpenAI erweitert ChatGPT for Financial Services mit GPT-6.3 Astra",
+      "summary": "OpenAI hat am 22. Dezember ein Upgrade für ChatGPT for Financial Services ausgerollt, das auf dem verbesserten Finanz-Reasoning und dem Suchtraining von GPT-6.3 Astra basiert. Neu sind Company Screeners und eine präzisere Finanzsuche, mit denen Investoren Unternehmen finden und bewerten können. Außerdem integriert OpenAI Konsensschätzungen von LSEG und Daten zu nicht börsennotierten Unternehmen von Grata Intelligence.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAI/status/2135466129850249397",
+        "handle": "OpenAI",
+        "date": "2026-12-22"
+      },
+      "original": {
+        "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+        "label": "OpenAI-Blog"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/gdb/status/2135517108444488034",
+          "handle": "gdb",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-4-neon-2-references",
+      "status": "rumor",
+      "headline": "Bericht: StatsWire findet Hinweise auf Gemini 4 Neon 2",
+      "summary": "Laut StatsWire hat der Model-Tracker des Accounts am 18. Dezember die Kennung gemini-4-neon-2-qcd in Google Cloud entdeckt; in mehr als 9.000 historischen Quota-Snapshots gibt es demnach keine vergleichbaren Kennungen für Carbon 2, Argon 2 oder Hydrogen 2. Bereits am 22. Dezember hatte StatsWire in Google-Metadaten Verweise auf vier nicht angekündigte Varianten gemeldet: Gemini 4 Neon 2, Gemini 4 Hydrogen Fast, Gemini Embedding 2 Flash und Gemini Flash Tool Retrieval. Google hat keine davon angekündigt, ob es sich um aufgefrischte Checkpoints, spezialisierte Varianten oder neue Modelle handelt, ist offen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2135576298965872901",
+        "handle": "StatsWire",
+        "date": "2026-12-23"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/StatsWire/status/2135234319870480827",
+          "handle": "StatsWire",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "google-antigravity-gemini-integration-import",
+      "status": "rumor",
+      "headline": "Bericht: Google arbeitet an Antigravity-Integration für Gemini",
+      "summary": "StatsWire hat am 22. Dezember Code gefunden, der auf eine Integration von Antigravity-Agenten direkt in Gemini auf dem Desktop hindeutet, inklusive Wechsel zwischen Gemini und Antigravity, Agenten im Hintergrund, eigenem Onboarding und Agenten mit Browserzugriff. Ebenfalls am 22. Dezember meldete TestingCatalog ein neues Import-Tool in der aktuellen Antigravity-App, das Claude Code, OpenAI Codex und Cursor auf dem Rechner erkennt und nach Prüfung durch den Nutzer Rules, Skills, MCP-Server und die letzten lokalen Chats übernimmt. Google hat keine der beiden Funktionen offiziell angekündigt, öffentlich verfügbar sind sie auch nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2135323586151809200",
+        "handle": "StatsWire",
+        "date": "2026-12-22"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/testingcatalog/status/2135353475315683611",
+          "handle": "testingcatalog",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "xai-grok-4-8-regulatory-disclosures",
+      "status": "rumor",
+      "headline": "Bericht: xAI aktualisiert regulatorische Angaben vor Grok 4.8",
+      "summary": "StatsWire meldete am 22. Dezember, dass xAI vor dem erwarteten Release von Grok 4.8 seine regulatorischen Angaben aktualisiert hat. Der bisherige Eintrag „Grok 1.6T“ wurde demnach durch „Grok 121626“ ersetzt, dazu kam eine zweite Kennung „Grok 121126“; als Trainingsdaten-Cutoff ist November 2026 angegeben. xAI hat weder bestätigt, ob eine der Kennungen zu Grok 4.8 gehört, noch einen Release-Termin genannt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2135275033714934080",
+        "handle": "StatsWire",
+        "date": "2026-12-22"
+      }
+    }
+  ]
+}
