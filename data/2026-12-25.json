@@ -1,0 +1,174 @@
+{
+  "issue": "2026-12-25",
+  "number": 70,
+  "title": "xAI setzt bei Grok 4.8 auf 1,8-Billionen-Modell, OpenAI zeigt interne Modelle, Tencent veröffentlicht Hy4.1 Flash",
+  "published": "2026-12-25",
+  "intro": "xAI will kurz nach Weihnachten eine Beta von Grok 4.8 auf Basis eines Looped-Modells mit 1,8 Billionen Parametern veröffentlichen, OpenAI nimmt sieben interne Modelle in seinen Fähigkeitsindex ECI auf, und Tencent bringt Hy4.1 Flash als Open-Weight-Modell. Außerdem verbessert Mistral das Harness für seinen Coding-Agent Vibe, Google Deepmind legt einen Report zu Gemini 4 in der Medizin vor, und Google setzt die Gemini-Limits in Antigravity über die Feiertage zurück. Unbestätigt sind Berichte über einen verschobenen Start von Gemini 4 Neon 2 sowie über YouTube-Support und KI-Bots für Antigravity.",
+  "items": [
+    {
+      "id": "xai-grok-4-8-1-8t-looped-beta",
+      "status": "confirmed",
+      "headline": "xAI setzt bei Grok 4.8 auf 1,8-Billionen-Looped-Modell",
+      "summary": "Elon Musk hat auf X angekündigt, dass xAI für Grok 4.8 das Looped-Modell mit 1,8 Billionen Parametern nutzt, weil es nach seinen Worten deutlich besser abschneidet als das Modell ohne Loop mit 1,7 Billionen Parametern. Das 1,8-Billionen-Modell steckt laut Musk gerade im Reinforcement Learning und legt dort weiter zu; kurz nach Weihnachten will xAI mindestens eine Beta veröffentlichen. Außerdem hat das Training des größeren Looped-Modells mit 3,6 Billionen Parametern begonnen, mit deutlich mehr einzigartigen Trainingsdaten und noch rund 20 Tagen bis zum Abschluss.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/elonmusk/status/2136222634945790377",
+        "handle": "elonmusk",
+        "date": "2026-12-24"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/testingcatalog/status/2136246493447069948",
+          "handle": "testingcatalog",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2136230312489451658",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "openai-research-acceleration-internal-models",
+      "status": "confirmed",
+      "headline": "OpenAI nimmt sieben interne Modelle in Fähigkeitsindex ECI auf",
+      "summary": "OpenAI hat seinen November-Report \"Research acceleration: The jagged frontier\" mit einem Zwischenstand vom 23. Dezember aktualisiert, den OpenAI-Forscher @kliu128 auf X geteilt hat. Der ECI, OpenAIs zusammenfassendes Maß für Modellfähigkeiten, enthält jetzt neben den neuesten öffentlichen Modellen auch sieben bisher unveröffentlichte interne Modelle; danach stiegen OpenAIs Werte 2025 um etwa 9 Punkte und 2026 um weitere 22 Punkte, was auf schnellere Fortschritte im Jahr 2026 hindeutet. Ende November lag die Zahl der protokollierten Experimente pro aktivem Forscher im Schnitt beim 2,83-Fachen des Werts von 2025, und die geschätzte Erfolgsquote autonomer Agents stieg zwischen März und Oktober 2026 bei Forschungsaufgaben mit zwei bis vier Stunden menschlichem Aufwand von 23 auf 46 Prozent, bei Aufgaben mit vier bis acht Stunden von 13 auf 35 Prozent.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/kliu128/status/2135938893279383898",
+        "handle": "kliu128",
+        "date": "2026-12-24"
+      },
+      "original": {
+        "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+        "label": "OpenAI Blog"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/AndrewCurran_/status/2135955155313172748",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/kimmonismus/status/2136012037058654655",
+          "handle": "kimmonismus",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "google-antigravity-holiday-quota-reset-live",
+      "status": "confirmed",
+      "headline": "Google setzt Gemini-Limits in Antigravity über die Feiertage zurück",
+      "summary": "Mohan (@_mohansolo) von Google hat den Feiertags-Reset der Gemini-Nutzungslimits in Antigravity offiziell bestätigt und ausgerollt. Am Vortag war der Reset nur aus Funden im Code bekannt und galt als Gerücht. Google hat das Reset-System so angepasst, dass der reguläre wöchentliche Rhythmus erhalten bleibt: Wäre das Kontingent ohnehin in ein paar Tagen zurückgesetzt worden, passiert das weiterhin zum gewohnten Termin.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/_mohansolo/status/2136233307503525904",
+        "handle": "_mohansolo",
+        "date": "2026-12-24"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/StatsWire/status/2136296542567075975",
+          "handle": "StatsWire",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "tencent-hy4-1-flash-open-weight",
+      "status": "confirmed",
+      "headline": "Tencent veröffentlicht Hy4.1 Flash als Open-Weight-Modell",
+      "summary": "Tencent hat Hy4.1 Flash als Open-Weight-Modell auf Hugging Face veröffentlicht (tencent/Hy4.1-flash); vLLM und SGLang unterstützen es vom ersten Tag an. Das Mixture-of-Experts-Modell hat insgesamt 220 Milliarden Parameter, davon 64 Milliarden Engram-Parameter, aktiviert 12 Milliarden pro Token, verarbeitet Text und Bilder, gibt Text aus und unterstützt ein Kontextfenster von bis zu 1 Million Tokens. Verbesserungen nennt Tencent bei Office-Aufgaben wie dem Bearbeiten von Folien, Dokumenten und Tabellen, bei der Frontend-Generierung aus einem einzelnen Prompt, vor allem SVGs, 2D-Animationen und Code2Img, sowie bei Computer Use: Auf OSWorld 2.1 erreicht das Modell eine Erfolgsquote von 74,9 Prozent, 6,8 Prozentpunkte mehr als Hy4 flash.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/TencentHunyuan/status/2135963306020180200",
+        "handle": "TencentHunyuan",
+        "date": "2026-12-24"
+      },
+      "original": {
+        "url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "label": "Hugging Face (tencent/Hy4.1-flash)"
+      }
+    },
+    {
+      "id": "mistral-vibe-harness-update",
+      "status": "confirmed",
+      "headline": "Mistral bringt verbessertes Harness für Coding-Agent Vibe",
+      "summary": "Eine Woche nach Mistral 5 hat Mistral ein verbessertes Harness für seinen Coding-Agent Vibe veröffentlicht. Nach Angaben von Mistral steigt damit der Wert im Artificial Analysis Coding Agent Index bei Nano von 31 auf 42 und bei Flash von 43 auf 47.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/MistralAI/status/2136113685974421903",
+        "handle": "MistralAI",
+        "date": "2026-12-24"
+      }
+    },
+    {
+      "id": "google-deepmind-gemini-4-medicine-report",
+      "status": "confirmed",
+      "headline": "Google Deepmind veröffentlicht Medizin-Report zu Gemini 4",
+      "summary": "Forscher von Google Deepmind haben den Report \"Capabilities of Gemini 4 in Medicine\" (arXiv:2612.38225) veröffentlicht und darin vier Gemini-4-Modelle (Neon, Carbon, Helium und Hydrogen) mit Claude Opus 5.5 und GPT-6 Astra verglichen: in 12 klinischen Benchmark-Suites mit 11.359 Aufgaben sowie in sechs Partnerstudien zu Genomik, Wet-Lab-Onkologie und klinischer Versorgung. Ohne eigenes Fine-Tuning lag Gemini 4 bei maximalem Effort in 10 von 12 Benchmarks vorn; Neon erreichte den besten Gesamtschnitt bei 2,6-mal niedrigeren geschätzten API-Kosten als Opus 5.5, Helium kam bei 6,1-mal niedrigeren Kosten auf dieselbe Genauigkeit wie Opus 5.5. Hauptautor Samuel Schmidgall stellt klar, dass der Report Forschungsmodelle bewertet, nicht die Gemini-Produkte für Endkunden abbildet und keinen Beleg dafür liefert, dass die Modelle für die direkte Patientenversorgung bereit sind; nachträgliche Audits fanden zudem Fehler wie falsch zitierte Read Counts und klinische Auslassungen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/SRSchmidgall/status/2136167335815975090",
+        "handle": "SRSchmidgall",
+        "date": "2026-12-24"
+      },
+      "original": {
+        "url": "https://arxiv.org/abs/2612.38225",
+        "label": "arXiv (2612.38225)"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/kimmonismus/status/2136210189905023273",
+          "handle": "kimmonismus",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-4-neon-2-delay-rumor",
+      "status": "rumor",
+      "headline": "Bericht: Google verschiebt Start von Gemini 4 Neon 2",
+      "summary": "Laut X-Nutzer @to_zix tauchte gemini-4-neon-2-qcd am 18. Dezember in den Quotas von Google Cloud (GCP) auf; der Start war demnach für vergangene Woche geplant, wurde aber ohne neuen Termin verschoben. @to_zix vermutet, dass die Verzögerung mit einem neuen \"persistent mode\" zusammenhängen könnte, an dem Google arbeitet. Der Tracker @StatsWire hat die Angaben weiterverbreitet und ergänzt, dass Neon 2 sechs Tage nach dem ersten Fund weiterhin neben dem bestehenden Neon-Modell mit eigenen Quota-Einträgen gelistet ist, beide mit QCD-Suffix; Google hat weder Gemini 4 Neon 2 noch einen Zeitplan bestätigt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/to_zix/status/2136066143219564769",
+        "handle": "to_zix",
+        "date": "2026-12-24"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/StatsWire/status/2136068302703100369",
+          "handle": "StatsWire",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/StatsWire/status/2136158445594169836",
+          "handle": "StatsWire",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "google-antigravity-bots-youtube-support",
+      "status": "rumor",
+      "headline": "Bericht: Google bereitet YouTube-Support und KI-Bots für Antigravity vor",
+      "summary": "Der Tracker @StatsWire berichtet von zwei nicht angekündigten Funktionen, die Google angeblich für Antigravity vorbereitet. Mit nativem YouTube-Support ließen sich normale Videos, Shorts und Live-Links, öffentlich oder nicht gelistet, direkt an Gemini übergeben, bestimmte Abschnitte analysieren, Frames mit bis zu 5 FPS samplen und die Medienauflösung anpassen. Dazu kämen persönliche KI-Bots mit privaten Unterhaltungen und geteilte Team-Bots, die direkt mit Antigravity-Agents arbeiten und gemeinsame Diskussions-Threads, Fortschrittsabfragen, Freigaben, Reviews und Aktionsanfragen unterstützen; offiziell angekündigt hat Google keine der beiden Funktionen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2136110449867288664",
+        "handle": "StatsWire",
+        "date": "2026-12-24"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/StatsWire/status/2136118262416982147",
+          "handle": "StatsWire",
+          "date": "2026-12-24"
+        }
+      ]
+    }
+  ]
+}
