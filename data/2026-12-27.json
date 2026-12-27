@@ -1,0 +1,130 @@
+{
+  "issue": "2026-12-27",
+  "number": 72,
+  "title": "Google verdoppelt API-Preise für Gemini Flash, Antigravity deployt auf Cloud Run, Ant Group veröffentlicht Ling-3.3-flash",
+  "published": "2026-12-27",
+  "intro": "Google verdoppelt zum 1. Januar 2027 die API-Preise für Gemini 3.8 Flash und 3.6 Flash, und Antigravity deployt Web-Apps jetzt direkt auf Google Cloud Run. Elon Musk nennt Details zum Training eines Looped-Modells mit 3,6 Billionen Parametern auf 220.000 Nvidia GB300, und das inclusionAI-Team von Ant Group veröffentlicht Ling-3.3-flash als Open Source. Unbestätigt sind Berichte über versteckte Varianten von Gemini 4 Carbon Ultra, die Modell-ID gemini-4-hydrogen-fast-qcd in Quota-Einträgen von Google Cloud und eine Statistikfunktion für Antigravity.",
+  "items": [
+    {
+      "id": "google-gemini-flash-api-price-doubling",
+      "status": "confirmed",
+      "headline": "Google verdoppelt API-Preise für Gemini 3.8 Flash und 3.6 Flash",
+      "summary": "Google verdoppelt laut der offiziellen Preisseite der Gemini API zum 1. Januar 2027 die Standardpreise für Gemini 3.8 Flash und Gemini 3.6 Flash im kostenpflichtigen Tier, bis 31. Dezember 2026 gelten noch die alten Preise. Input steigt von 0,75 auf 1,50 Dollar pro Million Tokens, Output inklusive Thinking-Tokens von 3,75 auf 7,50 Dollar, Context Caching von 0,075 auf 0,15 Dollar und der Caching-Speicher von 0,50 auf 1,00 Dollar pro Million Tokens und Stunde. Damit kosten beide Modelle pro Token genauso viel wie Gemini Helium. Auch Gemini 3.8 Flash TTS und Gemini 3.8 Flash-Lite TTS werden doppelt so teuer: Text-Input steigt von 0,50 auf 1,00 Dollar pro Million Tokens, Audio-Output von 9,00 auf 18,00 Dollar (Flash TTS) bzw. von 6,00 auf 12,00 Dollar (Flash-Lite TTS). Das kostenlose API-Tier und die Abos der Gemini-App sind nicht betroffen; einen Grund für die Erhöhung nennt Google nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/wzwdddd/status/2136930551407755652",
+        "handle": "wzwdddd",
+        "date": "2026-12-26",
+        "via": true
+      },
+      "original": {
+        "url": "https://ai.google.dev/gemini-api/docs/pricing",
+        "label": "Google Gemini API Pricing"
+      }
+    },
+    {
+      "id": "google-antigravity-cloud-run-deploy",
+      "status": "confirmed",
+      "headline": "Google Antigravity deployt Apps jetzt direkt auf Cloud Run",
+      "summary": "Mit Google Antigravity lassen sich Full-Stack-Web-Apps jetzt direkt auf eine Live-URL unter .cloud.run deployen, das hat das Antigravity-Team am 26. Dezember auf X angekündigt. Hosting auf Google Cloud, Firestore und Authentifizierung richtet Antigravity dabei automatisch ein. Varun Mohan ergänzte am selben Tag, dass alle Nutzer Apps jetzt auch direkt aus Remote-Agents deployen können, die auf Google Cloud laufen. Ein Blogpost vom 24. Dezember zeigt den Ablauf an einer browserbasierten Kaminfeuer-App für die Feiertage, die ohne manuelles Setup in der Cloud Console live ging.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/antigravity/status/2136872647807922298",
+        "handle": "antigravity",
+        "date": "2026-12-26"
+      },
+      "original": {
+        "url": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/",
+        "label": "Google Antigravity Blog"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/_mohansolo/status/2136898716070227969",
+          "handle": "_mohansolo",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://x.com/testingcatalog/status/2136945614802071742",
+          "handle": "testingcatalog",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "xai-spacex-3-6t-looped-220k-gb300",
+      "status": "confirmed",
+      "headline": "Elon Musk: SpaceX trainiert 3,6-Billionen-Parameter-Modell in 20 Tagen",
+      "summary": "Elon Musk hat am 25. Dezember auf X seine früheren Aussagen zu xAIs Looped-Modell mit 3,6 Billionen Parametern präzisiert: SpaceX braucht demnach inzwischen nur noch etwa 20 Tage, um ein solches Looped-Modell (k=2) mit einem Token-Horizont von rund 130 Billionen auf 220.000 Nvidia-GB300-GPUs zu trainieren. Das Tempo führt Musk auf einen hauseigenen \"first principles C/C++ stack\" zurück. Der alte JAX-Stack skalierte laut Musk nicht über rund 45.000 GPUs hinaus, hatte weitere Probleme und hätte für denselben Lauf mehr als sechs Monate gebraucht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/elonmusk/status/2136508265571721228",
+        "handle": "elonmusk",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "inclusionai-ling-3-3-flash-open-source",
+      "status": "confirmed",
+      "headline": "Ant Group veröffentlicht Ling-3.3-flash als Open Source",
+      "summary": "Das inclusionAI-Team von Ant Group hat am 25. Dezember Ling-3.3-flash auf Hugging Face veröffentlicht. Das nativ multimodale Mixture-of-Experts-Modell nimmt Text, Bilder und Videos als Input, hat insgesamt 560 Milliarden Parameter, davon 25 Milliarden aktiv pro Token, und ein Kontextfenster von 1 Million Tokens. Im Artificial Analysis Intelligence Index v5.1.1 kommt es auf 41 Punkte, 11 mehr als das gleich große Ling-3.2-flash mit 30. Laut den selbst gemeldeten Benchmarks auf der Model Card steigt Terminal-Bench-Science 0.1 von 19,1 auf 39,0 Prozent, HLE Diamond von 18,5 auf 37,1 und AutomationBench-AA von 64,4 auf 78,7; bei AA-Omniscience sinkt die Halluzinationsrate um 40 Prozent (von 34,7 auf 20,8 Prozent), die Genauigkeit steigt von 31,8 auf 34,0 Prozent. Eine API hat inclusionAI für bald angekündigt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AntLingAGI/status/2136548667024883920",
+        "handle": "AntLingAGI",
+        "date": "2026-12-25"
+      },
+      "original": {
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+        "label": "inclusionAI/Ling-3.3-flash (Hugging Face)"
+      }
+    },
+    {
+      "id": "google-gemini-4-carbon-ultra-variants-telemetry",
+      "status": "rumor",
+      "headline": "Bericht: Google testet versteckte Varianten von Gemini 4 Carbon Ultra",
+      "summary": "Der Tracker @StatsWire berichtet, dass Google offenbar zwei unangekündigte Varianten von Gemini 4 Carbon Ultra testet, die auf zwei unabhängigen Community-Telemetrie-Plattformen aufgefallen sind: Gemini 4 Carbon Ultra-A (erstmals am 25. Dezember gesichtet) und Gemini 4 Carbon Ultra-B (erstmals am 24. Dezember). Zusammen kommen beide demnach allein auf einer Plattform auf fast 13 Milliarden erfasste Tokens von 61 verschiedenen Nutzern. @chetaslua meldete am 26. Dezember außerdem, dass Gemini 4 Neon auf ein neues Neon-Modell und Carbon auf carbon-ultra-b geroutet wird; @Scandal099 fasst Tracker-Logs zusammen, die versteckte Carbon-Routen (gemini-4-carbon-b und gemini-4-carbon-ultra-b) sowie verdeckten A/B-Traffic auf der nicht abgerechneten Antigravity-Route gemini-4-neon-s zeigen (421,5 Millionen Tokens am 24. Dezember, 1,26 Milliarden am 25. Dezember). Die viralen \"67/69\"-Benchmark-Tabellen zu Neon 2 auf X sind laut @Scandal099 hochgerechnete Fan-Zahlen ohne Primärquelle. Google hat keine der Varianten oder Routing-Tests bestätigt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2137022366446399612",
+        "handle": "StatsWire",
+        "date": "2026-12-27"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/chetaslua/status/2136867464315343358",
+          "handle": "chetaslua",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://x.com/Scandal099/status/2136922617693024288",
+          "handle": "Scandal099",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-4-hydrogen-fast-qcd-quota",
+      "status": "rumor",
+      "headline": "Bericht: Google arbeitet möglicherweise an Gemini 4 Hydrogen Fast",
+      "summary": "Der Tracker @StatsWire hat am 26. Dezember gemeldet, dass in Quota-Einträgen von Google Cloud die Modell-ID gemini-4-hydrogen-fast-qcd aufgetaucht ist. Das deutet darauf hin, dass Google an einer Variante namens \"Gemini 4 Hydrogen Fast\" arbeiten könnte. Laut StatsWire erschien die ID erstmals am 15. Dezember, drei Tage vor dem Start von Gemini Helium. Eine offizielle Bestätigung, einen Starttermin oder einen aktiven Endpoint gibt es von Google nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2136871920381677776",
+        "handle": "StatsWire",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "google-antigravity-account-activity-stats",
+      "status": "rumor",
+      "headline": "Bericht: Google bereitet teilbare Nutzungsstatistiken für Antigravity vor",
+      "summary": "@testingcatalog hat am 26. Dezember eine frühe Vorschau auf eine kommende Statistikfunktion namens \"Account Activity\" in Google Antigravity gezeigt. Nutzer sehen dort demnach, wie sich ihre Nutzung auf Modelle, Oberflächen und Workflows verteilt, wahlweise für 30 Tage, 90 Tage oder ein Jahr, und können ihre Statistiken anpassen und als Bild teilen. Offiziell angekündigt hat Google die Funktion nicht, einen Termin für den Rollout gibt es ebenfalls nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/testingcatalog/status/2136971448921231485",
+        "handle": "testingcatalog",
+        "date": "2026-12-26"
+      }
+    }
+  ]
+}
