@@ -1,0 +1,143 @@
+{
+  "issue": "2026-12-28",
+  "number": 73,
+  "title": "Anthropic stoppt Umber-Finch-Test in Claude Desktop, Google schränkt Kryptoanalyse mit Gemini ein, AI Studio bekommt Deployment aus Coding-Agents",
+  "published": "2026-12-28",
+  "intro": "Anthropic hat in der Windows-App von Claude Desktop einen Test mit dem Modul \"Umber Finch\" abgeschaltet, das den PC untersucht und Account-Farmen aufspüren sollte. Google DeepMind rollt für Gemini 4 Carbon und Neon Schutzmechanismen gegen Kryptoanalyse aus, und Logan Kilpatrick kündigt kostenloses Deployment nach Google AI Studio aus externen Coding-Agents an. Unbestätigt sind 56,8 Punkte für Grok 4.8 aus einem internen Chart, den Elon Musk gepostet hat, Berichte über frühen Zugang des T3-Code-Teams zu GPT-6.3 Sol und Telemetriedaten zu Gemini 4 Neon-S.",
+  "items": [
+    {
+      "id": "anthropic-claude-desktop-umber-finch-test",
+      "status": "confirmed",
+      "headline": "Anthropic stoppt Umber-Finch-Test in Claude Desktop",
+      "summary": "Entwickler haben in der Windows-App von Claude Desktop ein verschlüsseltes Modul namens \"Umber Finch\" gefunden, das den PC untersucht: Den Schlüssel dafür schicken Anthropics Server nach dem Login, eine Einstellung zum Abschalten gibt es nicht. Im Offline-Test der Forscher führte es 153 Systemchecks aus und erstellte einen Bericht mit 136 Feldern, unter anderem zu Machine-ID, TPM, BitLocker, Secure Boot, VMs, Proxys, Injection-Tools und Benutzernamen sowie zur Zahl der Tastenanschläge und Mausklicks in 5 Sekunden; die Tasten selbst liest es nicht mit. Die Forscher weisen darauf hin, dass dieser Offline-Bericht nicht unbedingt dem entspricht, was Claude tatsächlich verschickt hat. Addy Osmani, der laut seiner X-Bio bei Anthropic an Claude Code arbeitet, schreibt, es sei ein Test bei einigen Claude-Desktop-Accounts gewesen, mit dem Anthropic Account-Farmen und den Weiterverkauf von Claude-Zugängen erkennen wollte; Chats seien nicht gelesen worden, der Test sei inzwischen abgeschaltet.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/addyosmani/status/2137276318526148657",
+        "handle": "addyosmani",
+        "date": "2026-12-27"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/sysxplore/status/2137293396867981471",
+          "handle": "sysxplore",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://x.com/LuminaBench/status/2137338478006243753",
+          "handle": "LuminaBench",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-cryptanalysis-safeguards",
+      "status": "confirmed",
+      "headline": "Google DeepMind schränkt Kryptoanalyse mit Gemini ein",
+      "summary": "Google stellt in seiner Generative AI Prohibited Use Policy klarer heraus, dass die eigenen Modelle nicht dazu genutzt werden dürfen, die Sicherheit weit verbreiteter Kryptografie zu schwächen. Laut einem Blogpost von Google DeepMind vom 27. Dezember rollt Google für die aktuellen Gemini-Modelle, derzeit Carbon und Neon, Schutzmechanismen aus: Gemini soll weder gängige kryptografische Verfahren brechen noch die zugrunde liegenden Härteannahmen schwächen oder den Abstand zwischen Komplexitätsklassen so verringern, dass es Kryptografie betrifft. Als Hintergrund nennt Google eine Empfehlung von NSA, CISA und dem Office of the National Cyber Director vom 2. Dezember, schneller auf Post-Quanten-Verschlüsselung umzusteigen; Google hat zusammen mit sieben anderen KI-Labs und Internetfirmen zugesagt, diesen Umstieg zu unterstützen. Betroffen sein sollen nur wenige, sehr spezifische Anfragen, defensive Sicherheitsarbeit wie das Portieren von Code auf Post-Quanten-Kryptografie, Bildung und andere wissenschaftliche Arbeit bleiben möglich; auf X berichten Nutzer bereits von abgelehnten Anfragen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/testingcatalog/status/2137206228300300321",
+        "handle": "testingcatalog",
+        "date": "2026-12-27",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/AndrewCurran_/status/2137250742826348677",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-27"
+        }
+      ],
+      "original": {
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "label": "Google-DeepMind-Blog"
+      }
+    },
+    {
+      "id": "google-ai-studio-deploy-from-coding-agents",
+      "status": "confirmed",
+      "headline": "Google kündigt kostenloses Deployment aus Coding-Agents in AI Studio an",
+      "summary": "Logan Kilpatrick von Google hat am 27. Dezember auf X angekündigt, dass man bald aus dem Coding-Agent seiner Wahl nach Google AI Studio deployen kann, etwa aus Antigravity, Codex, Claude Code oder Open Code, und zwar komplett kostenlos. Die Funktion ist derzeit im Early-Access-Test, einen Termin nannte Kilpatrick nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+        "handle": "OfficialLoganK",
+        "date": "2026-12-27"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/testingcatalog/status/2137240276922155176",
+          "handle": "testingcatalog",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "xai-grok-4-8-aa-index-chart",
+      "status": "rumor",
+      "headline": "Musk postet Chart mit 56,8 Punkten für Grok 4.8",
+      "summary": "Elon Musk hat am 27. Dezember als Antwort auf Tim Sweeney einen Chart gepostet und dazu geschrieben, das seien die letzten AA-Benchmarks, seitdem habe man aber vieles verbessert. Nach der Auswertung von @_Chain_Duck_ (die Grafik haben wir nicht selbst geprüft) kommt Grok 4.8 darin im Artificial Analysis Intelligence Index v5.1.1 auf 56,8 Punkte und Platz 6, Grok 4.7 lag bei 34,4 Punkten auf Platz 26; Grok 4.8 läge damit knapp vor Claude Opus 5.5 (55,1), aber hinter Opus 5.6, Fable 5.2, GPT-6.3 Astra, Gemini 4 Neon und Sonnet 5.6. Es handelt sich um einen internen Chart, den Musk gepostet hat, nicht um eine Veröffentlichung von Artificial Analysis. In einer weiteren Antwort schrieb Musk, Grok 4.8 schlage Neon in mehreren Benchmarks, um mit Neon 2 gleichzuziehen, brauche man aber wahrscheinlich das 3,6T-Modell, sofern die Zahlen zu Neon 2 stimmen; veröffentlicht ist Grok 4.8 noch nicht, Musk hatte für kurz nach Weihnachten zumindest eine Beta versprochen, ohne Datum.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/elonmusk/status/2137052839180681674",
+        "handle": "elonmusk",
+        "date": "2026-12-27"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/elonmusk/status/2137043760143814680",
+          "handle": "elonmusk",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://x.com/_Chain_Duck_/status/2137290385894309938",
+          "handle": "_Chain_Duck_",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2137366169611092290",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt-6-3-sol-haylo-alpha",
+      "status": "rumor",
+      "headline": "Bericht: T3-Code-Team testet GPT-6.3 Sol als haylo-alpha",
+      "summary": "@Mr_Salio behauptet auf X, das T3-Code-Team von Theo teste GPT-6.3 Sol: OpenAI habe frühen Zugang zum kommenden Modell mit dem Codenamen haylo-alpha gegeben. @kimmonismus vermutet, dass GPT-6.3 Sol kurz vor dem Release steht und das letzte große Release vor Jahresende werden könnte. Bestätigt haben das weder OpenAI noch Theo, die Meldung stützt sich auf eine einzige Quelle aus zweiter Hand.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/Mr_Salio/status/2137136497614549006",
+        "handle": "Mr_Salio",
+        "date": "2026-12-27"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/kimmonismus/status/2137209947532480683",
+          "handle": "kimmonismus",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-4-neon-s-telemetry",
+      "status": "rumor",
+      "headline": "Stats Wire misst hohe Nutzung von Gemini 4 Neon-S",
+      "summary": "Das experimentelle Modell Gemini 4 Neon-S kam laut Stats Wire am 26. Dezember auf 10,614 Milliarden Tokens von nur 10 gemeldeten Nutzern, am 27. Dezember bis 15:14 Uhr UTC auf 4,712 Milliarden Tokens. Das sind für den 26. Dezember fast 18 Prozent des gemeldeten täglichen Token-Volumens des normalen Neon und 26,2-mal so viele Tokens wie bei \"Neon Control\" am selben Tag. Die Zahlen stammen aus Nutzungstelemetrie von Drittanbietern und zeigen nicht den gesamten Traffic bei Google. @imrsinghh berichtete am 26. Dezember, dass Neon-S in Antigravity weiter aktiv ist und manche Nutzer automatisch Antworten von Neon und Neon-S bekommen, ohne das Modell manuell zu wechseln; angekündigt hat Google Neon-S nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2137367933047447625",
+        "handle": "StatsWire",
+        "date": "2026-12-28"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/imrsinghh/status/2136813284536070424",
+          "handle": "imrsinghh",
+          "date": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}
