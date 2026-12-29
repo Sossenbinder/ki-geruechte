@@ -1,0 +1,107 @@
+{
+  "issue": "2026-12-29",
+  "number": 74,
+  "title": "Grok 4.8 vorerst nur in geschlossener Beta, Codex Cloud baut iPhone-Apps, Moonshot bringt Kimi K3.2 Flash",
+  "published": "2026-12-29",
+  "intro": "Elon Musk schreibt, dass Grok 4.8 vorerst nur bei SpaceX, Tesla und vertrauenswürdigen Partnern als Beta läuft; ein öffentliches Release oder einen Termin gibt es nicht. OpenAI bringt iOS-App-Entwicklung in Codex Cloud, Moonshot AI schaltet Kimi K3.2 Flash in der Kimi-API frei, und Google setzt das Gemini-Kontingent in Antigravity erneut zurück. Unbestätigt ist ein Bericht von The Information, nach dem einige Forscher wegen der Einschränkungen von Claude Opus 5.6 zu anderen Anbietern wechseln.",
+  "items": [
+    {
+      "id": "xai-grok-4-8-internal-beta-only",
+      "status": "confirmed",
+      "headline": "Musk: Grok 4.8 vorerst nur in geschlossener Beta",
+      "summary": "Elon Musk hat am 29. Dezember auf X geschrieben, Grok 4.8 werde derzeit nur bei SpaceX, Tesla und vertrauenswürdigen Partnern als Beta getestet. Ein öffentliches Release oder einen Termin gibt es damit nicht, obwohl viele Accounts am Wochenende mit einem Release am 29. Dezember gerechnet hatten. Unbestätigt sind Zahlen zu CursorBench 4.1, die @theaidesk_ selbst als Gerücht gepostet hat: Demnach schlägt Grok 4.8 dort GPT-6.3 Astra, Gemini Neon und Opus 5.6 und ist dabei günstiger. Musk antwortete darauf, man habe Codebench v5 entwickeln müssen, weil v4 für Grok 4.8 zu leicht gewesen sei; Zahlen nannte er nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/elonmusk/status/2137710054447194571",
+        "handle": "elonmusk",
+        "date": "2026-12-29"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/elonmusk/status/2137706627075809637",
+          "handle": "elonmusk",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/theaidesk_/status/2137541325549383786",
+          "handle": "theaidesk_",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "openai-codex-cloud-ios-apps",
+      "status": "confirmed",
+      "headline": "OpenAI bringt iOS-App-Entwicklung in Codex Cloud",
+      "summary": "Mit Codex Cloud lassen sich jetzt iPhone-Apps bauen und direkt in einer Vorschau ausprobieren, am Desktop wie auf dem iPhone. Man beschreibt die gewünschte App im Chat, daneben läuft eine Live-Vorschau, mit der man interagieren und die App Schritt für Schritt anpassen kann; ein Xcode-Setup braucht es laut OpenAI nicht. Greg Brockman schreibt, er programmiere seit fast 20 Jahren, habe aber noch nie eine iOS-App gebaut, seine erste habe er an diesem Tag vom Handy aus erstellt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+        "handle": "OpenAIDevs",
+        "date": "2026-12-28"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/gdb/status/2137635018843603293",
+          "handle": "gdb",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "moonshot-kimi-k3-2-flash-api",
+      "status": "confirmed",
+      "headline": "Moonshot AI bringt Kimi K3.2 Flash in die Kimi-API",
+      "summary": "Moonshot AI hat Kimi K3.2 Flash in der Kimi-API freigeschaltet. Das Modell ist für schnelles und günstiges Coding, Reasoning und agentische Workflows gedacht, hat ein Kontextfenster von 1 Million Tokens und nimmt Bilder und Videos nativ als Eingabe an. Pro Million Tokens kostet Input 0,30 US-Dollar, gecachter Input 0,006 US-Dollar und Output 1,20 US-Dollar.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682",
+        "handle": "Kimi_Moonshot",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "anthropic-opus-5-6-researchers-switching-report",
+      "status": "rumor",
+      "headline": "Bericht: Forscher wenden sich wegen Opus 5.6 von Anthropic ab",
+      "summary": "Laut einem Bericht von The Information, den @kimmonismus auf X wiedergibt, wechseln einige Forscher bereits von Anthropic zu anderen KI-Anbietern, darunter auch einige der stärksten potenziellen Verbündeten in Sachen KI-Sicherheit. Grund sind demnach die neuen Sicherheitsbeschränkungen von Claude Opus 5.6, die deutlich mehr Forschungsaufgaben blockieren als erwartet. Den Artikel selbst konnten wir nicht lesen, Anthropic hat sich zu dem Bericht nicht geäußert. Beschwerden über abgelehnte Anfragen und den strengen Umgang mit Urheberrecht bei Opus 5.6 kursieren auf X schon seit dem Launch am 21. Dezember.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/kimmonismus/status/2137577607881179470",
+        "handle": "kimmonismus",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "google-antigravity-gemini-quota-reset-year-end",
+      "status": "confirmed",
+      "headline": "Google setzt Gemini-Kontingent in Antigravity erneut zurück",
+      "summary": "Varun Mohan, der laut seiner X-Bio bei Google DeepMind an Antigravity arbeitet, hat am 28. Dezember angekündigt, das Gemini-Kontingent für alle Antigravity-Nutzer noch einmal zurückzusetzen. Der Zeitpunkt des wöchentlichen Refresh bleibt dabei gleich. Zum Jahresende sollen alle so noch einmal mit Neon und Helium arbeiten können; einen ähnlichen Reset gab es bereits vor Weihnachten.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/_mohansolo/status/2137657618319728735",
+        "handle": "_mohansolo",
+        "date": "2026-12-28"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/StatsWire/status/2137755841235398863",
+          "handle": "StatsWire",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "artificial-analysis-moss-tts-2-0-pro-preview",
+      "status": "confirmed",
+      "headline": "Artificial Analysis: MOSS-TTS-2.0-Pro-Preview führt bei Mandarin",
+      "summary": "In der Controlled Voice Arena von Artificial Analysis liegt MOSS-TTS-2.0-Pro-Preview von MOSS AI bei Mandarin auf Platz 1 unter den Modellen, deren API in den USA öffentlich verfügbar ist. Gleichauf liegt Seed TTS 3.0 von ByteDance, dessen API in den USA aber noch nicht angeboten wird. Auf Englisch kommt das Modell auf Platz 2, knapp hinter QwenAudio4-TTS-Preview. MOSS-TTS-2.0-Pro-Preview kostet 2,99 US-Dollar pro Million Zeichen, Eleven v4 dagegen 80 US-Dollar.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/ArtificialAnlys/status/2137710810671755584",
+        "handle": "ArtificialAnlys",
+        "date": "2026-12-29"
+      }
+    }
+  ]
+}
