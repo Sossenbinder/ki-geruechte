@@ -1,0 +1,142 @@
+{
+  "issue": "2026-12-30",
+  "number": 75,
+  "title": "Google meldet Angriff auf Gemini-Testumgebung, Anthropic stoppt Gerätecheck, neue Antigravity-Funktionen",
+  "published": "2026-12-30",
+  "intro": "Google hat einen Angriff auf eine Gemini-Testumgebung gemeldet, bei dem Code von Gemini 4 Hydrogen und Gemini 4 Carbon kopiert wurde; ob auch Modellgewichte betroffen sind, hat Google nicht gesagt. Anthropic entschuldigt sich für den Gerätecheck in den Claude-Apps und hat ihn eingestellt, er lief auch unter iOS und Android. Außerdem gibt es vier Neuerungen für Remote-Agenten in Antigravity, ein Life-Science-Plugin von Moonshot AI und eine Sound-Demo von OpenAI mit GPT-6.3 Astra in Codex.",
+  "items": [
+    {
+      "id": "google-gemini-4-hydrogen-carbon-code-breach",
+      "status": "confirmed",
+      "headline": "Google meldet Angriff auf Gemini-Testumgebung",
+      "summary": "Laut Googles Offenlegung, die am 29. Dezember vielfach auf X weitergegeben wurde, hat ein Angreifer am 24. und 25. Dezember über eine Schwachstelle im Zusammenhang mit den Zugangsdaten eines Mitarbeiters eine separate Gemini-Testumgebung in der Cloud erreicht und Code aus Versionen von Gemini 4 Hydrogen und Gemini 4 Carbon kopiert; beide Modelle sind bereits breit verfügbar. Google sieht keine Hinweise auf manipulierte Modelle, eine Beteiligung von Insidern oder Zugriffe auf Kunden-, Nutzer- oder Trainingsdaten, noch nicht veröffentlichte Modelle der nächsten Generation sind demnach offenbar nicht betroffen. Der Zugang des Angreifers ist gesperrt, die Strafverfolgungsbehörden sind eingeschaltet. Andrew Curran weist darauf hin, dass die SEC-Mitteilung den Vorfall als „Material“ bezeichnet, was er so liest, dass Anleger ihn als erheblich einstufen würden. Ob auch Modellgewichte abgeflossen sind, hat Google nicht gesagt; Gerüchte über gestohlene Gewichte sind unbestätigt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AndrewCurran_/status/2137983950173913309",
+        "handle": "AndrewCurran_",
+        "date": "2026-12-29"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/CaktusJxck/status/2137916201070109001",
+          "handle": "CaktusJxck",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/wallstengine/status/2137915860820066511",
+          "handle": "wallstengine",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/alexmichael/status/2137916640301920410",
+          "handle": "alexmichael",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2137990446634979620",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-umber-finch-apology-mobile-apps",
+      "status": "confirmed",
+      "headline": "Anthropic entschuldigt sich und stoppt Gerätecheck in Claude-Apps",
+      "summary": "Anthropic hat den Gerätecheck aus dem „Umber Finch“-Vorfall eingestellt und räumt ein, dass der Code auf mehr Daten zugreifen konnte als nötig. Laut dem Update, das Addy Osmani am 29. Dezember auf X gepostet hat, lief der Test nicht nur in Claude Desktop, sondern auch in den Apps für iOS und Android. Zu den gesammelten Daten gehörten laut einer Zusammenfassung von @kimmonismus Hardware-IDs, die VPN-Nutzung und der Status des Virenscanners. In einem weiteren Post schreibt Osmani, man hätte deutlich transparenter sein müssen, der Code sei breiter angelegt gewesen als nötig, und das sei überhaupt nicht in Ordnung gewesen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/addyosmani/status/2137717905844519226",
+        "handle": "addyosmani",
+        "date": "2026-12-29"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/kimmonismus/status/2137820556330209368",
+          "handle": "kimmonismus",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/addyosmani/status/2137782466043654191",
+          "handle": "addyosmani",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/kimmonismus/status/2137987474219790634",
+          "handle": "kimmonismus",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/StatsWire/status/2138002119009677618",
+          "handle": "StatsWire",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "google-antigravity-remote-agent-forking-mcp-apps",
+      "status": "confirmed",
+      "headline": "Google bringt vier Neuerungen für Remote-Agenten in Antigravity",
+      "summary": "Die erweiterte Dateiansicht mit Vorschauen für HTML, Diagramme, Tabellen, Markdown, Notebooks sowie Bilder und SVGs aus Remote-Agenten im Web gibt es jetzt auch in der Desktop-App. Im Web lässt sich eine laufende Remote-Session per „Fork in New Sandbox“ in eine neue Kopie aufteilen, samt bisherigem Code und Dateien, sodass zwei Agenten parallel weiterarbeiten können. Außerdem laufen interaktive MCP Apps jetzt in Remote-Agenten im Web: Statt rohem JSON oder Text aus MCP-Plugins bekommt man Live-Dashboards, Vorschauen und Tool-Oberflächen im Chat und im Seitenpanel. Plugins aus dem Marketplace muss man nur noch einmal installieren und anmelden, sie bleiben zwischen der Antigravity-App und den Remote-Agenten synchron; Plugins mit Hooks warten auf dem Desktop vor der Aktivierung auf eine lokale Prüfung.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/antigravity/status/2138005673271075090",
+        "handle": "antigravity",
+        "date": "2026-12-29"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/antigravity/status/2138005729738993972",
+          "handle": "antigravity",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/antigravity/status/2138005733710938573",
+          "handle": "antigravity",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/antigravity/status/2138005739515846728",
+          "handle": "antigravity",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/testingcatalog/status/2138018170782781684",
+          "handle": "testingcatalog",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "moonshot-kimi-life-science-plugin",
+      "status": "confirmed",
+      "headline": "Moonshot AI bringt Life-Science-Plugin für Kimi Work",
+      "summary": "Moonshot AI stellt das Kimi Life Science Plugin vor, das in Kimi Work und auf einer eigenen Website für die alltägliche Forschung gedacht ist. Es bringt laut Moonshot 20 wissenschaftliche Skills und mehr als 10 Datenbanken mit. Ein neues Modell ist das nicht; Moonshot verweist darauf, dass Forscher bereits spezialisierte Modelle auf Basis der offenen Kimi-Gewichte gebaut haben.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/Kimi_Moonshot/status/2138113841242529881",
+        "handle": "Kimi_Moonshot",
+        "date": "2026-12-30"
+      }
+    },
+    {
+      "id": "openai-astra-codex-soundscapes",
+      "status": "confirmed",
+      "headline": "OpenAI baut Soundkulissen mit GPT-6.3 Astra in Codex",
+      "summary": "OpenAI hat mit Soundgenerierung und GPT-6.3 Astra in Codex Klangkulissen für drei virtuelle Welten gebaut: einen Pool, der der Schwerkraft trotzt, einen Nachbau der Internationalen Raumstation und ein Wingsuit-Spiel in den Alpen. In einem Folgepost verlinkt OpenAI eine Anleitung, wie man einzelne Sounds promptet, die Akustik eines Raums simuliert und Musik und Soundeffekte mit dem Geschehen auf dem Bildschirm synchronisiert, etwa in Spielen und Videos. Ein neues Modell ist das nicht, sondern eine Demo mit bestehenden Modellen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/OpenAIDevs/status/2137989116163707147",
+        "handle": "OpenAIDevs",
+        "date": "2026-12-29"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/OpenAIDevs/status/2137989118311170332",
+          "handle": "OpenAIDevs",
+          "date": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
