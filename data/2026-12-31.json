@@ -1,0 +1,163 @@
+{
+  "issue": "2026-12-31",
+  "number": 76,
+  "title": "Musk kündigt Grok 5 an, Amodei priorisiert Sicherheit, Bericht über Grok-Training mit Claude",
+  "published": "2026-12-31",
+  "intro": "Elon Musk hat Grok 5 angekündigt und eine Beta für ausgewählte Nutzer geöffnet, Dario Amodei erklärt Sicherheit zur obersten Priorität von Anthropic im neuen Jahr. Die US-Regierung drängt nach mathematischen Entdeckungen von KI-Labs auf eine schnellere Umstellung auf Post-Quanten-Kryptografie. Die New York Times berichtet, SpaceX habe Claude für das Training von Grok genutzt; außerdem veröffentlicht Alibaba die Qwen-Audio-4-Serie, und OpenAI hat schon den nächsten Codex-Reset eingeplant.",
+  "items": [
+    {
+      "id": "xai-grok-5-beta-select-users",
+      "status": "confirmed",
+      "headline": "Musk kündigt Grok 5 an, Beta für ausgewählte Nutzer",
+      "summary": "Elon Musk hat auf X angekündigt, dass das neue Grok-Modell Grok 5 heißen wird. Nach seiner Aussage übertrifft es bei einigen praxisnahen Engineering-Benchmarks von Tesla und SpaceX bereits alle öffentlich verfügbaren Frontier-Modelle und wird weiter besser. Eine Beta läuft zunächst für ausgewählte Nutzer, die Feedback zu den noch offenen Baustellen geben sollen. Welche Benchmarks das sind, welche Ergebnisse Grok 5 erzielt, wann es allgemein startet oder ob es eine API gibt, sagt Musk nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/elonmusk/status/2138440381725319215",
+        "handle": "elonmusk",
+        "date": "2026-12-31"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/AndrewCurran_/status/2138441018953630175",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://x.com/StatsWire/status/2138475848844124283",
+          "handle": "StatsWire",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-amodei-security-top-priority-2027",
+      "status": "confirmed",
+      "headline": "Amodei: Sicherheit hat bei Anthropic 2027 oberste Priorität",
+      "summary": "Anthropic-CEO Dario Amodei schreibt auf X, Sicherheit habe im neuen Jahr oberste Priorität: Anthropic habe in den vergangenen Monaten einige seiner besten Leute aus der Capabilities-Forschung auf Sicherheit angesetzt und wolle das im Januar noch ausbauen. Von den Angriffen dieser Woche sei Anthropic nicht kompromittiert worden, dabei spiele aber auch viel Glück mit; man werde deutlich mehr in Sicherheit investieren, auch wenn das die Modellentwicklung bremst. Amodei fordert ein „Race to the Top“ bei der Sicherheit für die ganze Branche und unterstützt Gesetze, die die verfügbare Rechenleistung für KI-Forschung an klare Sicherheitsstandards koppeln. Andrew Curran zitiert zudem Reuters, wonach Anthropic ähnliche Versuche, in seine Systeme einzudringen, erkannt und abgewehrt hat.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+        "handle": "DarioAmodei",
+        "date": "2026-12-31"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/AndrewCurran_/status/2138421996371447856",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2138347726614269997",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://x.com/testingcatalog/status/2138420297430597954",
+          "handle": "testingcatalog",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "us-nsa-post-quantum-statement-ai-cryptanalysis",
+      "status": "confirmed",
+      "headline": "US-Behörden drängen wegen KI-Entdeckungen auf schnellere PQC-Migration",
+      "summary": "ODNI, ONCD, NSA, CISA und NIST haben am 30. Dezember eine weitere gemeinsame Erklärung zur Post-Quanten-Kryptografie veröffentlicht, die an ihre Erklärung vom 2. Dezember anknüpft. Darin heißt es, mathematische Entdeckungen von US-Frontier-Labs hätten neue Erkenntnisse gebracht, die einige klassische Public-Key-Verfahren gefährden; die Umstellung auf PQC solle deshalb noch dringlicher angegangen werden. Vorrangig ersetzt werden sollen DSA, veraltete Diffie-Hellman-Gruppen wie die IKE-Gruppen 22, 23 und 24, Pairing-basierte Kryptografie auf elliptischen Kurven sowie Verfahren auf elliptischen Kurven über Primkörpern außer P-384 und P-521, etwa EC DH P-256, EC DSA P-256 oder Ed25519. Was die Labs genau gefunden haben, ist nicht bekannt.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AndrewCurran_/status/2138402291850105146",
+        "handle": "AndrewCurran_",
+        "date": "2026-12-30",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/kimmonismus/status/2138406322781487180",
+          "handle": "kimmonismus",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2138410774016221425",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-31"
+        }
+      ],
+      "original": {
+        "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+        "label": "CISA"
+      }
+    },
+    {
+      "id": "anthropic-spacex-claude-distillation-nyt-report",
+      "status": "rumor",
+      "headline": "Bericht: SpaceX hat Grok mit Claude trainiert",
+      "summary": "Die New York Times berichtet, SpaceX-Ingenieure hätten Anthropics Modelle mehr als ein Jahr lang genutzt, um Grok zu verbessern, und dabei immer wieder neue Wege um Anthropics Schutzmaßnahmen gefunden. Nach Beschwerden von Anthropic habe SpaceX den Mitarbeitern den Zugang zu Claude gesperrt, bei Tesla sei er etwa zur selben Zeit weggefallen. Musk sagt laut Reuters dagegen, er habe den Zugang zu Anthropics Modellen bei SpaceX und Tesla wegen eines Streits um „verunreinigte Daten“ kurzzeitig gekappt; außerdem teilte er einen Post von Gavin Baker, nach dem die Claude-Tokens nur etwa 0,0001 Prozent von Groks Trainingsdaten ausmachten. Bestätigt haben weder SpaceX noch Anthropic die Details des Berichts.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/synthwavedd/status/2138305556473319664",
+        "handle": "synthwavedd",
+        "date": "2026-12-30",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/kimmonismus/status/2138305950477881835",
+          "handle": "kimmonismus",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://x.com/elonmusk/status/2138377405211246993",
+          "handle": "elonmusk",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2138344004760846550",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-30"
+        }
+      ],
+      "original": {
+        "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+        "label": "Reuters"
+      }
+    },
+    {
+      "id": "alibaba-qwen-audio-4-series",
+      "status": "confirmed",
+      "headline": "Alibaba veröffentlicht Sprachmodell-Serie Qwen-Audio-4",
+      "summary": "Alibaba hat die Qwen-Audio-4-Serie mit drei Modellen veröffentlicht: Qwen-Audio-4-Live ist ein natives Full-Duplex-Modell für Sprachinteraktion und Zusammenarbeit mit Agenten in Echtzeit, das gleichzeitig zuhört und spricht. Qwen-Audio-4-ASR transkribiert laut Alibaba 153 Sprachen, Qwen-Audio-4-TTS spricht 138 Sprachen. Qwen-Audio-4-TTS liegt für Englisch auf beiden Speech-Arena-Ranglisten von Artificial Analysis (Provider Voice und Controlled Voice) auf Platz 1. Laut Alibaba ist das Modell jetzt weltweit verfügbar, Artificial Analysis schrieb dagegen, die API gebe es vorerst nur über Aliyun.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687",
+        "handle": "Alibaba_Qwen",
+        "date": "2026-12-31"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/Alibaba_Qwen/status/2138474505819578682",
+          "handle": "Alibaba_Qwen",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "openai-tibo-codex-reset-apology-next-reset",
+      "status": "confirmed",
+      "headline": "OpenAI hat schon den nächsten Codex-Reset eingeplant",
+      "summary": "Codex-Chef Tibo hat auf X eine augenzwinkernde Entschuldigung im Stil einer Firmenmitteilung gepostet: GPT-6.3 Astra, Persistent mode in Codex, GPT-Live-1.2, GPT-Ada und weitere Releases innerhalb weniger Wochen auszuliefern, sei „exzessiv“ gewesen. Man habe bei Astra das Dreifache an Nutzung freigegeben, und als das Kontingent mit der Nutzung schrumpfte, habe er mehrmals eingegriffen; laut Logs hätten die Rate Limits genau wie vorgesehen funktioniert, bis er sie abgeschaltet habe. Hinter dem Witz steckt eine echte Ankündigung: Schon als er den letzten Reset des Jahres verkündete, hatte er einen weiteren eingeplant, der Post endet mit „See you tomorrow“.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/thsottiaux/status/2138488687654748540",
+        "handle": "thsottiaux",
+        "date": "2026-12-31"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/thsottiaux/status/2138427656140116438",
+          "handle": "thsottiaux",
+          "date": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
