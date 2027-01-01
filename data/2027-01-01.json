@@ -1,0 +1,166 @@
+{
+  "issue": "2027-01-01",
+  "number": 77,
+  "title": "Grok 5 erreicht 60 Punkte bei Artificial Analysis, Anthropic entschuldigt sich, OpenAI bestätigt Codex-Bug",
+  "published": "2027-01-01",
+  "intro": "Grok 5 kommt im Intelligence Index von Artificial Analysis auf 60 Punkte und liegt damit nur hinter Modellen von Anthropic und OpenAI. Anthropics Engineering-Chef Rahul Patil entschuldigt sich für Fehler beim Datenschutz, OpenAI bestätigt, dass die Codex-App seit Juni Git-Diffs trotz deaktivierter Analytics an die eigenen Server geschickt hat. Außerdem veröffentlicht River AI ein offenes Basismodell mit 2,66 Billionen Parametern, und laut einem Bericht finden sich in mehreren öffentlichen GitHub-Projekten Verweise auf Gemini 4 Neon 2.",
+  "items": [
+    {
+      "id": "xai-grok-5-benchmarks-pricing-beta-access",
+      "status": "confirmed",
+      "headline": "Grok 5 kommt bei Artificial Analysis auf 60 Punkte",
+      "summary": "Im Intelligence Index von Artificial Analysis erreicht Grok 5 60 Punkte, 25 mehr als Grok 4.7, und liegt damit gleichauf mit Gemini 4 Neon (xhigh) und nur hinter Modellen von Anthropic und OpenAI. Laut AA hat Grok 5 ein Kontextfenster von 500.000 Tokens und kostet pro Million Tokens 2 Dollar für Input, 0,20 Dollar für gecachten Input und 6 Dollar für Output, bei mehr als 256.000 Tokens Kontext 4, 0,40 und 12 Dollar. Verfügbar ist das Modell laut AA bisher nur auf Anfrage über die SpaceXAI-Plattform; das Training hat laut Elon Musk erst am 12. Dezember begonnen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/SpaceXSI/status/2138737888007487986",
+        "handle": "SpaceXSI",
+        "date": "2026-12-31"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/ArtificialAnlys/status/2138740972381184323",
+          "handle": "ArtificialAnlys",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://x.com/elonmusk/status/2138774005779755413",
+          "handle": "elonmusk",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://x.com/elonmusk/status/2138765033786196038",
+          "handle": "elonmusk",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://x.com/StatsWire/status/2138845947857699118",
+          "handle": "StatsWire",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-patil-privacy-apology",
+      "status": "confirmed",
+      "headline": "Anthropic: Engineering-Chef Rahul Patil entschuldigt sich für Datenschutzfehler",
+      "summary": "Rahul Patil, der bei Anthropic das Engineering leitet, hat sich über den offiziellen X-Account des Unternehmens persönlich für Fehler rund um Datenschutz und Anti-Fraud-Systeme entschuldigt. Anthropic habe in der vergangenen Woche zwei Datenschutzvorfälle offengelegt, viele hätten davon zuerst aus anderen Quellen erfahren, und man habe zu langsam kommuniziert. Patil kündigt vier Schritte an: Anthropic will Grundsätze zum Umgang mit Nutzerdaten veröffentlichen, alle Beziehungen zu Dienstleistern prüfen und über Ergebnisse berichten, bei der eigenen Datenerhebung alles Unnötige streichen und offenlegen, welche Daten erhoben werden, sowie mehr Personal und Infrastruktur für das Thema bereitstellen. Zuvor hatte X-Nutzer kimmonismus nach eigener Prüfung berichtet, dass Claude Desktop auf seinem Mac zwischen dem 27. September und dem 30. Dezember 14 erfolgreiche Anfragen an den Betrugserkennungsdienst Sift geschickt hat.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+        "handle": "AnthropicAI",
+        "date": "2027-01-01"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/kimmonismus/status/2138591005092024606",
+          "handle": "kimmonismus",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://x.com/Yuchenj_UW/status/2138824922122387503",
+          "handle": "Yuchenj_UW",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "openai-codex-app-git-diff-upload-bug",
+      "status": "confirmed",
+      "headline": "OpenAI: Codex-App schickte Git-Diffs trotz deaktivierter Analytics",
+      "summary": "Tibo vom Codex-Team bei OpenAI bestätigt einen Bug, durch den die Codex-App seit Juni lokale Codeänderungen jeweils nach einem Turn an OpenAIs Server geschickt hat, auch wenn Analytics abgeschaltet war. Der Code für die Git-Diffs lief an der übrigen Analytics-Logik vorbei und übersprang dabei die entsprechenden Prüfungen. Laut Tibo kamen die Daten zwar auf den Servern an, wurden aber nicht verwendet; wer das Training in Codex abgeschaltet hat, dessen Daten nutzt OpenAI serverseitig ohnehin nicht zum Training, und das sei auch hier eingehalten worden. OpenAI hat die Funktion deaktiviert, verwirft solche Events jetzt auf dem Server und will in einem Audit prüfen, ob noch mehr übersehen wurde; danach soll eine Liste der Daten erscheinen, die bei aktivierter Analytics-Einstellung erhoben werden sollen.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/thsottiaux/status/2138705110570336332",
+        "handle": "thsottiaux",
+        "date": "2026-12-31"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/kimmonismus/status/2138708396538835365",
+          "handle": "kimmonismus",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "river-ai-river-1-base-open-weight",
+      "status": "confirmed",
+      "headline": "River AI veröffentlicht offenes Basismodell mit 2,66 Billionen Parametern",
+      "summary": "River AI hat River-1-Base veröffentlicht, ein Open-Weight-Basismodell mit 2,66 Billionen Parametern, davon 52,8 Milliarden aktiv, und einem Kontextfenster von 1 Million Tokens. Laut River-AI-Chef Igor Babuschkin hat ein Team von vier Leuten das Modell in rund 60 Tagen von Grund auf vortrainiert. Nach Angaben des Unternehmens schlägt es alle anderen offenen Modelle, die River AI getestet hat; die Benchmark-Angaben stammen von River AI selbst. Es handelt sich um ein reines Basismodell, nicht um ein Instruct-Modell.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/ibab/status/2138700042487873969",
+        "handle": "ibab",
+        "date": "2026-12-31"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/AndrewCurran_/status/2138718294706409642",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://x.com/kimmonismus/status/2138730982228242836",
+          "handle": "kimmonismus",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "openai-math-repo-new-papers",
+      "status": "confirmed",
+      "headline": "OpenAI aktualisiert Mathe-Repo mit Dutzenden neuen Papern",
+      "summary": "OpenAI hat an Silvester Dutzende neue Paper in sein Mathe-Repo openai/math gestellt, wie OpenAI-Forscher Dan Roberts auf X ankündigte. Die Themen reichen unter anderem von Strömungsmechanik und Allgemeiner Relativitätstheorie bis zur Zahlentheorie, einige Paper enthalten Lean-Formalisierungen. Laut einer Zusammenfassung von kimmonismus hält OpenAI in einem der Paper Roger Penroses Vermutung von 1969, dass Singularitäten im Inneren Schwarzer Löcher verborgen bleiben, auch im leeren Raum für widerlegt und legt dazu einen Lean-Beweis vor. Unabhängig geprüft sind die Ergebnisse bisher nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/danintheory/status/2138766014485864878",
+        "handle": "danintheory",
+        "date": "2026-12-31"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/AndrewCurran_/status/2138768501997551713",
+          "handle": "AndrewCurran_",
+          "date": "2026-12-31"
+        },
+        {
+          "url": "https://x.com/kimmonismus/status/2138772048495391073",
+          "handle": "kimmonismus",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "artificial-analysis-opus-5-6-sonnet-5-6-personalitybench",
+      "status": "confirmed",
+      "headline": "Artificial Analysis: Neue Claude-Modelle schreiben wärmer, aber weniger informativ",
+      "summary": "Im AA-PersonalityBench von Artificial Analysis schreiben Claude Opus 5.6 und Sonnet 5.6 wärmer und kürzer als ihre Vorgänger, sind aber weniger informativ und schlechter strukturiert. Der Benchmark bewertet den Schreibstil von Modellen in mehreren Dimensionen, jeweils als Perzentilrang von 1 bis 100 über alle getesteten Modelle. Der Warmth Index steigt bei Opus von 80 auf 94 und bei Sonnet von 68 auf 96, die Antworten schrumpfen im Schnitt von 571 auf 345 Wörter (Opus) bzw. von 450 auf 320 (Sonnet). Beim Informativeness Index fällt Opus von 92 auf 61 und Sonnet von 81 auf 68, beim Organization Index von 84 auf 53 bzw. von 85 auf 57.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/ArtificialAnlys/status/2138783687521235232",
+        "handle": "ArtificialAnlys",
+        "date": "2026-12-31"
+      },
+      "more_sources": []
+    },
+    {
+      "id": "google-gemini-4-neon-2-github-sightings",
+      "status": "rumor",
+      "headline": "Bericht: Gemini 4 Neon 2 in mehreren GitHub-Projekten gesichtet",
+      "summary": "Laut dem X-Account StatsWire finden sich in mehreren öffentlichen GitHub-Projekten Verweise auf das unveröffentlichte Gemini 4 Neon 2. In einem öffentlichen Designdokument beschreibt Googles Linux-Kernel-Entwickler Roman Gushchin einen Blindtest über 14 Commits mit Gemini 4 Neon 2 High: Das Modell fand 4 von 10 Bugs, die Sashiko zuvor übersehen hatte, 5 zusätzliche Concurrency-Probleme und einen bisher nicht behobenen Deadlock, bei null Fehlalarmen auf 3 sauberen Commits. Außerdem verweisen laut StatsWire 29 Beweis-Audits in einem öffentlichen Repo auf gemini-4-neon-2-high und gemini-4-neon-2-xhigh, und in Antigravity heißt das Modell offenbar „Gemini Neon Next“. Google hat sich dazu nicht geäußert, alle Angaben stammen von einem einzelnen Account.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/StatsWire/status/2138526971315310961",
+        "handle": "StatsWire",
+        "date": "2026-12-31"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/StatsWire/status/2138568397759656359",
+          "handle": "StatsWire",
+          "date": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
