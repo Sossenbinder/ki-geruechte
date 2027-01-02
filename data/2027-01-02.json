@@ -1,0 +1,120 @@
+{
+  "issue": "2027-01-02",
+  "number": 78,
+  "title": "Grok-5-Beta wächst auf 10.000 Nutzer, Jeffries fordert KI-Pause, Anthropic schickte Chat-Titel an Sift",
+  "published": "2027-01-02",
+  "intro": "Elon Musk erweitert die Beta von Grok 5 von 1.000 auf 10.000 Nutzer, SpaceX nennt Details zu Modellgröße und Training. Hakeem Jeffries, designierter Sprecher des US-Repräsentantenhauses, fordert eine Pause bei fortgeschrittenen KI-Modellen, und Anthropic erklärt, welche Daten seit Juni 2024 beim Betrugserkennungsdienst Sift gelandet sind. Außerdem veröffentlicht Arcee zwei neue Basismodelle, und laut einem Bericht rollt X den Grok Bot nach und nach auch für Abonnenten von X Plus aus.",
+  "items": [
+    {
+      "id": "xai-grok-5-beta-10k-users-architecture",
+      "status": "confirmed",
+      "headline": "Grok-5-Beta wächst von 1.000 auf 10.000 Nutzer",
+      "summary": "Elon Musk hat die Beta von Grok 5 von 1.000 auf 10.000 Nutzer erweitert, öffentlich verfügbar ist das Modell weiterhin nicht; Bugfixes kommen laut Musk mehrmals täglich, bessere Spielegrafik und besserer Sound sollen noch diese Woche folgen. Nach Angaben von SpaceX, über die MLQ.ai berichtet, ist Grok 5 ein Looped Transformer mit 1,8 Billionen Parametern, der mit 220.000 Nvidia-GPUs in 11 Tagen auf 100 Billionen Tokens trainiert wurde; die Architektur ist auf Nvidias GB300-NVL72-Racks ausgelegt. Artificial Analysis hat die Effort-Stufen verglichen: Die Kosten pro Task unterscheiden sich um den Faktor 15, von low bis max steigt der Intelligence Index um 12 Punkte, der Schritt von high auf max kostet aber 3,99 Dollar mehr pro Task und bringt im Index nichts. Bei low liegt Grok 5 9 Punkte vor GPT-6.3 Astra und Gemini 4 Neon, aber hinter Opus 5.6; auf höchster Stufe braucht es 10 Minuten pro Task, GPT-6.3 Astra (max) dagegen 19, Gemini 4 Neon (xhigh) 22 und Claude Opus 5.6 (max) 28.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/elonmusk/status/2139127433043341772",
+        "handle": "elonmusk",
+        "date": "2027-01-01"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/ArtificialAnlys/status/2139211257718976925",
+          "handle": "ArtificialAnlys",
+          "date": "2027-01-02"
+        },
+        {
+          "url": "https://x.com/scaling01/status/2139122909352284389",
+          "handle": "scaling01",
+          "date": "2027-01-01"
+        }
+      ],
+      "original": {
+        "url": "https://mlq.ai/news/spacex-super-intelligence-launches-grok-5-beta-with-50-api-discount/",
+        "label": "MLQ.ai"
+      }
+    },
+    {
+      "id": "jeffries-calls-for-ai-pause",
+      "status": "confirmed",
+      "headline": "Hakeem Jeffries fordert Pause bei fortgeschrittenen KI-Modellen",
+      "summary": "Hakeem Jeffries, designierter Sprecher des US-Repräsentantenhauses, sagte im Interview mit der Financial Times, man müsse die Entwicklung fortgeschrittener KI-Modelle verlangsamen und sie pausieren, bis man die Sicherheit der amerikanischen Bevölkerung und der Menschheit in den Mittelpunkt stellen könne. Laut Politico ist er damit der bislang ranghöchste US-Amtsträger, der eine Drosselung der Technik fordert; in wenigen Tagen übernehmen die Demokraten nach ihrem Sieg bei den Midterms die Kontrolle über beide Kammern des Kongresses. Senator Bernie Sanders gab Jeffries auf X recht und will mit Kollegen in Repräsentantenhaus und Senat daran arbeiten, die Entwicklung fortgeschrittener KI zu pausieren.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/FT/status/2139027874011083176",
+        "handle": "FT",
+        "date": "2027-01-01"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/BernieSanders/status/2139060562726162435",
+          "handle": "BernieSanders",
+          "date": "2027-01-01"
+        }
+      ],
+      "original": {
+        "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+        "label": "Financial Times"
+      }
+    },
+    {
+      "id": "anthropic-sift-chat-titles-scope",
+      "status": "confirmed",
+      "headline": "Anthropic: Chat-Titel gingen seit Juni 2024 an Sift",
+      "summary": "Anthropic räumt auf einer Hilfeseite ein, versehentlich die Titel von Chats, Projekten und Artefakten sowie aufgerufene Seitenadressen an Sift geschickt zu haben, einen Dienstleister zur Erkennung von Fake-Accounts und Betrug; hatte die Mobile-App Zugriff auf den Standort, konnte Sift bei App-Versionen von September 2025 bis Juli 2026 auch den Gerätestandort erfassen. Betroffen sind Claude im Web und Claude Desktop in allen Tarifen von Juni 2024 bis Dezember 2026, Claude Code im Web von Januar bis Mai 2026, Claude Code in Claude Desktop von Januar bis Dezember 2026 und Claude Duet im Web und auf dem Desktop von September bis Dezember 2026. Komplette Unterhaltungen gingen nicht an Sift, und nicht betroffen sind die Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code im Terminal, Claude Desktop im Third-Party-Modus und Claude for Government. Sift löscht die Daten gemeinsam mit Anthropic und nutzt die Titel nach eigenen Angaben nicht zum Training, Anthropic prüft zudem die Datenweitergabe an alle anderen Dienstleister; Nutzer sollen die iOS- bzw. Android-App auf Version 1.260709 oder neuer aktualisieren und Claude Desktop neu starten bzw. offene Tabs neu laden.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/kimmonismus/status/2138957391278289104",
+        "handle": "kimmonismus",
+        "date": "2027-01-01",
+        "via": true
+      },
+      "original": {
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "label": "Claude Help Center"
+      }
+    },
+    {
+      "id": "arcee-neo-flash-neo-lite-base",
+      "status": "confirmed",
+      "headline": "Arcee veröffentlicht Basismodelle Neo-Flash-Base und Neo-Lite-Base",
+      "summary": "Arcee AI hat zwei neue Basismodelle ohne Instruction-Tuning veröffentlicht. Neo-Flash-Base ist ein Looped Transformer mit MoE-Architektur und 426 Milliarden Parametern, davon 7,04 Milliarden aktiv pro Durchlauf; rechnet man das Looping über die Layer mit, sind es 13,19 Milliarden Gewichtsaktivierungen pro Token. Arcee hat es in rund 19 Tagen auf 18 Billionen Tokens trainiert und das Looping mit 3 Wiederholungen erst spät im Training eingeschaltet. Neo-Lite-Base hat 206 Milliarden Parameter, davon 4,07 Milliarden aktiv pro Token, und wurde auf 65 Billionen Tokens trainiert – laut Arcee das größte öffentlich angegebene Trainingsbudget in Tokens für ein Open-Weight-Sprachmodell.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/stochasticchasm/status/2139050141068001504",
+        "handle": "stochasticchasm",
+        "date": "2027-01-01",
+        "via": true
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/scaling01/status/2139107630257750208",
+          "handle": "scaling01",
+          "date": "2027-01-01"
+        }
+      ],
+      "original": {
+        "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+        "label": "Arcee-Blog"
+      }
+    },
+    {
+      "id": "grok-bot-x-plus-rollout",
+      "status": "rumor",
+      "headline": "Bericht: X verteilt Grok Bot auch an X-Plus-Abonnenten",
+      "summary": "Der X-Nutzer antai200 schreibt, ein Product Engineer von X (singhai) habe ihm direkt bestätigt, dass der Grok Bot nach und nach an Abonnenten des 8-Dollar-Abos X Plus ausgerollt wird. TestingCatalog hat die Meldung aufgegriffen und weist darauf hin, dass X seine Abo-Dokumentation nicht aktualisiert hat: Dort steht der Grok Bot weiterhin nur bei Premium, Super und Ultra. Welche Nutzungslimits für Plus gelten, ist unklar, eine offizielle Ankündigung von X gibt es nicht.",
+      "take": "",
+      "source": {
+        "url": "https://x.com/antai200/status/2138533692586820032",
+        "handle": "antai200",
+        "date": "2026-12-31"
+      },
+      "more_sources": [
+        {
+          "url": "https://x.com/testingcatalog/status/2139069346164981846",
+          "handle": "testingcatalog",
+          "date": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
